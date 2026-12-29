@@ -1,0 +1,57 @@
+{
+  "survey": "Reader features",
+  "results": {
+    "answers": [
+      {
+        "feature": "Search",
+        "people": 34,
+        "use": "Daily"
+      },
+      {
+        "feature": "Page graph",
+        "people": 21,
+        "use": "Weekly"
+      },
+      {
+        "feature": "Table of contents",
+        "people": 28,
+        "use": "Daily"
+      },
+      {
+        "feature": "Tags",
+        "people": 12,
+        "use": "Weekly"
+      },
+      {
+        "feature": "Search",
+        "people": 19,
+        "use": "Weekly"
+      },
+      {
+        "feature": "Page graph",
+        "people": 9,
+        "use": "Daily"
+      },
+      {
+        "feature": "Tags",
+        "people": 15,
+        "use": "Daily"
+      },
+      {
+        "feature": "Table of contents",
+        "people": 11,
+        "use": "Weekly"
+      },
+      {
+        "feature": "Presentation",
+        "people": 7,
+        "use": "Weekly"
+      },
+      {
+        "feature": "Presentation",
+        "people": 4,
+        "use": "Daily"
+      }
+    ]
+  }
+}

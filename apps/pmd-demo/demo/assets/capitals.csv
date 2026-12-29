@@ -1,0 +1,30 @@
+name,country,continent,population_m,page,lat,lon
+Paris,France,Europe,2.1,Paris,48.857,2.352
+London,United Kingdom,Europe,8.9,London,51.507,-0.128
+Madrid,Spain,Europe,3.3,Madrid,40.417,-3.704
+Rome,Italy,Europe,2.8,Rome,41.903,12.496
+Berlin,Germany,Europe,3.7,Berlin,52.52,13.405
+Warsaw,Poland,Europe,1.8,Warsaw,52.23,21.012
+Reykjavík,Iceland,Europe,0.14,Reykjavík,64.147,-21.942
+Cairo,Egypt,Africa,10.0,Cairo,30.044,31.236
+Nairobi,Kenya,Africa,4.4,Nairobi,-1.286,36.817
+Addis Ababa,Ethiopia,Africa,3.4,Addis_Ababa,9.03,38.74
+Dakar,Senegal,Africa,1.1,Dakar,14.716,-17.467
+Kinshasa,DR Congo,Africa,14.9,Kinshasa,-4.441,15.266
+Pretoria,South Africa,Africa,0.7,Pretoria,-25.747,28.229
+Tokyo,Japan,Asia,14.0,Tokyo,35.676,139.65
+Beijing,China,Asia,21.5,Beijing,39.904,116.407
+Seoul,South Korea,Asia,9.4,Seoul,37.566,126.978
+Jakarta,Indonesia,Asia,10.6,Jakarta,-6.208,106.846
+Bangkok,Thailand,Asia,10.5,Bangkok,13.756,100.502
+Canberra,Australia,Oceania,0.46,Canberra,-35.281,149.129
+Wellington,New Zealand,Oceania,0.21,Wellington,-41.287,174.776
+Washington,United States,North America,0.69,"Washington,_D.C.",38.907,-77.037
+Ottawa,Canada,North America,1.0,Ottawa,45.421,-75.697
+Mexico City,Mexico,North America,9.2,Mexico_City,19.433,-99.133
+Havana,Cuba,North America,2.1,Havana,23.113,-82.366
+Brasília,Brazil,South America,4.8,Brasília,-15.794,-47.882
+Buenos Aires,Argentina,South America,3.1,Buenos_Aires,-34.604,-58.382
+Lima,Peru,South America,10.0,Lima,-12.046,-77.043
+Bogotá,Colombia,South America,7.9,Bogotá,4.711,-74.072
+Santiago,Chile,South America,6.3,Santiago,-33.449,-70.669

@@ -1,0 +1,28 @@
+/* The home page's opening block. The colors come from the reader, so they follow the theme and the accent. */
+.hero {
+	margin: 0 0 var(--g-lg);
+	padding: clamp(1.5rem, 5vw, 4rem);
+	background: linear-gradient(135deg, var(--color-accent-25percent), transparent 70%), var(--color-main-3percent-contrast);
+	border-radius: var(--r-md);
+}
+
+#content .hero h1 {
+	margin-top: 0;
+	font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+	line-height: 1.1;
+}
+
+.hero-links a {
+	display: inline-block;
+	margin: 0.5rem 0.75rem 0 0;
+	padding: 0.6rem 1.1rem;
+	color: var(--color-text);
+	text-decoration: none;
+	background: var(--color-main-12percent-contrast);
+	border-radius: var(--r-sm);
+}
+
+.hero-links a:first-child {
+	color: #14121f;
+	background: #8b7cf6;
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Georgia, serif" font-size="17" fill="#12303c">
+  <rect width="760" height="380" rx="10" fill="#eef5f7"/>
+  <path d="M330 268H760v102a10 10 0 0 1-10 10H330z" fill="#9cc9d8"/>
+  <path d="M0 60 96 72l60 38 82 14 62 50 88 18 74 52 92 22 70 44 86 22v38a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10z" fill="#c9b78f"/>
+  <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m8 61 86 11 58 36" stroke="#d8c04a"/>
+    <path d="m160 111 78 13 58 46" stroke="#b9b4a6"/>
+    <path d="m304 175 84 17 70 49" stroke="#46566b"/>
+    <path d="m466 245 88 21 70 44 84 21" stroke="#6b7a3a"/>
+  </g>
+  <g stroke="#1f6f8b" stroke-width="2" stroke-dasharray="7 6"><path d="M160 108H750M466 242H750"/></g>
+  <text x="744" y="100" text-anchor="end">high water</text>
+  <text x="744" y="234" text-anchor="end">low water</text>
+  <text x="30" y="46">Splash zone</text>
+  <text x="172" y="98">Upper shore</text>
+  <text x="330" y="164">Middle shore</text>
+  <text x="474" y="222">Lower shore</text>
+</svg>

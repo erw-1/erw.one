@@ -1,0 +1,18 @@
+---
+title: "U+25A1 White square"
+description: "U+25A1, White square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+updated: "2026-12-29"
+lang: "en"
+---
+
+# White square
+
+<p class="glyph">&#9633;</p>
+
+| | |
+| --- | --- |
+| Code point | U+25A1, number 9,633 |
+| Kind | symbol |
+| Direction | follows its neighbors |
+| In UTF-8 | `E2` `96` `A1` |
+| In HTML | `&#x25A1;` |

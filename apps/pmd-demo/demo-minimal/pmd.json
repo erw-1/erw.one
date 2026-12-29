@@ -1,0 +1,40 @@
+{
+  "pmd": 1,
+  "title": "Bread",
+  "theme": "light",
+  "accent": "#8a5a2b",
+  "editorLink": false,
+  "reader": {
+    "seeAlso": false,
+    "pageNav": "off",
+    "journeyPrompt": false,
+    "breadcrumbs": false,
+    "glossaryPage": false,
+    "referencesPage": false,
+    "figuresPage": false,
+    "journalRecent": 0,
+    "journalCalendar": false,
+    "toc": false,
+    "graph": false,
+    "search": false,
+    "themeToggle": false,
+    "showUpdated": false,
+    "font": "mono",
+    "externalIcon": false,
+    "externalNewTab": false,
+    "inlineTags": false,
+    "linkPreviews": false,
+    "glossaryHighlights": false,
+    "imageZoom": false,
+    "codeCopy": false,
+    "headingLinks": false,
+    "phone": {
+      "searchButton": false
+    }
+  },
+  "site": {
+    "visibility": "public",
+    "description": "A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.",
+    "themeColor": "#ffffff"
+  }
+}

@@ -1,0 +1,35 @@
+# Tides
+
+> A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.
+
+## Pages
+
+- [Tides](index.md): A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.
+- [Life between the marks](pages/shore/index.md)
+- [Colophon](pages/colophon/index.md)
+- [Glossary](pages/glossary/index.md)
+- [References](pages/references/index.md)
+- [Figures, tables and equations](pages/figures/index.md)
+
+## What a tide is
+
+- [What a tide is](pages/what/index.md)
+- [Springs and neaps](pages/springs/index.md)
+- [Measuring a tide](pages/gauge/index.md)
+
+## Why the sea moves
+
+- [Why the sea moves](pages/why/index.md)
+- [A difference of pull](pages/pull/index.md)
+- [Two bulges](pages/bulges/index.md)
+- [Basins that resonate](pages/basins/index.md)
+
+## Predicting it
+
+- [Predicting it](pages/predict/index.md)
+- [Constituents](pages/constituents/index.md)
+- [Machines that added waves](pages/machines/index.md)
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

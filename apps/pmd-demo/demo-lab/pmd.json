@@ -1,0 +1,30 @@
+{
+  "pmd": 1,
+  "title": "The lab",
+  "accent": "#3fb68b",
+  "scripts": true,
+  "pythonPackages": [
+    {
+      "name": "humanize",
+      "version": "4.17.0",
+      "file": "assets/packages/humanize-4.17.0-py3-none-any.whl",
+      "sha256": "02d0899527760efe18011944f882df4970943b4cdff7b5a0ba7fed43a576ef98",
+      "imports": [
+        "humanize"
+      ],
+      "depends": []
+    }
+  ],
+  "reader": {
+    "footerText": "These pages ask other sites for libraries and data. Without a connection they show their code.",
+    "baseMaps": true
+  },
+  "site": {
+    "visibility": "public",
+    "description": "Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.",
+    "themeColor": "#1e1e1e",
+    "icon": "assets/icon.svg",
+    "shareTitle": "The portable.md lab",
+    "showFavicon": true
+  }
+}

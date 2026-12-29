@@ -1,0 +1,452 @@
+{
+  "generator": "portable.md",
+  "version": "0.1.0-pre.1",
+  "files": [
+    {
+      "path": "index.html",
+      "hash": "de7193f8d8c32b1142b0d30cd8d205ac60fcfaae77e3a2659add0709d8898edc",
+      "git": "7ac457367b8a124ac7530a1eb8abb14f4788a981",
+      "pageId": "home"
+    },
+    {
+      "path": ".nojekyll",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "pmd-reader-dist/theme-ec516c3bb371f8b8.js",
+      "hash": "ec516c3bb371f8b8859fde8c036d1be71adc621cca64a8c356f85939b36da5ba",
+      "git": "5f626cfc78a23fa4e6d891a58213a7ce907abf65"
+    },
+    {
+      "path": "pmd-reader-dist/reader-e4f617d7dbe4209e.css",
+      "hash": "e4f617d7dbe4209e28b16caf26243ec81c39138a214b5856991dacd401c23264",
+      "git": "7209640de12d95017f05d158c62c747a736d0497"
+    },
+    {
+      "path": "pmd-reader-dist/reader-8a8bdb660e4e564a.js",
+      "hash": "8a8bdb660e4e564a07e10c1125a2b279f0b75872628a67ec58bd803700d836ab",
+      "git": "65eb2eaa7057288ce0e67fc54b01eeee5a04f8e7"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-2NVZEIOZ.js",
+      "hash": "c19c1931250be14819b26f2a64d452c71cd3534bed142c2cd8b0dc906392df0f",
+      "git": "dd5c46d43a757aeb32029f882334d69b507d23dd"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-35YFVWNA.js",
+      "hash": "50e5c394233e2f0e35a2b29d1322b2dc3a4b37bc5a1c01fc1a42d209b3e72112",
+      "git": "dc57f1cf8583c9e50bb2672f0df547c896e29b33"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-4TV5UTMB.js",
+      "hash": "cc0308f169131a77ea2aa53f0b78971bd53b266fb0ac57e841e38986b913a64c",
+      "git": "831b85c14f8f57e4232cab5e79f15b476dffc6df"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-56EN4LE2.js",
+      "hash": "7829cea457ef0f81cb597e52acedc6fb15b4e90ca008e7264091b54f467abe0b",
+      "git": "bd9caef65c2d660738ff9bcfae8b89f05c28f26f"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-5RPF47WP.js",
+      "hash": "24abf47ef9ca9277865ef8749db5ba53bd7db91c3ef91b0a8d79b9f2b2da10eb",
+      "git": "e906cf6d81d944130e5648626aecaa17eeaa5ccf"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-5YYPELGY.js",
+      "hash": "f1708f48f9be9f439319591a0a735aaeac6e756bf5e461110a3a6c756e7875e2",
+      "git": "639de58b9cf8494a117eaec0136f4411c24d7d36"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-6HKOBSQF.js",
+      "hash": "8344b1ba1a71fc38c809a3e8a64bbc5c3b354901e36bb397b029acd6d9e8c065",
+      "git": "654ab3aee3289cde5d0682c030e3b3fcb856b0bb"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-7QJUWBTM.js",
+      "hash": "bb87111bc1b3c7030877e8e6f3d562f0c4643e695f16226108022e5c6dfd21d8",
+      "git": "8b8b85225a0bc46caedc7d482b61a1b902d8a6b1"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-BOMYMLIJ.js",
+      "hash": "28f2b8656f2e61fec467c993e64e78776fb8d66bd159f1548a0270054d6551ec",
+      "git": "fee323c1d72ddd918f85c2bf977ac6e81413b8c2"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-BTDUPZW6.js",
+      "hash": "f873c16d31542850af6d14fb514e59e9001b0f8a2862d60fe1babb9d1e77c922",
+      "git": "74e3ace68c146dedf1b3edd29b3b17d720760996"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-BYKDITU4.js",
+      "hash": "3a613b09b0c9eb88a1656a268cdda60a81943573ce64216db9771d26eefb143c",
+      "git": "ef9823317b219deea8dfa0a7f271af856ea6bc32"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-CZDSSOAP.js",
+      "hash": "8bdccb5f10392c47bc278d8b029fbaeb5fffb4e38d016a9ab832e104176a62d5",
+      "git": "178bc7cf2c42c06d591f6f251e5470a03a713595"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-DFL52VXF.js",
+      "hash": "bbe1abf5e8ad2ecf41cd05c37a9311045b1920b13fd83b940dc4691cd233f4b8",
+      "git": "fb98e06ef3754aa1e3e67af1504e3cd0dee00689"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-DRTSB4DD.js",
+      "hash": "c5a23d2e69e1171fc318fafa06f9979daa55e95dc9aadf5b02eb1d57bc146d5b",
+      "git": "6df60ee9bc54b629c0aa55eb2e0f029c2b306a1f"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-EHSTFRNY.js",
+      "hash": "0c44eea1530453b56a668777e984f3a1577bb539fc2c52b78ec709e47c5393bc",
+      "git": "3da33bd5227de1a846763fd806add77aedd954db"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-EKGRRMHR.js",
+      "hash": "a8ee7b3e158c929379fbf018db927e8a786227b6287f9026c56069bedb2788e3",
+      "git": "ab7fd2047dc1b2f37c50ff112c0b2a459bbfada4"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-F3VGMQSU.js",
+      "hash": "68c855e636e709291c9bfe35c40a678630b9b3c6b1b8f09736891874c1ec9c01",
+      "git": "3a8dddac7450673d2f35c3b2e98a16b15a5b324c"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-FYLHUES6.js",
+      "hash": "39bf8e074a8d57727e0fa0d1371be80057781b566f3433830cc74295fa6489ae",
+      "git": "37ba8e85c6ec24873635301b01dfae5c52562a99"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-GTXLN2CG.js",
+      "hash": "aa43717cfa039fd4c0f42481989b3a74e074e91c1c199c941d11d3c1b56707fa",
+      "git": "765ea270a51a45ea9cf483157b1907ad9d828396"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-HKMUXLP5.js",
+      "hash": "4fdf4715660753b419d339774d6eb61123bb632ee02c4847a16c854bb6e18efa",
+      "git": "aeaa8a95832887d4a0f05edad55ccdd282062fc5"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-IJLJMFSB.js",
+      "hash": "3b3b81536513852e9c0e0672e4b8dca52d1f83da25a7c56abbdfced6dc839d45",
+      "git": "c80b49b0a63c87f8eff68315404f231ff1d69969"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-IZNH7MOU.js",
+      "hash": "9cd8066995b0dd0dad59d75e88737eb8193d6029993eaac894d9a3dac062162a",
+      "git": "86888ff1e5c12f4f188fbdabf052288e15fc73f2"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-L3T322MP.js",
+      "hash": "926ee11b05705ea347deb9207ca24ec10b22e2219eec509657c5814adfc4a76d",
+      "git": "1bbea8e7897d24076ceb3a445e97a94270bfbbe7"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-LMOSAIA3.js",
+      "hash": "aab7be69c11b252786d3c6c375cb80d87e17c47083c8b1e04bd9504a59f707a4",
+      "git": "49713cb5df7d1bce1ba0dd32c74eb1d230bdcded"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-LVBCW5AM.js",
+      "hash": "9537e3680dbdfa956d03578a7a864de6ebfbbd141d1358d0ae8ae7cecfe36849",
+      "git": "9add7e53108f3568b9aa62c22ca20ef5e3682240"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-N3UCDYHY.js",
+      "hash": "bc7ccbcb217384b5a3f6fb0bb2a0275991ddad1631a9f7fa2d2d30054c5959ef",
+      "git": "8a239bd9992bc3d9e7059a497e77a39d0e9e499e"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-NNOUXI3A.js",
+      "hash": "134a8cdd2d19da1cf19129fbfe13d0645b19ee44323bb14aa8ace77be7fc3060",
+      "git": "9b662d68783bea5caf4c55731b475f5eb9d5787a"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-OHGRWRL3.js",
+      "hash": "4a84bc7f74789b3cff9f63200031b1eaf15d3d2713698ae223b3c46b7c2ef967",
+      "git": "be1ae3e8e83e5fdc465a4dc3ac0616e8bfca7629"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-OXTCOLSY.js",
+      "hash": "37ddba591f78af5c935513676322491039b126c620f0275fced2f3150da95b2c",
+      "git": "b78a9ccbd0501927bb8432d40ad6755452495665"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-PC7DB566.js",
+      "hash": "b9fb81a72bff1fad7ed1d23008d339b9b260e02612abff7d3c163942a1d461a9",
+      "git": "501733c6ae7803d05bc74eeb9887da9d13c61d2a"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-PXQNBKP4.js",
+      "hash": "85e3a8dd8c9e3f2acb5ad4d5ddd793994d9c9a77fe5a409aed84c317f0344f3b",
+      "git": "2e1dee7cc1d95dea069480ebc2457843198fc79a"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-RUYZFD54.js",
+      "hash": "98ccf73051aa1edd0060150156dc8e89b11b325adb99e9f5b7950afba30b856b",
+      "git": "690864b79681f1b45036da1b131c54210551b85d"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-SLLPLZHO.js",
+      "hash": "f18371cd6cd0047b6a37f36d0c66c226f27ab235759f54e7d04cc5b3963af29e",
+      "git": "4c61518a154734c4a05cd2bdf48c28412598d750"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-SRJL2O27.js",
+      "hash": "2c1845ec2e33f4e61ead8699cf2ff1183802da3f4080e46218237789a75e9265",
+      "git": "d88dd8a2117c501ef4522d5ef0e2468ce6c1d06a"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-TBMP5C4B.js",
+      "hash": "03ef9a95402510c7f40ed84bd2250b636af4afe3ffd43b3cda78ea1445781fa7",
+      "git": "b39139e2cc3c13d5531da00dc6f6e1af5c63eef6"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-TFS6AE3K.js",
+      "hash": "198fea11d80fad56f886236f663ba4cf7e59b64dd389fec077f0e495b9c638de",
+      "git": "e2ea8c67f86fc85a17bf145c0ff423b643f08096"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-TWVVTUQY.js",
+      "hash": "c8d09dbd7a16d9e6245c6dd887f79aa0401db5ab3d4c18bb60535eac71fdd644",
+      "git": "917d50ccba4764528ddd10eb964a25e28aad0048"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-UHONSZNB.js",
+      "hash": "ca7dac9da05fbd3b3e0b49f5e5494b05f6e24154777c504daf283fc9b647c1fb",
+      "git": "b94734977dc496566735a46adfb356784f845258"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-WESGYQYJ.js",
+      "hash": "a4e2237e2e8159628a89bc20dde96ccfb6fd19bf7a0aa1e524340a3b144bff70",
+      "git": "2cfe67428a3e4635cf8f3115f90dad1ca0900f5e"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-WHYAQMHU.js",
+      "hash": "bde8c87030d2a4fe484b9e2230951c23e21c85ae22fed16acfeda9bff2ff53cf",
+      "git": "1f267fdf09e9813c8bf52be7945d88e93d9d60f4"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-WZYRVHZE.js",
+      "hash": "990c108548c4456117e8c91a3d314e9cd1e03249786d7354eb2a059a4bb4965b",
+      "git": "08eda72040d0cec6ffd61c0360f5283c8cf0c268"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-X4K5IWYS.js",
+      "hash": "fa28e37bcceb019cf928be79c48a8ca201dd6e6bfc17a52e7921e5dd7f8634e1",
+      "git": "d43103ed5b5e842fae59ae0efdb4e694e701c6bd"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-XAOYEG77.js",
+      "hash": "79b8c9d15c3d686b5ebff80798178a8267b8192feeddb0f8e4124867e93d2d86",
+      "git": "74c28f2569156c338aa2ac8a59ff0b975744dd14"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-XTUOK32D.js",
+      "hash": "41095c3df8da0bbc923ded2ab0c3b65dbf2530b314c36b5d2dd505a346f9dd7e",
+      "git": "f9b2d195b2e37e663ff4ebad64e55c2b5327511c"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-YAM3TAB7.js",
+      "hash": "118f3f568c11948abdc7c68fd7156bb97736942f8d9b97e7fad6fb1d0d6f13d9",
+      "git": "52d11458c5ce3723997abbf5a2d91a150c8292da"
+    },
+    {
+      "path": "pmd-reader-dist/chunk-ZETEE5YV.js",
+      "hash": "24f0e7dcf525272d6f12135da6e70fee45dfdf9fadc16ffd06355026c1786d34",
+      "git": "46ea3c97a16d3ba4955a75f289930f6bcea29113"
+    },
+    {
+      "path": "pmd-reader-dist/site-8d8484d6df7f3431.js",
+      "hash": "8d8484d6df7f34314b92f7b9220bb90035c7fbb8840c55a5a0fc27eb92d10eab",
+      "git": "56c7c65c1a34ad9195e00eb88fb568520ef88034"
+    },
+    {
+      "path": "index.md",
+      "hash": "e1249027ffe5e82f3c376981747724f0d255878e78bc248b0235aae812002b93",
+      "git": "c0c2c64304528b78e7960267a031b6ef0c55f632"
+    },
+    {
+      "path": "pages/sql/index.html",
+      "hash": "c6c9a5962cafe19cfa9ebde65b5f8892ee18de3f6e6259a22a3a8de0e69590d4",
+      "git": "7dcf87dcf470b7c8ce6d23e0eaa9fd30c86953f2",
+      "pageId": "sql"
+    },
+    {
+      "path": "pages/sql/index.md",
+      "hash": "55fd36aa4ea76e8bf144769365b79b79480c87c47edfe7d39fefc1b7429e01db",
+      "git": "ab1defebbfbe14ba1780e931e80c3b558c4618b6"
+    },
+    {
+      "path": "pages/libraries/index.html",
+      "hash": "9c112e3980b50367721f4ca41bd9725f1725e5dcbfe0bef46e9c434a8e22f7b4",
+      "git": "add010ba123c06bcb2128922739605185d70f782",
+      "pageId": "libraries"
+    },
+    {
+      "path": "pages/libraries/index.md",
+      "hash": "5b54abf53b6c4a0db90a868762fd54a2f965eb17f0d39c16f5a885a0b8be9e56",
+      "git": "b580aec064c912f6336882f080da4007444c848d"
+    },
+    {
+      "path": "pages/react/index.html",
+      "hash": "264e9a30787e2b6a7302ec05216e7616b268d5267f5db56788de21399deea66a",
+      "git": "c223c8c0697f4ed5bfe4621d30a17d1d7d4c23cb",
+      "pageId": "react"
+    },
+    {
+      "path": "pages/react/index.md",
+      "hash": "23cfa433a701b90b40bb0ecec58d8830c32f4640b6d2fb093c24e5e364d56a8a",
+      "git": "44e3655b9367560dece562e2f3364c45b5dba711"
+    },
+    {
+      "path": "pages/graphs/index.html",
+      "hash": "be266cb9987ddb2f913b86c9990bb07db2fa16383bccbf325ef924b7229b2eaf",
+      "git": "b7c3ecf8598d2265bb668a1aa402ba86ec0a449c",
+      "pageId": "graphs"
+    },
+    {
+      "path": "pages/graphs/index.md",
+      "hash": "2102fe8e916f8d4c4b6ecf6d0d074c58752f11b0c93c11896b37dafaa403e807",
+      "git": "5b359ff12ce538570a3bd8e65721acead10a0f1d"
+    },
+    {
+      "path": "pages/imports/index.html",
+      "hash": "9b46faa7952dc02614a73f5cc746326f94779b804b6b22dbff3f5aab7e3e88f1",
+      "git": "6a8c6498f6ea8e17fd910e92dd72db9352ccd7ba",
+      "pageId": "imports"
+    },
+    {
+      "path": "pages/imports/index.md",
+      "hash": "2b4bfd871862197adfa96eda9d4eb67e24f6139201fa215d7abc64c4b2138878",
+      "git": "da5bc855659ab81d923ae5b4370aa4c362fef96a"
+    },
+    {
+      "path": "pages/files/index.html",
+      "hash": "38b6be980c5c3f5e18a2d29ce366637db9ef1dc5a1a53708d3b4194c7c6ea179",
+      "git": "12ae9b5ecb2f4541a5679d4a13376ef75c97ca70",
+      "pageId": "files"
+    },
+    {
+      "path": "pages/files/index.md",
+      "hash": "a5169a8966ebf2cdd7e31b2e94764008c731283465c56488ff578165c93d8dd2",
+      "git": "203a472a7b98124c1a4b40d0bfaef4f4b5baf275"
+    },
+    {
+      "path": "pages/remote/index.html",
+      "hash": "e20dd3a86db0d996963fc2d21c9f6baa6a0205607aa1cf587d8d3ec57632b19b",
+      "git": "897b02a62d4779a0cd7ce9467cec015f41f6c74e",
+      "pageId": "remote"
+    },
+    {
+      "path": "pages/remote/index.md",
+      "hash": "c8c413eb66d5c44aa48dcce6d9c95fc6e7fcdb4a18017b95fb212ecaeb6549af",
+      "git": "2532f53a27d15e04ddfc320570e25f4a33c92a0f"
+    },
+    {
+      "path": "pages/python/index.html",
+      "hash": "945785bd48776f3811f347d4caf0081111a7375ce5f200d2042cd517fd84ea8e",
+      "git": "29ff788e31a60ec3d6edfab7e8add3bb12c13245",
+      "pageId": "python"
+    },
+    {
+      "path": "pages/python/index.md",
+      "hash": "84f687a12bdb52f167fefa8df02f17bdead71b52970ac7a333127ac903896c27",
+      "git": "35346b9674b30682ee3136d41a8902b71afd45aa"
+    },
+    {
+      "path": "pages/packages/index.html",
+      "hash": "27a8ef64de6a33bb74aa90d97952bc8d7540f82e99568f1ec9bfd6679c97798c",
+      "git": "ff6b7352c8cfd5316fd5a520e08c92cc73e9b1ee",
+      "pageId": "packages"
+    },
+    {
+      "path": "pages/packages/index.md",
+      "hash": "b18bd8fbb93cea55ea4473ce318fdd44a7be8db299a62a7d12412bb0d5022af4",
+      "git": "9b5e17eba486ef2eee2a3e65f7422ab6b5a9a5f7"
+    },
+    {
+      "path": "pages/embeds/index.html",
+      "hash": "36fcffb95ce176904ee6e122643a79e769b9c9a1f313f8ddd4adb6f206673ef2",
+      "git": "4f95f77220c2740e913f8683356505fe6b57deef",
+      "pageId": "embeds"
+    },
+    {
+      "path": "pages/embeds/index.md",
+      "hash": "7243474713afc652e1f9ad86cabbf49f4de8da5d4c0418a5544f5ea225b7ab5b",
+      "git": "207ddc51c9dcf4d0735ce506b73933c5a765325d"
+    },
+    {
+      "path": "llms.txt",
+      "hash": "22653417dfe18d8b6dc65e7db19c21d8b660afd18aace09e9e4247681375b0a3",
+      "git": "745002e0a4439df79b209981e1a2643788fed89e"
+    },
+    {
+      "path": "pmd.json",
+      "hash": "f0acc9bf027a7451dc30810d63a1a12baa4697b68b16e736d7d34018145c50e7",
+      "git": "6e11b96206746bd66c4be3412a21be38f23cc835"
+    },
+    {
+      "path": "portable.md",
+      "hash": "8466722b012cc57f647d1d5082b2c75fde12c876df7552c1620ed1996fd24fab",
+      "git": "1f3aacc546c5c7fb95af5a74b86c8801d92dd8c4"
+    },
+    {
+      "path": "assets/icon.svg",
+      "hash": "c0875ced32bf8e7241f0e04901bae366240dc880a841ac3fdaea182d8958e2d1",
+      "git": "f1ca8448b35784082310be6e9d6196ab2082b673"
+    },
+    {
+      "path": "assets/lab.ini",
+      "hash": "e2af6b1e6c0d19088b2056cd1d47a9164715cf7713e6319861561efa2753aa2f",
+      "git": "8d5044d5592665bd46afc98c45796bd657aa0b2e"
+    },
+    {
+      "path": "assets/lab.toml",
+      "hash": "444f367375111e292430f9847c5a10e4a9be7d6473a0676b1a54a3f9b052b01a",
+      "git": "9bd77b2e6f1b96a56ec6066a47fc6ba1be367c4d"
+    },
+    {
+      "path": "assets/moons.csv",
+      "hash": "38add05365be685b43af8939d62eee769ffb09239d7409f3de3816d39806a07c",
+      "git": "94d4e322e38e7114a7d901764b66bd36eacc3db6"
+    },
+    {
+      "path": "assets/planets.csv",
+      "hash": "38db572b034f2c802b502b9fe4c1f023ae45c5a3cc1c9fc36524e8fbc96a42c1",
+      "git": "f1d19760389d10f3c44086b9bd71bb7391952ddd"
+    },
+    {
+      "path": "assets/sky.sqlite",
+      "hash": "da282a5a35f31532f3be6acca9db1b23327b9faf1ff7f3043c21110c6a6ced86",
+      "git": "e9fa9df6fa9e212daa006899e2ed73381fa6cfb5"
+    },
+    {
+      "path": "assets/sky.xlsx",
+      "hash": "ecff72a78a169612256fc681ab056f4aa3daca0d3b93c16609f2c1f9f29902a0",
+      "git": "bab2443b7674b5b21242e33c8612ac9c4804cf6b"
+    },
+    {
+      "path": "assets/sky.xml",
+      "hash": "86996d477f80b2d45adee41ca787c111b1b60c2dda31d5f552e793c10d5e8025",
+      "git": "065ec2190192164a31d7fbf834ea6c1711f1ba0f"
+    },
+    {
+      "path": "assets/sky.zip",
+      "hash": "028d7db56dc7948207e8653b550082fcb29bc842caa231042cd414814fb23a9b",
+      "git": "b2a127d0d8c0d06621d9f7127b59285482b2239b"
+    },
+    {
+      "path": "assets/python/moons.png",
+      "hash": "f18ea7d48b211dcbd5d7310e77bf44fe8b37fed40bc35efe0170fb3105c17034",
+      "git": "6a369eb35f6cfecb43cb7be64fd2ee9298977f83"
+    },
+    {
+      "path": "assets/packages/humanize-4.17.0-py3-none-any.whl",
+      "hash": "02d0899527760efe18011944f882df4970943b4cdff7b5a0ba7fed43a576ef98",
+      "git": "e4af56a2a43ba5eb463f6002f90ab0532014f802"
+    }
+  ]
+}

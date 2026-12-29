@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="portable.md demo" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="45.8214" lon="6.2546"><ele>1424</ele><name>Chalet</name><desc>Parking and water</desc><sym>Lodge</sym></wpt>
+  <wpt lat="45.826077" lon="6.266427"><ele>1999</ele><name>Refuge</name><desc>Meals in summer</desc><sym>Shelter</sym></wpt>
+  <wpt lat="45.8306" lon="6.2745"><ele>2351</ele><name>Summit</name><desc>View over the lake</desc><sym>Summit</sym></wpt>
+  <trk><name>Ridge path</name><type>hiking</type><trkseg>
+    <trkpt lat="45.8214" lon="6.2546"><ele>1424</ele></trkpt>
+    <trkpt lat="45.821579" lon="6.255877"><ele>1463</ele></trkpt>
+    <trkpt lat="45.821605" lon="6.256972"><ele>1496</ele></trkpt>
+    <trkpt lat="45.821542" lon="6.25779"><ele>1528</ele></trkpt>
+    <trkpt lat="45.821471" lon="6.258299"><ele>1559</ele></trkpt>
+    <trkpt lat="45.821468" lon="6.258535"><ele>1589</ele></trkpt>
+    <trkpt lat="45.821591" lon="6.258588"><ele>1619</ele></trkpt>
+    <trkpt lat="45.821868" lon="6.25858"><ele>1648</ele></trkpt>
+    <trkpt lat="45.822291" lon="6.258638"><ele>1676</ele></trkpt>
+    <trkpt lat="45.822825" lon="6.258867"><ele>1704</ele></trkpt>
+    <trkpt lat="45.823412" lon="6.259328"><ele>1732</ele></trkpt>
+    <trkpt lat="45.823988" lon="6.260029"><ele>1760</ele></trkpt>
+    <trkpt lat="45.824495" lon="6.260926"><ele>1787</ele></trkpt>
+    <trkpt lat="45.824896" lon="6.261938"><ele>1814</ele></trkpt>
+    <trkpt lat="45.825179" lon="6.262967"><ele>1841</ele></trkpt>
+    <trkpt lat="45.825357" lon="6.263918"><ele>1868</ele></trkpt>
+    <trkpt lat="45.825465" lon="6.264723"><ele>1894</ele></trkpt>
+    <trkpt lat="45.82555" lon="6.26535"><ele>1921</ele></trkpt>
+    <trkpt lat="45.825658" lon="6.265809"><ele>1947</ele></trkpt>
+    <trkpt lat="45.825827" lon="6.266146"><ele>1973</ele></trkpt>
+    <trkpt lat="45.826077" lon="6.266427"><ele>1999</ele></trkpt>
+    <trkpt lat="45.826407" lon="6.266724"><ele>2025</ele></trkpt>
+    <trkpt lat="45.826801" lon="6.267096"><ele>2051</ele></trkpt>
+    <trkpt lat="45.827227" lon="6.267579"><ele>2076</ele></trkpt>
+    <trkpt lat="45.827654" lon="6.268178"><ele>2102</ele></trkpt>
+    <trkpt lat="45.828052" lon="6.268872"><ele>2127</ele></trkpt>
+    <trkpt lat="45.828404" lon="6.269619"><ele>2152</ele></trkpt>
+    <trkpt lat="45.828705" lon="6.270373"><ele>2177</ele></trkpt>
+    <trkpt lat="45.828966" lon="6.27109"><ele>2202</ele></trkpt>
+    <trkpt lat="45.829204" lon="6.271747"><ele>2227</ele></trkpt>
+    <trkpt lat="45.829441" lon="6.27234"><ele>2252</ele></trkpt>
+    <trkpt lat="45.829694" lon="6.272883"><ele>2277</ele></trkpt>
+    <trkpt lat="45.829974" lon="6.273405"><ele>2302</ele></trkpt>
+    <trkpt lat="45.830279" lon="6.273936"><ele>2326</ele></trkpt>
+    <trkpt lat="45.8306" lon="6.2745"><ele>2351</ele></trkpt>
+  </trkseg></trk>
+</gpx>

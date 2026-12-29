@@ -1,0 +1,37 @@
+# Under the hood
+
+> The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.
+
+## Pages
+
+- [Under the hood](index.md): The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.
+- [Everything at once](pages/everything/index.md)
+- [Glossary](pages/terms/index.md)
+- [References](pages/sources/index.md)
+
+## Text
+
+- [Marked](pages/marked/index.md)
+- [Highlight.js](pages/highlight/index.md)
+- [KaTeX](pages/katex/index.md)
+
+## Pictures
+
+- [Mermaid](pages/mermaid/index.md)
+- [Excalidraw](pages/excalidraw/index.md)
+- [model-viewer](pages/model_viewer/index.md)
+
+## Data
+
+- [Observable Plot](pages/plot/index.md)
+- [MapLibre GL](pages/maplibre/index.md)
+- [PDF.js](pages/pdfjs/index.md)
+
+## Layout
+
+- [d3-force-3d](pages/force/index.md)
+- [Paged.js](pages/paged/index.md)
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

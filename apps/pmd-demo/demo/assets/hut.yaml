@@ -1,0 +1,8 @@
+# The hut at the foot of the ridge (made up)
+name: Ridge hut
+beds: 18
+open:
+  from: 2026-06-06
+  to: 2026-10-04
+meals: [breakfast, soup, supper]
+water: true

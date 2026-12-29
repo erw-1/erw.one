@@ -1,0 +1,8 @@
+# The settings of an imaginary telescope
+[telescope]
+name = "East dome"
+mirror_m = 0.6
+
+[camera]
+cooling_c = -40
+filters = ["red", "green", "blue"]

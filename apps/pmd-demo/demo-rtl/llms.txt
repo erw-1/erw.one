@@ -1,0 +1,14 @@
+# نجوم بأسماء عربية
+
+> ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه.
+
+## Pages
+
+- [نجوم بأسماء عربية](index.md): ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه.
+- [قائمة النجوم](pages/stars/index.md)
+- [اللمعان](pages/brightness/index.md)
+- [المصطلحات](pages/glossary/index.md)
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

@@ -1,0 +1,40 @@
+{
+  "pmd": 1,
+  "title": "Tides",
+  "theme": "light",
+  "accent": "#1f6f8b",
+  "reader": {
+    "seeAlso": false,
+    "pageNav": "sequence",
+    "sidebarHome": true,
+    "tocTitle": "in-this-article",
+    "print": true,
+    "font": "serif",
+    "pageNumbers": "1.1 {title}",
+    "headingNumbers": "{page}.1 {title}",
+    "numberColor": "accent-75",
+    "figureFormat": "Figure {page}.1 — {caption}",
+    "tableFormat": "Table {page}.1 — {caption}",
+    "equationFormat": "({page}.1)",
+    "footerText": "Tides, a short book. Printed from the same file as this page.",
+    "externalIcon": false,
+    "externalNewTab": false,
+    "phone": {
+      "graph": false
+    }
+  },
+  "site": {
+    "visibility": "public",
+    "description": "A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.",
+    "themeColor": "#ffffff",
+    "icon": "assets/icon.svg",
+    "ogType": "book",
+    "shareTitle": "Tides, a short book",
+    "shareImage": "assets/cover.webp",
+    "shareImageWidth": "1200",
+    "shareImageHeight": "630",
+    "shareImageAlt": "A dark blue curve of springs and neaps over pale water",
+    "twitterCard": "summary_large_image",
+    "showFavicon": true
+  }
+}

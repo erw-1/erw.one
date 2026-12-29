@@ -1,0 +1,13 @@
+# Bread
+
+> A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.
+
+## Pages
+
+- [Bread](index.md): A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.
+- [The day it takes](pages/day/index.md)
+- [What goes wrong](pages/wrong/index.md)
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

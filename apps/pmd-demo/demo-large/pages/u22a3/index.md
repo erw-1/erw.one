@@ -1,0 +1,18 @@
+---
+title: "U+22A3 Left tack"
+description: "U+22A3, Left tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+updated: "2026-12-29"
+lang: "en"
+---
+
+# Left tack
+
+<p class="glyph">&#8867;</p>
+
+| | |
+| --- | --- |
+| Code point | U+22A3, number 8,867 |
+| Kind | math |
+| Direction | follows its neighbors |
+| In UTF-8 | `E2` `8A` `A3` |
+| In HTML | `&#x22A3;` |

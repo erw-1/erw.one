@@ -1,0 +1,19 @@
+{
+  "pmd": 1,
+  "title": "نجوم بأسماء عربية",
+  "lang": "ar",
+  "accent": "#d9a441",
+  "reader": {
+    "print": true,
+    "footerText": "الأسماء من صور الكواكب، والأقدار تقريبية."
+  },
+  "site": {
+    "visibility": "public",
+    "description": "ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه.",
+    "dir": "rtl",
+    "themeColor": "#1e1e1e",
+    "icon": "assets/icon.svg",
+    "shareTitle": "نجوم بأسماء عربية",
+    "showFavicon": true
+  }
+}

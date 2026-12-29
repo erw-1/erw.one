@@ -1,0 +1,33 @@
+{
+  "pmd": 1,
+  "title": "Carnet du jardin",
+  "lang": "fr",
+  "accent": "#6fa35c",
+  "reader": {
+    "seeAlsoLimit": 4,
+    "journalRecent": 8,
+    "tocTitle": "outline",
+    "searchButton": true,
+    "titleTags": true,
+    "density": "compact",
+    "numberColor": "main-50",
+    "footerText": "Un potager de 48 m², noté jour après jour."
+  },
+  "site": {
+    "visibility": "public",
+    "description": "Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.",
+    "themeColor": "#1e1e1e",
+    "icon": "assets/icon.svg",
+    "shareTitle": "Carnet du jardin",
+    "showFavicon": true
+  },
+  "authoring": {
+    "journalStructure": {
+      "year": "simple-folder",
+      "month": "page",
+      "week": "skip",
+      "day": "h2",
+      "weekNumber": "year"
+    }
+  }
+}

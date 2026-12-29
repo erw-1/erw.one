@@ -1,0 +1,9 @@
+planet,kind,distance_au,year_days,radius_km,mass_earths
+Mercury,rocky,0.387,88,2440,0.055
+Venus,rocky,0.723,225,6052,0.815
+Earth,rocky,1,365,6371,1
+Mars,rocky,1.524,687,3390,0.107
+Jupiter,gas giant,5.203,4333,69911,317.8
+Saturn,gas giant,9.537,10759,58232,95.2
+Uranus,ice giant,19.19,30687,25362,14.5
+Neptune,ice giant,30.07,60190,24622,17.1

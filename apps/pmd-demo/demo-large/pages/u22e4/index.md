@@ -1,0 +1,18 @@
+---
+title: "U+22E4 Square image of or not equal to"
+description: "U+22E4, Square image of or not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+updated: "2026-12-29"
+lang: "en"
+---
+
+# Square image of or not equal to
+
+<p class="glyph">&#8932;</p>
+
+| | |
+| --- | --- |
+| Code point | U+22E4, number 8,932 |
+| Kind | math |
+| Direction | follows its neighbors |
+| In UTF-8 | `E2` `8B` `A4` |
+| In HTML | `&#x22E4;` |

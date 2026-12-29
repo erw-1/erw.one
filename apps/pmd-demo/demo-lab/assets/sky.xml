@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sky>
+	<planet name="Mercury" kind="rocky" radius="2440"/>
+	<planet name="Venus" kind="rocky" radius="6052"/>
+	<planet name="Earth" kind="rocky" radius="6371"/>
+	<planet name="Mars" kind="rocky" radius="3390"/>
+	<planet name="Jupiter" kind="gas giant" radius="69911"/>
+	<planet name="Saturn" kind="gas giant" radius="58232"/>
+	<planet name="Uranus" kind="ice giant" radius="25362"/>
+	<planet name="Neptune" kind="ice giant" radius="24622"/>
+</sky>

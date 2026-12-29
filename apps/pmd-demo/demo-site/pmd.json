@@ -1,0 +1,93 @@
+{
+  "pmd": 1,
+  "title": "Under the hood",
+  "accent": "#8b7cf6",
+  "editorLink": false,
+  "emoji": [
+    {
+      "alias": "gear",
+      "src": "assets/icon.svg"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "one-page",
+      "title": "How a page is drawn",
+      "pages": [
+        "marked",
+        "highlight",
+        "katex",
+        "mermaid"
+      ]
+    }
+  ],
+  "reader": {
+    "seeAlsoLimit": 3,
+    "seeAlsoTags": false,
+    "pageNav": "off",
+    "journeyPrompt": false,
+    "breadcrumbs": false,
+    "glossaryPage": false,
+    "referencesPage": false,
+    "figuresPage": false,
+    "tocTitle": "on-this-page",
+    "headerCollapse": true,
+    "headerLinks": [
+      {
+        "label": "Marked on GitHub",
+        "url": "https://github.com/markedjs/marked",
+        "stats": true
+      },
+      {
+        "label": "All of them",
+        "url": "#/everything",
+        "icon": "assets/icon.svg"
+      },
+      {
+        "label": "portable.md",
+        "url": "https://portable.md/",
+        "icon": "none"
+      }
+    ],
+    "readingWidth": "full",
+    "footerText": "Each library keeps its own license.",
+    "footerLinks": [
+      {
+        "label": "All libraries",
+        "url": "#/everything"
+      },
+      {
+        "label": "Glossary",
+        "url": "#/terms"
+      },
+      {
+        "label": "The list, as a file",
+        "url": "assets/libraries.csv"
+      },
+      {
+        "label": "portable.md",
+        "url": "https://portable.md/"
+      },
+      {
+        "label": "Write to us",
+        "url": "mailto:hello@example.com"
+      }
+    ],
+    "linkPreviews": false,
+    "phone": {
+      "toc": false,
+      "search": true,
+      "headerCollapse": false
+    }
+  },
+  "site": {
+    "visibility": "public",
+    "description": "The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.",
+    "themeColor": "#14121f",
+    "icon": "assets/icon.svg",
+    "shareTitle": "Under the hood of portable.md",
+    "shareDescription": "What draws the text, the code, the math, the diagrams, the maps and the models of a page.",
+    "showLogo": true,
+    "showFavicon": true
+  }
+}

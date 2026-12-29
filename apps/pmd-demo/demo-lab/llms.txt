@@ -1,0 +1,24 @@
+# The lab
+
+> Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.
+
+## Pages
+
+- [The lab](index.md): Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.
+- [SQL on files](pages/sql/index.md)
+- [Libraries by name](pages/libraries/index.md)
+- [React components](pages/react/index.md)
+- [Graphs](pages/graphs/index.md)
+- [Imports](pages/imports/index.md)
+- [Files of the project](pages/files/index.md)
+- [Data from other sites](pages/remote/index.md)
+- [Pages from other sites](pages/embeds/index.md): A map and a video of other sites, embedded in the page, each with a plain link beside it.
+
+## Python with packages
+
+- [Python with packages](pages/python/index.md)
+- [A package of its own](pages/packages/index.md)
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

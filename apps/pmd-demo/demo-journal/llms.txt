@@ -1,0 +1,29 @@
+# Carnet du jardin
+
+> Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.
+
+## Pages
+
+- [Carnet du jardin](index.md): Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.
+- [Le plan du jardin](pages/plan/index.md)
+- [Récoltes](pages/recoltes/index.md)
+
+## Journal
+
+- [Journal](pages/journal/index.md)
+- [Décembre 2026](pages/journal-2026-12/index.md): Décembre 2026 au potager, en 5 notes. Bilan.
+- [Novembre 2026](pages/journal-2026-11/index.md): Novembre 2026 au potager, en 4 notes. Le jardin se couvre.
+- [Octobre 2026](pages/journal-2026-10/index.md): Octobre 2026 au potager, en 4 notes. On range.
+- [Septembre 2026](pages/journal-2026-09/index.md): Septembre 2026 au potager, en 4 notes. On rentre les réserves.
+- [Août 2026](pages/journal-2026-08/index.md): Août 2026 au potager, en 5 notes. Le mois des bocaux.
+- [Juillet 2026](pages/journal-2026-07/index.md): Juillet 2026 au potager, en 5 notes. Chaleur et arrosage.
+- [Juin 2026](pages/journal-2026-06/index.md): Juin 2026 au potager, en 4 notes. Les longues soirées.
+- [Mai 2026](pages/journal-2026-05/index.md): Mai 2026 au potager, en 5 notes. Tout sort.
+- [Avril 2026](pages/journal-2026-04/index.md): Avril 2026 au potager, en 4 notes. On plante, on couvre, on découvre.
+- [Mars 2026](pages/journal-2026-03/index.md): Mars 2026 au potager, en 5 notes. La terre se réchauffe.
+- [Février 2026](pages/journal-2026-02/index.md): Février 2026 au potager, en 4 notes. Les premiers semis, à l'abri.
+- [Janvier 2026](pages/journal-2026-01/index.md): Janvier 2026 au potager, en 4 notes. Le mois des plans.
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written

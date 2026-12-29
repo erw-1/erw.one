@@ -1,0 +1,58 @@
+# portable.md demo
+
+> A visual tour of everything the portable.md reader can show, and every way to change how it looks and moves.
+
+## Pages
+
+- [portable.md demo](index.md): A visual tour of everything the portable.md reader can show: text, callouts, tables, code, math, 35 diagram types, media, Canvas, queries, and every way to change the reader's look and navigation.
+- [Glossary](pages/demo_glossary/index.md)
+- [References](pages/demo_references/index.md)
+
+## 📖 Content
+
+- [📖 Content](pages/content/index.md): Seventeen kinds of content a portable.md page can hold.
+- [Text and typography](pages/text/index.md)
+- [Links and addresses](pages/links/index.md)
+- [Callouts and spoilers](pages/callouts/index.md)
+- [Columns, tables and alignment](pages/layout/index.md)
+- [Code](pages/code/index.md)
+- [Code that runs](pages/running/index.md)
+- [Math](pages/math/index.md)
+- [Diagrams](pages/diagrams/index.md)
+- [Flows and structure](pages/diagrams_flow/index.md)
+- [Time, plans and journeys](pages/diagrams_time/index.md)
+- [Data and charts](pages/diagrams_data/index.md)
+- [Maps and strategy](pages/diagrams_maps/index.md)
+- [Media](pages/media/index.md)
+- [Images and emoji](pages/images/index.md)
+- [Video and audio](pages/video_audio/index.md)
+- [Documents and data](pages/documents/index.md)
+- [3D models](pages/models/index.md)
+- [Drawings](pages/drawings/index.md)
+- [Maps](pages/maps/index.md)
+- [Map backgrounds](pages/maps_more/index.md)
+- [Charts](pages/charts/index.md)
+- [More charts](pages/charts_more/index.md)
+- [Seamless viewers](pages/seamless/index.md)
+- [Page queries](pages/queries/index.md)
+- [Canvas](pages/canvas/index.md)
+- [Footnotes, citations and glossary terms](pages/notes/index.md)
+- [Transclusion](pages/transclusion/index.md)
+- [A reusable source](pages/transclusion_source/index.md): A block and a section written once, which the Transclusion page includes from here.
+- [Presentation](pages/presentation/index.md)
+- [Slides between rules](pages/slides_rules/index.md)
+- [HTML and embedded pages](pages/html/index.md)
+- [Scripts and the Power API](pages/power/index.md)
+- [Captions and cross-references](pages/captions/index.md)
+
+## Look and navigation
+
+- [Look and navigation](pages/look/index.md): Every way to change how the portable.md reader looks and moves: theme, table of contents, tree, page graph and the reading surface.
+- [Theme, accent and custom CSS](pages/theme/index.md)
+- [Table of contents](pages/toc/index.md)
+- [Tree shapes](pages/tree/index.md)
+- [The bottom](pages/depth7/index.md)
+- [Page graph](pages/graph/index.md)
+- [Reading surface](pages/reading/index.md)
+- [A long read](pages/long_read/index.md)
+- [Per-page options](pages/page_options/index.md)

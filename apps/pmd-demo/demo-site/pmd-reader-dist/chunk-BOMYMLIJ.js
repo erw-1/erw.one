@@ -1,0 +1,1 @@
+import{A as r,T as l}from"./chunk-NNOUXI3A.js";var e=r(async()=>{let o=await l(),t=o?.plot?o:o?.default;if(typeof t?.plot!="function")throw new Error("The chart library did not start.");return t});export{e as a};

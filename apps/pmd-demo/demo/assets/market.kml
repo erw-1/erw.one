@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Saturday market</name>
+    <Placemark>
+      <name>Morning bread</name>
+      <ExtendedData>
+        <Data name="stall"><value>bakery</value></Data>
+        <Data name="opens"><value>6:30</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126085,45.898439</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Alpine cheeses</name>
+      <ExtendedData>
+        <Data name="stall"><value>cheese</value></Data>
+        <Data name="opens"><value>8:00</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126472,45.898439</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Orchard fruit</name>
+      <ExtendedData>
+        <Data name="stall"><value>fruit</value></Data>
+        <Data name="opens"><value>7:30</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126859,45.898439</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Espresso cart</name>
+      <ExtendedData>
+        <Data name="stall"><value>coffee</value></Data>
+        <Data name="opens"><value>6:00</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126859,45.898619</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Wild flowers</name>
+      <ExtendedData>
+        <Data name="stall"><value>flowers</value></Data>
+        <Data name="opens"><value>9:00</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126859,45.898799</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Rye and spelt</name>
+      <ExtendedData>
+        <Data name="stall"><value>bakery</value></Data>
+        <Data name="opens"><value>6:30</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126472,45.898799</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Goat cheese</name>
+      <ExtendedData>
+        <Data name="stall"><value>cheese</value></Data>
+        <Data name="opens"><value>8:00</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126085,45.898799</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Berries</name>
+      <ExtendedData>
+        <Data name="stall"><value>fruit</value></Data>
+        <Data name="opens"><value>7:30</value></Data>
+      </ExtendedData>
+      <Point><coordinates>6.126085,45.898619</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>
