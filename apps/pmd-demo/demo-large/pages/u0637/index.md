@@ -1,6 +1,7 @@
 ---
 title: "U+0637 Arabic letter tah"
 description: "U+0637, Arabic letter tah. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0637/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0128 Latin capital letter i with tilde"
 description: "U+0128, Latin capital letter i with tilde. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0128/"
 updated: "2026-12-29"
 lang: "en"
 ---

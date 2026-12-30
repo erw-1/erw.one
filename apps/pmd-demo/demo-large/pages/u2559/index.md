@@ -1,6 +1,7 @@
 ---
 title: "U+2559 Box drawings up double and right single"
 description: "U+2559, Box drawings up double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2559/"
 updated: "2026-12-29"
 lang: "en"
 ---

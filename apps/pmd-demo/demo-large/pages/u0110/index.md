@@ -1,6 +1,7 @@
 ---
 title: "U+0110 Latin capital letter d with stroke"
 description: "U+0110, Latin capital letter d with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0110/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+03BF Greek small letter omicron"
 description: "U+03BF, Greek small letter omicron. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03bf/"
 updated: "2026-12-29"
 lang: "en"
 ---

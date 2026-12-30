@@ -1,6 +1,7 @@
 ---
 title: "U+0166 Latin capital letter t with stroke"
 description: "U+0166, Latin capital letter t with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0166/"
 updated: "2026-12-29"
 lang: "en"
 ---

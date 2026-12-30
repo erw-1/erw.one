@@ -1,5 +1,6 @@
 ---
 title: "Theme, accent and custom CSS"
+url: "https://erw.one/apps/pmd-demo/demo/pages/theme/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+22E9 Succeeds but not equivalent to"
 description: "U+22E9, Succeeds but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22e9/"
 updated: "2026-12-29"
 lang: "en"
 ---

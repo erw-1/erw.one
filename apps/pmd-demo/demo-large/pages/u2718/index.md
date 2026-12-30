@@ -1,6 +1,7 @@
 ---
 title: "U+2718 Heavy ballot x"
 description: "U+2718, Heavy ballot x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2718/"
 updated: "2026-12-29"
 lang: "en"
 ---

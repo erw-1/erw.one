@@ -1,6 +1,7 @@
 ---
 title: "U+0103 Latin small letter a with breve"
 description: "U+0103, Latin small letter a with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0103/"
 updated: "2026-12-29"
 lang: "en"
 ---

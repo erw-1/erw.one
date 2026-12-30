@@ -1,6 +1,7 @@
 ---
 title: "U+255C Box drawings up double and left single"
 description: "U+255C, Box drawings up double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u255c/"
 updated: "2026-12-29"
 lang: "en"
 ---

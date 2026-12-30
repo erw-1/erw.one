@@ -1,6 +1,7 @@
 ---
 title: "U+21FB Rightwards arrow with double vertical stroke"
 description: "U+21FB, Rightwards arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21fb/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+229B Circled asterisk operator"
 description: "U+229B, Circled asterisk operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u229b/"
 updated: "2026-12-29"
 lang: "en"
 ---

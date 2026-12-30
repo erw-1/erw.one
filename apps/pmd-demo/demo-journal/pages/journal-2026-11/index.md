@@ -1,6 +1,7 @@
 ---
 title: "Novembre 2026"
 description: "Novembre 2026 au potager, en 4 notes. Le jardin se couvre."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-11/"
 updated: "2026-11-29"
 lang: "fr"
 ---

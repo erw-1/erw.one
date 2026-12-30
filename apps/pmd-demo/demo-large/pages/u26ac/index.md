@@ -1,6 +1,7 @@
 ---
 title: "U+26AC Medium small white circle"
 description: "U+26AC, Medium small white circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26ac/"
 updated: "2026-12-29"
 lang: "en"
 ---

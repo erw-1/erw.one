@@ -1,6 +1,7 @@
 ---
 title: "U+2575 Box drawings light up"
 description: "U+2575, Box drawings light up. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2575/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Libraries by name"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/libraries/"
 updated: "2026-12-29"
 lang: "en"
 ---
@@ -32,7 +33,7 @@ const table = aq.from(await FileAttachment("assets/moons.csv").csv({typed: true}
   .groupby("planet")
   .rollup({moons: d => aq.op.count(), widest: d => aq.op.max(d.radius_km)})
   .orderby(aq.desc("moons"));
-display(Inputs.table(table.objects()));
+display(Inputs.table(table.objects(), {select: false}));
 ```
 
 ## Leaflet

@@ -1,5 +1,6 @@
 ---
 title: "Canvas"
+url: "https://erw.one/apps/pmd-demo/demo/pages/canvas/"
 updated: "2026-12-29"
 lang: "en"
 ---

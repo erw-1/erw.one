@@ -1,6 +1,7 @@
 ---
 title: "U+274B Heavy eight teardrop-spoked propeller asterisk"
 description: "U+274B, Heavy eight teardrop-spoked propeller asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u274b/"
 updated: "2026-12-29"
 lang: "en"
 ---

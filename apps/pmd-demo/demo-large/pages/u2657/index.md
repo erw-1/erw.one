@@ -1,6 +1,7 @@
 ---
 title: "U+2657 White chess bishop"
 description: "U+2657, White chess bishop. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2657/"
 updated: "2026-12-29"
 lang: "en"
 ---

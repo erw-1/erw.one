@@ -1,6 +1,7 @@
 ---
 title: "U+0132 Latin capital ligature ij"
 description: "U+0132, Latin capital ligature ij. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0132/"
 updated: "2026-12-29"
 lang: "en"
 ---

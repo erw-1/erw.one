@@ -1,6 +1,7 @@
 ---
 title: "U+015C Latin capital letter s with circumflex"
 description: "U+015C, Latin capital letter s with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u015c/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+223E Inverted lazy s"
 description: "U+223E, Inverted lazy s. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u223e/"
 updated: "2026-12-29"
 lang: "en"
 ---

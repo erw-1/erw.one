@@ -2,6 +2,8 @@
 
 > A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-minimal/
+
 ## Pages
 
 - [Bread](index.md): A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.

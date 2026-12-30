@@ -1,5 +1,6 @@
 ---
 title: "Highlight.js"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/highlight/"
 updated: "2026-12-29"
 lang: "en"
 ---

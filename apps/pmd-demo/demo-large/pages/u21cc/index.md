@@ -1,6 +1,7 @@
 ---
 title: "U+21CC Rightwards harpoon over leftwards harpoon"
 description: "U+21CC, Rightwards harpoon over leftwards harpoon. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21cc/"
 updated: "2026-12-29"
 lang: "en"
 ---

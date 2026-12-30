@@ -44,6 +44,7 @@
   ],
   "reader": {
     "print": true,
+    "baseMaps": true,
     "footerText": "Every page, table and diagram in this demo is plain Markdown.",
     "footerLinks": [
       {
@@ -54,8 +55,7 @@
         "label": "Page graph",
         "url": "#/graph"
       }
-    ],
-    "baseMaps": true
+    ]
   },
   "site": {
     "visibility": "public",

@@ -1,6 +1,7 @@
 ---
 title: "U+26CE Ophiuchus"
 description: "U+26CE, Ophiuchus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26ce/"
 updated: "2026-12-29"
 lang: "en"
 ---

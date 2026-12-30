@@ -1,6 +1,7 @@
 ---
 title: "U+2561 Box drawings vertical single and left double"
 description: "U+2561, Box drawings vertical single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2561/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+256C Box drawings double vertical and horizontal"
 description: "U+256C, Box drawings double vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u256c/"
 updated: "2026-12-29"
 lang: "en"
 ---

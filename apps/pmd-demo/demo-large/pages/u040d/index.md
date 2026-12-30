@@ -1,6 +1,7 @@
 ---
 title: "U+040D Cyrillic capital letter i with grave"
 description: "U+040D, Cyrillic capital letter i with grave. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u040d/"
 updated: "2026-12-29"
 lang: "en"
 ---

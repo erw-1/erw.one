@@ -1,6 +1,7 @@
 ---
 title: "U+2572 Box drawings light diagonal upper left to lower right"
 description: "U+2572, Box drawings light diagonal upper left to lower right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2572/"
 updated: "2026-12-29"
 lang: "en"
 ---

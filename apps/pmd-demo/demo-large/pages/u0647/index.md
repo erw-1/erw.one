@@ -1,6 +1,7 @@
 ---
 title: "U+0647 Arabic letter heh"
 description: "U+0647, Arabic letter heh. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0647/"
 updated: "2026-12-29"
 lang: "en"
 ---

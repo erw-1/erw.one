@@ -1,6 +1,7 @@
 ---
 title: "U+0139 Latin capital letter l with acute"
 description: "U+0139, Latin capital letter l with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0139/"
 updated: "2026-12-29"
 lang: "en"
 ---

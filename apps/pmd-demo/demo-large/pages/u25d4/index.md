@@ -1,6 +1,7 @@
 ---
 title: "U+25D4 Circle with upper right quadrant black"
 description: "U+25D4, Circle with upper right quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25d4/"
 updated: "2026-12-29"
 lang: "en"
 ---

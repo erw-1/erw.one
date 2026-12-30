@@ -1,6 +1,7 @@
 ---
 title: "U+2514 Box drawings light up and right"
 description: "U+2514, Box drawings light up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2514/"
 updated: "2026-12-29"
 lang: "en"
 ---

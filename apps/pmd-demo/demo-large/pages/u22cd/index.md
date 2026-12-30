@@ -1,6 +1,7 @@
 ---
 title: "U+22CD Reversed tilde equals"
 description: "U+22CD, Reversed tilde equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22cd/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0638 Arabic letter zah"
 description: "U+0638, Arabic letter zah. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0638/"
 updated: "2026-12-29"
 lang: "en"
 ---

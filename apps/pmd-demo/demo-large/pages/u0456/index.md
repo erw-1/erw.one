@@ -1,6 +1,7 @@
 ---
 title: "U+0456 Cyrillic small letter byelorussian-ukrainian i"
 description: "U+0456, Cyrillic small letter byelorussian-ukrainian i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0456/"
 updated: "2026-12-29"
 lang: "en"
 ---

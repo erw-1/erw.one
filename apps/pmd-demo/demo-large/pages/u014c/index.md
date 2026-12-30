@@ -1,6 +1,7 @@
 ---
 title: "U+014C Latin capital letter o with macron"
 description: "U+014C, Latin capital letter o with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u014c/"
 updated: "2026-12-29"
 lang: "en"
 ---

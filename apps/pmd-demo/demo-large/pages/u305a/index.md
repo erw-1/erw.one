@@ -1,6 +1,7 @@
 ---
 title: "U+305A Hiragana letter zu"
 description: "U+305A, Hiragana letter zu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u305a/"
 updated: "2026-12-29"
 lang: "en"
 ---

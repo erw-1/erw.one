@@ -1,6 +1,7 @@
 ---
 title: "U+039F Greek capital letter omicron"
 description: "U+039F, Greek capital letter omicron. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u039f/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+278E Dingbat negative circled sans-serif digit five"
 description: "U+278E, Dingbat negative circled sans-serif digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u278e/"
 updated: "2026-12-29"
 lang: "en"
 ---

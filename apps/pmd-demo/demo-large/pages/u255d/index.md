@@ -1,6 +1,7 @@
 ---
 title: "U+255D Box drawings double up and left"
 description: "U+255D, Box drawings double up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u255d/"
 updated: "2026-12-29"
 lang: "en"
 ---

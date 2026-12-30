@@ -1,6 +1,7 @@
 ---
 title: "U+30C5 Katakana letter du"
 description: "U+30C5, Katakana letter du. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30c5/"
 updated: "2026-12-29"
 lang: "en"
 ---

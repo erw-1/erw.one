@@ -1,6 +1,7 @@
 ---
 title: "U+2270 Neither less-than nor equal to"
 description: "U+2270, Neither less-than nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2270/"
 updated: "2026-12-29"
 lang: "en"
 ---

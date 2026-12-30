@@ -1,0 +1,15 @@
+{
+  "name": "Every character",
+  "short_name": "Every character",
+  "description": "Unicode characters, a page each: a large project to test the reader with.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

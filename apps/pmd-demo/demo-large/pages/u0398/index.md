@@ -1,6 +1,7 @@
 ---
 title: "U+0398 Greek capital letter theta"
 description: "U+0398, Greek capital letter theta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0398/"
 updated: "2026-12-29"
 lang: "en"
 ---

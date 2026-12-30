@@ -1,6 +1,7 @@
 ---
 title: "U+216A Roman numeral eleven"
 description: "U+216A, Roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u216a/"
 updated: "2026-12-29"
 lang: "en"
 ---

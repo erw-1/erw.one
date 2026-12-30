@@ -1,6 +1,7 @@
 ---
 title: "Mai 2026"
 description: "Mai 2026 au potager, en 5 notes. Tout sort."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-05/"
 updated: "2026-05-30"
 lang: "fr"
 ---

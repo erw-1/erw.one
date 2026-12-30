@@ -1,5 +1,6 @@
 ---
 title: "Currency"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-currency/"
 updated: "2026-12-29"
 lang: "en"
 ---

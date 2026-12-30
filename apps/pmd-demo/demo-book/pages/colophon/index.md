@@ -1,5 +1,6 @@
 ---
 title: "Colophon"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/colophon/"
 updated: "2026-12-29"
 lang: "en"
 ---

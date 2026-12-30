@@ -1,6 +1,7 @@
 ---
 title: "U+0428 Cyrillic capital letter sha"
 description: "U+0428, Cyrillic capital letter sha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0428/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2190 Leftwards arrow"
 description: "U+2190, Leftwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2190/"
 updated: "2026-12-29"
 lang: "en"
 ---

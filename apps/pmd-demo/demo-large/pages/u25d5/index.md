@@ -1,6 +1,7 @@
 ---
 title: "U+25D5 Circle with all but upper left quadrant black"
 description: "U+25D5, Circle with all but upper left quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25d5/"
 updated: "2026-12-29"
 lang: "en"
 ---

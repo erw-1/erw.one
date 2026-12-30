@@ -1,6 +1,7 @@
 ---
 title: "U+21A7 Downwards arrow from bar"
 description: "U+21A7, Downwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21a7/"
 updated: "2026-12-29"
 lang: "en"
 ---

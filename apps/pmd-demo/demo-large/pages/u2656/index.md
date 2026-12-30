@@ -1,6 +1,7 @@
 ---
 title: "U+2656 White chess rook"
 description: "U+2656, White chess rook. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2656/"
 updated: "2026-12-29"
 lang: "en"
 ---

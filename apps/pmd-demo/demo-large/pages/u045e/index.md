@@ -1,6 +1,7 @@
 ---
 title: "U+045E Cyrillic small letter short u"
 description: "U+045E, Cyrillic small letter short u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u045e/"
 updated: "2026-12-29"
 lang: "en"
 ---

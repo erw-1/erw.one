@@ -1,6 +1,7 @@
 ---
 title: "U+304F Hiragana letter ku"
 description: "U+304F, Hiragana letter ku. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u304f/"
 updated: "2026-12-29"
 lang: "en"
 ---

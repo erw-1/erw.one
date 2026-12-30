@@ -1,6 +1,7 @@
 ---
 title: "U+268E Digram for lesser yang"
 description: "U+268E, Digram for lesser yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u268e/"
 updated: "2026-12-29"
 lang: "en"
 ---

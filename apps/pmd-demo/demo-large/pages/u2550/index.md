@@ -1,6 +1,7 @@
 ---
 title: "U+2550 Box drawings double horizontal"
 description: "U+2550, Box drawings double horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2550/"
 updated: "2026-12-29"
 lang: "en"
 ---

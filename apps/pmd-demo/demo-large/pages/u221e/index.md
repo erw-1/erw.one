@@ -1,6 +1,7 @@
 ---
 title: "U+221E Infinity"
 description: "U+221E, Infinity. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u221e/"
 updated: "2026-12-29"
 lang: "en"
 ---

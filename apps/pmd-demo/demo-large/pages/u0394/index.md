@@ -1,6 +1,7 @@
 ---
 title: "U+0394 Greek capital letter delta"
 description: "U+0394, Greek capital letter delta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0394/"
 updated: "2026-12-29"
 lang: "en"
 ---

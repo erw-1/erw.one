@@ -1,6 +1,7 @@
 ---
 title: "U+2021 Double dagger"
 description: "U+2021, Double dagger. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2021/"
 updated: "2026-12-29"
 lang: "en"
 ---

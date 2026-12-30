@@ -1,6 +1,7 @@
 ---
 title: "U+2765 Rotated heavy black heart bullet"
 description: "U+2765, Rotated heavy black heart bullet. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2765/"
 updated: "2026-12-29"
 lang: "en"
 ---

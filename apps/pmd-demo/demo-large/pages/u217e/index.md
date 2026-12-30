@@ -1,6 +1,7 @@
 ---
 title: "U+217E Small roman numeral five hundred"
 description: "U+217E, Small roman numeral five hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u217e/"
 updated: "2026-12-29"
 lang: "en"
 ---

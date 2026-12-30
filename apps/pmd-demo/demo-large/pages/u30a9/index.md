@@ -1,6 +1,7 @@
 ---
 title: "U+30A9 Katakana letter small o"
 description: "U+30A9, Katakana letter small o. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30a9/"
 updated: "2026-12-29"
 lang: "en"
 ---

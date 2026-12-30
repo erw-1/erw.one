@@ -1,6 +1,7 @@
 ---
 title: "U+016A Latin capital letter u with macron"
 description: "U+016A, Latin capital letter u with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u016a/"
 updated: "2026-12-29"
 lang: "en"
 ---

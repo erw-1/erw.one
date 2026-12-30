@@ -1,6 +1,7 @@
 ---
 title: "U+0144 Latin small letter n with acute"
 description: "U+0144, Latin small letter n with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0144/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0169 Latin small letter u with tilde"
 description: "U+0169, Latin small letter u with tilde. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0169/"
 updated: "2026-12-29"
 lang: "en"
 ---

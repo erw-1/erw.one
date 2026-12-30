@@ -1,6 +1,7 @@
 ---
 title: "U+26DB Heavy white down-pointing triangle"
 description: "U+26DB, Heavy white down-pointing triangle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26db/"
 updated: "2026-12-29"
 lang: "en"
 ---

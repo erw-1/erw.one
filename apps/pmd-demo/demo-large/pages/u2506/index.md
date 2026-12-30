@@ -1,6 +1,7 @@
 ---
 title: "U+2506 Box drawings light triple dash vertical"
 description: "U+2506, Box drawings light triple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2506/"
 updated: "2026-12-29"
 lang: "en"
 ---

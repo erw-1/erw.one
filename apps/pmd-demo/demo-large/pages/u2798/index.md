@@ -1,6 +1,7 @@
 ---
 title: "U+2798 Heavy south east arrow"
 description: "U+2798, Heavy south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2798/"
 updated: "2026-12-29"
 lang: "en"
 ---

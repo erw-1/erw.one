@@ -1,6 +1,7 @@
 ---
 title: "U+0042 Latin capital letter b"
 description: "U+0042, Latin capital letter b. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0042/"
 updated: "2026-12-29"
 lang: "en"
 ---

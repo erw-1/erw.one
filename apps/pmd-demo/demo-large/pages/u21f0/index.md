@@ -1,6 +1,7 @@
 ---
 title: "U+21F0 Rightwards white arrow from wall"
 description: "U+21F0, Rightwards white arrow from wall. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21f0/"
 updated: "2026-12-29"
 lang: "en"
 ---

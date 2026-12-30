@@ -1,6 +1,7 @@
 ---
 title: "U+00BA Masculine ordinal indicator"
 description: "U+00BA, Masculine ordinal indicator. Letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ba/"
 updated: "2026-12-29"
 lang: "en"
 ---

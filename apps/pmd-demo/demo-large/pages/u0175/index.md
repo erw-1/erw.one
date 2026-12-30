@@ -1,6 +1,7 @@
 ---
 title: "U+0175 Latin small letter w with circumflex"
 description: "U+0175, Latin small letter w with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0175/"
 updated: "2026-12-29"
 lang: "en"
 ---

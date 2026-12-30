@@ -1,6 +1,7 @@
 ---
 title: "U+269C Fleur-de-lis"
 description: "U+269C, Fleur-de-lis. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u269c/"
 updated: "2026-12-29"
 lang: "en"
 ---

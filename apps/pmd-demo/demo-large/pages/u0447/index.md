@@ -1,6 +1,7 @@
 ---
 title: "U+0447 Cyrillic small letter che"
 description: "U+0447, Cyrillic small letter che. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0447/"
 updated: "2026-12-29"
 lang: "en"
 ---

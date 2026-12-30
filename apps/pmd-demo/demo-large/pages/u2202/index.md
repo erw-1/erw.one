@@ -1,6 +1,7 @@
 ---
 title: "U+2202 Partial differential"
 description: "U+2202, Partial differential. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2202/"
 updated: "2026-12-29"
 lang: "en"
 ---

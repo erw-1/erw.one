@@ -1,6 +1,7 @@
 ---
 title: "U+00D1 Latin capital letter n with tilde"
 description: "U+00D1, Latin capital letter n with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00d1/"
 updated: "2026-12-29"
 lang: "en"
 ---

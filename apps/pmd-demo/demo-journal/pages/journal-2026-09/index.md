@@ -1,6 +1,7 @@
 ---
 title: "Septembre 2026"
 description: "Septembre 2026 au potager, en 4 notes. On rentre les réserves."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-09/"
 updated: "2026-09-27"
 lang: "fr"
 ---

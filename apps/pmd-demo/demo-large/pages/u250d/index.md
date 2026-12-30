@@ -1,6 +1,7 @@
 ---
 title: "U+250D Box drawings down light and right heavy"
 description: "U+250D, Box drawings down light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u250d/"
 updated: "2026-12-29"
 lang: "en"
 ---

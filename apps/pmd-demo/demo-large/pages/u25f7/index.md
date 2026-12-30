@@ -1,6 +1,7 @@
 ---
 title: "U+25F7 White circle with upper right quadrant"
 description: "U+25F7, White circle with upper right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25f7/"
 updated: "2026-12-29"
 lang: "en"
 ---

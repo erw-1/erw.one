@@ -1,6 +1,7 @@
 ---
 title: "U+25BC Black down-pointing triangle"
 description: "U+25BC, Black down-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25bc/"
 updated: "2026-12-29"
 lang: "en"
 ---

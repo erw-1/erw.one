@@ -1,5 +1,6 @@
 ---
 title: "Media"
+url: "https://erw.one/apps/pmd-demo/demo/pages/media/"
 updated: "2026-12-29"
 lang: "en"
 ---

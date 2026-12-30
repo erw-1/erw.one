@@ -1,6 +1,7 @@
 ---
 title: "U+30DC Katakana letter bo"
 description: "U+30DC, Katakana letter bo. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30dc/"
 updated: "2026-12-29"
 lang: "en"
 ---

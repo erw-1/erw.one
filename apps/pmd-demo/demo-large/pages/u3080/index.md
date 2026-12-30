@@ -1,6 +1,7 @@
 ---
 title: "U+3080 Hiragana letter mu"
 description: "U+3080, Hiragana letter mu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3080/"
 updated: "2026-12-29"
 lang: "en"
 ---

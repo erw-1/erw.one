@@ -1,6 +1,7 @@
 ---
 title: "U+2182 Roman numeral ten thousand"
 description: "U+2182, Roman numeral ten thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2182/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Page queries"
+url: "https://erw.one/apps/pmd-demo/demo/pages/queries/"
 updated: "2026-10-03"
 lang: "en"
 ---
@@ -30,7 +31,7 @@ A page query selects real pages by their metadata and draws the result. Every vi
 | Page | Updated | Tags |
 | --- | --- | --- |
 | [Callouts and spoilers](../../pages/callouts/index.md) | 2026-12-29 | gallery |
-| [Canvas](../../pages/canvas/index.md) | 2026-12-29 | gallery,interactive |
+| [Canvas](../../pages/canvas/index.md) | 2026-12-29 | gallery, interactive |
 | [Code](../../pages/code/index.md) | 2026-09-30 | gallery |
 | [Columns, tables and alignment](../../pages/layout/index.md) | 2026-12-29 | gallery |
 | [Diagrams](../../pages/diagrams/index.md) | 2026-10-04 | gallery |

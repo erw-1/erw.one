@@ -1,6 +1,7 @@
 ---
 title: "U+257E Box drawings heavy left and light right"
 description: "U+257E, Box drawings heavy left and light right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u257e/"
 updated: "2026-12-29"
 lang: "en"
 ---

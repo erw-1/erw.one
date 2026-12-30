@@ -1,6 +1,7 @@
 ---
 title: "U+26E5 Right-handed interlaced pentagram"
 description: "U+26E5, Right-handed interlaced pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26e5/"
 updated: "2026-12-29"
 lang: "en"
 ---

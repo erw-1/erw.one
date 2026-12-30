@@ -1,6 +1,7 @@
 ---
 title: "U+03C6 Greek small letter phi"
 description: "U+03C6, Greek small letter phi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03c6/"
 updated: "2026-12-29"
 lang: "en"
 ---

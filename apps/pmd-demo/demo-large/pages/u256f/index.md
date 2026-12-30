@@ -1,6 +1,7 @@
 ---
 title: "U+256F Box drawings light arc up and left"
 description: "U+256F, Box drawings light arc up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u256f/"
 updated: "2026-12-29"
 lang: "en"
 ---

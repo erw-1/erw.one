@@ -1,6 +1,7 @@
 ---
 title: "U+226B Much greater-than"
 description: "U+226B, Much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u226b/"
 updated: "2026-12-29"
 lang: "en"
 ---

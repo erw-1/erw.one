@@ -1,6 +1,7 @@
 ---
 title: "U+2156 Vulgar fraction two fifths"
 description: "U+2156, Vulgar fraction two fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2156/"
 updated: "2026-12-29"
 lang: "en"
 ---

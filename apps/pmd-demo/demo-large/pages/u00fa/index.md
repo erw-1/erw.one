@@ -1,6 +1,7 @@
 ---
 title: "U+00FA Latin small letter u with acute"
 description: "U+00FA, Latin small letter u with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00fa/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Files of the project"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/files/"
 updated: "2026-12-29"
 lang: "en"
 ---
@@ -13,7 +14,7 @@ lang: "en"
 ```js run echo
 const book = await FileAttachment("assets/sky.xlsx").xlsx();
 display(book.sheetNames);
-display(Inputs.table(book.sheet("Moons", {headers: true}), {rows: 6}));
+display(Inputs.table(book.sheet("Moons", {headers: true}), {rows: 6, select: false}));
 ```
 
 ## An archive

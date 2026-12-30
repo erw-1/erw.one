@@ -1,6 +1,7 @@
 ---
 title: "U+22DB Greater-than equal to or less-than"
 description: "U+22DB, Greater-than equal to or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22db/"
 updated: "2026-12-29"
 lang: "en"
 ---

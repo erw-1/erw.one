@@ -1,6 +1,7 @@
 ---
 title: "U+225A Equiangular to"
 description: "U+225A, Equiangular to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u225a/"
 updated: "2026-12-29"
 lang: "en"
 ---

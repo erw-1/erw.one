@@ -1,6 +1,7 @@
 ---
 title: "U+0057 Latin capital letter w"
 description: "U+0057, Latin capital letter w. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0057/"
 updated: "2026-12-29"
 lang: "en"
 ---

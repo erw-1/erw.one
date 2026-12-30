@@ -1,6 +1,7 @@
 ---
 title: "U+263F Mercury"
 description: "U+263F, Mercury. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u263f/"
 updated: "2026-12-29"
 lang: "en"
 ---

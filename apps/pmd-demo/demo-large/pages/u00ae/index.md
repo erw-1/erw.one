@@ -1,6 +1,7 @@
 ---
 title: "U+00AE Registered sign"
 description: "U+00AE, Registered sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ae/"
 updated: "2026-12-29"
 lang: "en"
 ---

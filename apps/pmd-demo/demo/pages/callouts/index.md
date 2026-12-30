@@ -1,5 +1,6 @@
 ---
 title: "Callouts and spoilers"
+url: "https://erw.one/apps/pmd-demo/demo/pages/callouts/"
 updated: "2026-12-29"
 lang: "en"
 ---

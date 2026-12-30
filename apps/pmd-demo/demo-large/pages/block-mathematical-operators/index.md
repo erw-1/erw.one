@@ -1,5 +1,6 @@
 ---
 title: "Mathematical Operators"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-mathematical-operators/"
 updated: "2026-12-29"
 lang: "en"
 ---

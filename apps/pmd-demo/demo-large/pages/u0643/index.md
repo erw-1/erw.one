@@ -1,6 +1,7 @@
 ---
 title: "U+0643 Arabic letter kaf"
 description: "U+0643, Arabic letter kaf. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0643/"
 updated: "2026-12-29"
 lang: "en"
 ---

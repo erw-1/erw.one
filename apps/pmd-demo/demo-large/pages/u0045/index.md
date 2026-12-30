@@ -1,6 +1,7 @@
 ---
 title: "U+0045 Latin capital letter e"
 description: "U+0045, Latin capital letter e. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0045/"
 updated: "2026-12-29"
 lang: "en"
 ---

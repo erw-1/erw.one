@@ -1,6 +1,7 @@
 ---
 title: "U+217F Small roman numeral one thousand"
 description: "U+217F, Small roman numeral one thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u217f/"
 updated: "2026-12-29"
 lang: "en"
 ---

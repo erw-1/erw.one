@@ -1,6 +1,7 @@
 ---
 title: "U+03AB Greek capital letter upsilon with dialytika"
 description: "U+03AB, Greek capital letter upsilon with dialytika. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03ab/"
 updated: "2026-12-29"
 lang: "en"
 ---

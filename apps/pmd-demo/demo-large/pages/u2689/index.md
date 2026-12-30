@@ -1,6 +1,7 @@
 ---
 title: "U+2689 Black circle with two white dots"
 description: "U+2689, Black circle with two white dots. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2689/"
 updated: "2026-12-29"
 lang: "en"
 ---

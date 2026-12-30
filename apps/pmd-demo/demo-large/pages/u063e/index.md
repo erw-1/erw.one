@@ -1,6 +1,7 @@
 ---
 title: "U+063E Arabic letter farsi yeh with two dots above"
 description: "U+063E, Arabic letter farsi yeh with two dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u063e/"
 updated: "2026-12-29"
 lang: "en"
 ---

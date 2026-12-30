@@ -1,6 +1,7 @@
 ---
 title: "U+0076 Latin small letter v"
 description: "U+0076, Latin small letter v. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0076/"
 updated: "2026-12-29"
 lang: "en"
 ---

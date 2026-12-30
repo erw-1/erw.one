@@ -1,6 +1,7 @@
 ---
 title: "U+2248 Almost equal to"
 description: "U+2248, Almost equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2248/"
 updated: "2026-12-29"
 lang: "en"
 ---

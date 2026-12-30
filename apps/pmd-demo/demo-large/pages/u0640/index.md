@@ -1,6 +1,7 @@
 ---
 title: "U+0640 Arabic tatweel"
 description: "U+0640, Arabic tatweel. Modifier letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0640/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0632 Arabic letter zain"
 description: "U+0632, Arabic letter zain. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0632/"
 updated: "2026-12-29"
 lang: "en"
 ---

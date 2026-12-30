@@ -1,6 +1,7 @@
 ---
 title: "U+2191 Upwards arrow"
 description: "U+2191, Upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2191/"
 updated: "2026-12-29"
 lang: "en"
 ---

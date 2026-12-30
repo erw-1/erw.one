@@ -1,6 +1,7 @@
 ---
 title: "U+00CA Latin capital letter e with circumflex"
 description: "U+00CA, Latin capital letter e with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ca/"
 updated: "2026-12-29"
 lang: "en"
 ---

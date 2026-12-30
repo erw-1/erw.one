@@ -1,6 +1,7 @@
 ---
 title: "U+275E Heavy double comma quotation mark ornament"
 description: "U+275E, Heavy double comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u275e/"
 updated: "2026-12-29"
 lang: "en"
 ---

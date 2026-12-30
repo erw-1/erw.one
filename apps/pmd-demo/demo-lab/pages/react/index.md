@@ -1,5 +1,6 @@
 ---
 title: "React components"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/react/"
 updated: "2026-12-29"
 lang: "en"
 ---

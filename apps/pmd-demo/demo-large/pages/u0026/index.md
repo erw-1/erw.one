@@ -1,6 +1,7 @@
 ---
 title: "U+0026 Ampersand"
 description: "U+0026, Ampersand. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0026/"
 updated: "2026-12-29"
 lang: "en"
 ---

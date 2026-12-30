@@ -1,6 +1,7 @@
 ---
 title: "U+03BA Greek small letter kappa"
 description: "U+03BA, Greek small letter kappa. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03ba/"
 updated: "2026-12-29"
 lang: "en"
 ---

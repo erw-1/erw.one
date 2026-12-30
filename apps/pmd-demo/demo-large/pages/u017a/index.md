@@ -1,6 +1,7 @@
 ---
 title: "U+017A Latin small letter z with acute"
 description: "U+017A, Latin small letter z with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u017a/"
 updated: "2026-12-29"
 lang: "en"
 ---

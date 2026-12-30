@@ -1,5 +1,6 @@
 ---
 title: "Springs and neaps"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/springs/"
 updated: "2026-12-29"
 lang: "en"
 ---

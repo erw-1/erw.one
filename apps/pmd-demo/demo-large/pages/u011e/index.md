@@ -1,6 +1,7 @@
 ---
 title: "U+011E Latin capital letter g with breve"
 description: "U+011E, Latin capital letter g with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u011e/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2640 Female sign"
 description: "U+2640, Female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2640/"
 updated: "2026-12-29"
 lang: "en"
 ---

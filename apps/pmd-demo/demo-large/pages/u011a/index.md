@@ -1,6 +1,7 @@
 ---
 title: "U+011A Latin capital letter e with caron"
 description: "U+011A, Latin capital letter e with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u011a/"
 updated: "2026-12-29"
 lang: "en"
 ---

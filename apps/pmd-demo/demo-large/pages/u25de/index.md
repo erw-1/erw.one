@@ -1,6 +1,7 @@
 ---
 title: "U+25DE Lower right quadrant circular arc"
 description: "U+25DE, Lower right quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25de/"
 updated: "2026-12-29"
 lang: "en"
 ---

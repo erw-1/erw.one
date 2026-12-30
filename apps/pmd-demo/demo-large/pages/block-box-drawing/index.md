@@ -1,5 +1,6 @@
 ---
 title: "Box Drawing"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-box-drawing/"
 updated: "2026-12-29"
 lang: "en"
 ---

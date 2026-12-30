@@ -1,6 +1,7 @@
 ---
 title: "U+2577 Box drawings light down"
 description: "U+2577, Box drawings light down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2577/"
 updated: "2026-12-29"
 lang: "en"
 ---

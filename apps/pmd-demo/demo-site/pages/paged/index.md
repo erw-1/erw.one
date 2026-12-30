@@ -1,5 +1,6 @@
 ---
 title: "Paged.js"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/paged/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+306B Hiragana letter ni"
 description: "U+306B, Hiragana letter ni. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u306b/"
 updated: "2026-12-29"
 lang: "en"
 ---

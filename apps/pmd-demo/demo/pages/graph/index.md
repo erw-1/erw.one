@@ -1,5 +1,6 @@
 ---
 title: "Page graph"
+url: "https://erw.one/apps/pmd-demo/demo/pages/graph/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0024 Dollar sign"
 description: "U+0024, Dollar sign. Currency of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0024/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "اللمعان"
+url: "https://erw.one/apps/pmd-demo/demo-rtl/pages/brightness/"
 updated: "2026-12-29"
 lang: "ar"
 ---

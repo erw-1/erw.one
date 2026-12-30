@@ -1,6 +1,7 @@
 ---
 title: "U+013F Latin capital letter l with middle dot"
 description: "U+013F, Latin capital letter l with middle dot. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u013f/"
 updated: "2026-12-29"
 lang: "en"
 ---

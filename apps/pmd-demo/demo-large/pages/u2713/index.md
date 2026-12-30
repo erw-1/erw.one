@@ -1,6 +1,7 @@
 ---
 title: "U+2713 Check mark"
 description: "U+2713, Check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2713/"
 updated: "2026-12-29"
 lang: "en"
 ---

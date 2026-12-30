@@ -1,6 +1,7 @@
 ---
 title: "U+26D8 Black left lane merge"
 description: "U+26D8, Black left lane merge. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26d8/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Footnotes, citations and glossary terms"
+url: "https://erw.one/apps/pmd-demo/demo/pages/notes/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2793 Dingbat negative circled sans-serif number ten"
 description: "U+2793, Dingbat negative circled sans-serif number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2793/"
 updated: "2026-12-29"
 lang: "en"
 ---

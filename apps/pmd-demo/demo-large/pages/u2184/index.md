@@ -1,6 +1,7 @@
 ---
 title: "U+2184 Latin small letter reversed c"
 description: "U+2184, Latin small letter reversed c. Lowercase letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2184/"
 updated: "2026-12-29"
 lang: "en"
 ---

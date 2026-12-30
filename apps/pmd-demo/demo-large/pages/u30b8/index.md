@@ -1,6 +1,7 @@
 ---
 title: "U+30B8 Katakana letter zi"
 description: "U+30B8, Katakana letter zi. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30b8/"
 updated: "2026-12-29"
 lang: "en"
 ---

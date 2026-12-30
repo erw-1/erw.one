@@ -1,6 +1,7 @@
 ---
 title: "U+0137 Latin small letter k with cedilla"
 description: "U+0137, Latin small letter k with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0137/"
 updated: "2026-12-29"
 lang: "en"
 ---

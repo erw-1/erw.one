@@ -1,6 +1,7 @@
 ---
 title: "U+00F4 Latin small letter o with circumflex"
 description: "U+00F4, Latin small letter o with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00f4/"
 updated: "2026-12-29"
 lang: "en"
 ---

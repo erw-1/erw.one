@@ -1,6 +1,7 @@
 ---
 title: "U+250E Box drawings down heavy and right light"
 description: "U+250E, Box drawings down heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u250e/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0432 Cyrillic small letter ve"
 description: "U+0432, Cyrillic small letter ve. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0432/"
 updated: "2026-12-29"
 lang: "en"
 ---

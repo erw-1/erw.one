@@ -1,6 +1,7 @@
 ---
 title: "U+261D White up pointing index"
 description: "U+261D, White up pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u261d/"
 updated: "2026-12-29"
 lang: "en"
 ---

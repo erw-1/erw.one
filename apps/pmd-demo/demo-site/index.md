@@ -1,6 +1,7 @@
 ---
 title: "Under the hood"
 description: "The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is."
+url: "https://erw.one/apps/pmd-demo/demo-site/"
 updated: "2026-12-29"
 lang: "en"
 ---

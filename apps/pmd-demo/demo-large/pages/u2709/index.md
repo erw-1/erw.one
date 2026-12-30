@@ -1,6 +1,7 @@
 ---
 title: "U+2709 Envelope"
 description: "U+2709, Envelope. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2709/"
 updated: "2026-12-29"
 lang: "en"
 ---

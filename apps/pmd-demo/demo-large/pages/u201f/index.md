@@ -1,6 +1,7 @@
 ---
 title: "U+201F Double high-reversed-9 quotation mark"
 description: "U+201F, Double high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u201f/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Video and audio"
+url: "https://erw.one/apps/pmd-demo/demo/pages/video_audio/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+26C1 White draughts king"
 description: "U+26C1, White draughts king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26c1/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+038E Greek capital letter upsilon with tonos"
 description: "U+038E, Greek capital letter upsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u038e/"
 updated: "2026-12-29"
 lang: "en"
 ---

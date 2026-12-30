@@ -1,6 +1,7 @@
 ---
 title: "U+307C Hiragana letter bo"
 description: "U+307C, Hiragana letter bo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u307c/"
 updated: "2026-12-29"
 lang: "en"
 ---

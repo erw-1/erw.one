@@ -1,6 +1,7 @@
 ---
 title: "U+308D Hiragana letter ro"
 description: "U+308D, Hiragana letter ro. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u308d/"
 updated: "2026-12-29"
 lang: "en"
 ---

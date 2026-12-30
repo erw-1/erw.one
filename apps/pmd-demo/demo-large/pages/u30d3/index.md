@@ -1,6 +1,7 @@
 ---
 title: "U+30D3 Katakana letter bi"
 description: "U+30D3, Katakana letter bi. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30d3/"
 updated: "2026-12-29"
 lang: "en"
 ---

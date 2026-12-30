@@ -1,6 +1,7 @@
 ---
 title: "U+21DB Rightwards triple arrow"
 description: "U+21DB, Rightwards triple arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21db/"
 updated: "2026-12-29"
 lang: "en"
 ---

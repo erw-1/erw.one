@@ -1,6 +1,7 @@
 ---
 title: "U+2179 Small roman numeral ten"
 description: "U+2179, Small roman numeral ten. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2179/"
 updated: "2026-12-29"
 lang: "en"
 ---

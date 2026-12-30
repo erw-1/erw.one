@@ -1,6 +1,7 @@
 ---
 title: "U+216B Roman numeral twelve"
 description: "U+216B, Roman numeral twelve. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u216b/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2173 Small roman numeral four"
 description: "U+2173, Small roman numeral four. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2173/"
 updated: "2026-12-29"
 lang: "en"
 ---

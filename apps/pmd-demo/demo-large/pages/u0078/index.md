@@ -1,6 +1,7 @@
 ---
 title: "U+0078 Latin small letter x"
 description: "U+0078, Latin small letter x. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0078/"
 updated: "2026-12-29"
 lang: "en"
 ---

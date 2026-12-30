@@ -2582,10 +2582,10 @@ A whole page can be included too, named by its ID or by its title. This one incl
 <!--pmd
 id: "transclusion_source"
 title: "A reusable source"
+description: "A block and a section written once, which the Transclusion page includes from here."
 parent: "transclusion"
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "A block and a section written once, which the Transclusion page includes from here."
 -->
 # One maintained source
 

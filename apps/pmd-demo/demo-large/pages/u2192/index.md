@@ -1,6 +1,7 @@
 ---
 title: "U+2192 Rightwards arrow"
 description: "U+2192, Rightwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2192/"
 updated: "2026-12-29"
 lang: "en"
 ---

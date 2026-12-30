@@ -1,6 +1,7 @@
 {
   "pmd": 1,
   "title": "The lab",
+  "lang": "en",
   "accent": "#3fb68b",
   "scripts": true,
   "pythonPackages": [
@@ -16,8 +17,8 @@
     }
   ],
   "reader": {
-    "footerText": "These pages ask other sites for libraries and data. Without a connection they show their code.",
-    "baseMaps": true
+    "baseMaps": true,
+    "footerText": "These pages ask other sites for libraries and data. Without a connection they show their code."
   },
   "site": {
     "visibility": "public",

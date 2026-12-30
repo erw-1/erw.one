@@ -1,6 +1,7 @@
 ---
 title: "U+05DA Hebrew letter final kaf"
 description: "U+05DA, Hebrew letter final kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05da/"
 updated: "2026-12-29"
 lang: "en"
 ---

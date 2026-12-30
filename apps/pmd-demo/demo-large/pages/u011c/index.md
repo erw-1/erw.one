@@ -1,6 +1,7 @@
 ---
 title: "U+011C Latin capital letter g with circumflex"
 description: "U+011C, Latin capital letter g with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u011c/"
 updated: "2026-12-29"
 lang: "en"
 ---

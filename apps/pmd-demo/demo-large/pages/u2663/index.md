@@ -1,6 +1,7 @@
 ---
 title: "U+2663 Black club suit"
 description: "U+2663, Black club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2663/"
 updated: "2026-12-29"
 lang: "en"
 ---

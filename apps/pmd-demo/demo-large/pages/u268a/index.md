@@ -1,6 +1,7 @@
 ---
 title: "U+268A Monogram for yang"
 description: "U+268A, Monogram for yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u268a/"
 updated: "2026-12-29"
 lang: "en"
 ---

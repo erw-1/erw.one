@@ -1,6 +1,7 @@
 ---
 title: "U+256E Box drawings light arc down and left"
 description: "U+256E, Box drawings light arc down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u256e/"
 updated: "2026-12-29"
 lang: "en"
 ---

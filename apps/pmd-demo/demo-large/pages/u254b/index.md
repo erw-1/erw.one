@@ -1,6 +1,7 @@
 ---
 title: "U+254B Box drawings heavy vertical and horizontal"
 description: "U+254B, Box drawings heavy vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u254b/"
 updated: "2026-12-29"
 lang: "en"
 ---

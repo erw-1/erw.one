@@ -2,6 +2,8 @@
 
 > Unicode characters, a page each: a large project to test the reader with.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-large/
+
 ## Pages
 
 - [A page for every character](index.md): 1,886 Unicode characters, a page each: a large project to test the reader with.

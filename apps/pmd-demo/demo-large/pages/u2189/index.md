@@ -1,6 +1,7 @@
 ---
 title: "U+2189 Vulgar fraction zero thirds"
 description: "U+2189, Vulgar fraction zero thirds. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2189/"
 updated: "2026-12-29"
 lang: "en"
 ---

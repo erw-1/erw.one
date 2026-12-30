@@ -1,6 +1,7 @@
 ---
 title: "U+062D Arabic letter hah"
 description: "U+062D, Arabic letter hah. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u062d/"
 updated: "2026-12-29"
 lang: "en"
 ---

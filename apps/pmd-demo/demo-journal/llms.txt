@@ -2,6 +2,8 @@
 
 > Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-journal/
+
 ## Pages
 
 - [Carnet du jardin](index.md): Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.

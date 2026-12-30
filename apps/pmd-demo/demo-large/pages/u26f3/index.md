@@ -1,6 +1,7 @@
 ---
 title: "U+26F3 Flag in hole"
 description: "U+26F3, Flag in hole. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26f3/"
 updated: "2026-12-29"
 lang: "en"
 ---

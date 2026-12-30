@@ -1,6 +1,7 @@
 ---
 title: "U+0131 Latin small letter dotless i"
 description: "U+0131, Latin small letter dotless i. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0131/"
 updated: "2026-12-29"
 lang: "en"
 ---

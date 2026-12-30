@@ -1,6 +1,7 @@
 ---
 title: "U+2545 Box drawings left down heavy and right up light"
 description: "U+2545, Box drawings left down heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2545/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+30DA Katakana letter pe"
 description: "U+30DA, Katakana letter pe. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30da/"
 updated: "2026-12-29"
 lang: "en"
 ---

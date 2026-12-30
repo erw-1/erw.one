@@ -1,6 +1,7 @@
 ---
 title: "U+265B Black chess queen"
 description: "U+265B, Black chess queen. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u265b/"
 updated: "2026-12-29"
 lang: "en"
 ---

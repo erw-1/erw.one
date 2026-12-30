@@ -1,6 +1,7 @@
 ---
 title: "U+2168 Roman numeral nine"
 description: "U+2168, Roman numeral nine. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2168/"
 updated: "2026-12-29"
 lang: "en"
 ---

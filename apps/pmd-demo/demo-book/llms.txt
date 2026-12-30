@@ -2,6 +2,8 @@
 
 > A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-book/
+
 ## Pages
 
 - [Tides](index.md): A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.

@@ -1,6 +1,7 @@
 ---
 title: "U+2578 Box drawings heavy left"
 description: "U+2578, Box drawings heavy left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2578/"
 updated: "2026-12-29"
 lang: "en"
 ---

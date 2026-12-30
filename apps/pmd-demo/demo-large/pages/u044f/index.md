@@ -1,6 +1,7 @@
 ---
 title: "U+044F Cyrillic small letter ya"
 description: "U+044F, Cyrillic small letter ya. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u044f/"
 updated: "2026-12-29"
 lang: "en"
 ---

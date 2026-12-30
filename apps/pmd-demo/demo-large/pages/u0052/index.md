@@ -1,6 +1,7 @@
 ---
 title: "U+0052 Latin capital letter r"
 description: "U+0052, Latin capital letter r. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0052/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+221C Fourth root"
 description: "U+221C, Fourth root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u221c/"
 updated: "2026-12-29"
 lang: "en"
 ---

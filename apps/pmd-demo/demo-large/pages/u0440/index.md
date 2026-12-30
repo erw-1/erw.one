@@ -1,6 +1,7 @@
 ---
 title: "U+0440 Cyrillic small letter er"
 description: "U+0440, Cyrillic small letter er. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0440/"
 updated: "2026-12-29"
 lang: "en"
 ---

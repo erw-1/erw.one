@@ -1,6 +1,7 @@
 ---
 title: "U+263B Black smiling face"
 description: "U+263B, Black smiling face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u263b/"
 updated: "2026-12-29"
 lang: "en"
 ---

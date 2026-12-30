@@ -1,6 +1,7 @@
 ---
 title: "U+043A Cyrillic small letter ka"
 description: "U+043A, Cyrillic small letter ka. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u043a/"
 updated: "2026-12-29"
 lang: "en"
 ---

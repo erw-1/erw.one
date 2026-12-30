@@ -1,6 +1,7 @@
 ---
 title: "U+0437 Cyrillic small letter ze"
 description: "U+0437, Cyrillic small letter ze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0437/"
 updated: "2026-12-29"
 lang: "en"
 ---

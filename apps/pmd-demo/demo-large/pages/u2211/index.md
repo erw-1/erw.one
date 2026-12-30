@@ -1,6 +1,7 @@
 ---
 title: "U+2211 N-ary summation"
 description: "U+2211, N-ary summation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2211/"
 updated: "2026-12-29"
 lang: "en"
 ---

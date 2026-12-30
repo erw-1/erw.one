@@ -1,6 +1,7 @@
 ---
 title: "U+2524 Box drawings light vertical and left"
 description: "U+2524, Box drawings light vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2524/"
 updated: "2026-12-29"
 lang: "en"
 ---

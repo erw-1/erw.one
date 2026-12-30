@@ -1,6 +1,7 @@
 ---
 title: "U+266D Music flat sign"
 description: "U+266D, Music flat sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u266d/"
 updated: "2026-12-29"
 lang: "en"
 ---

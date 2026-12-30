@@ -1,6 +1,7 @@
 ---
 title: "U+2696 Scales"
 description: "U+2696, Scales. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2696/"
 updated: "2026-12-29"
 lang: "en"
 ---

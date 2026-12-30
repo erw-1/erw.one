@@ -1,6 +1,7 @@
 ---
 title: "U+26CB White diamond in square"
 description: "U+26CB, White diamond in square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26cb/"
 updated: "2026-12-29"
 lang: "en"
 ---

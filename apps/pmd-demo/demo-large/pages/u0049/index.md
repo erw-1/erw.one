@@ -1,6 +1,7 @@
 ---
 title: "U+0049 Latin capital letter i"
 description: "U+0049, Latin capital letter i. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0049/"
 updated: "2026-12-29"
 lang: "en"
 ---

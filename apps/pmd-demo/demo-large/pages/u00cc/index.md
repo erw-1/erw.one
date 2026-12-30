@@ -1,6 +1,7 @@
 ---
 title: "U+00CC Latin capital letter i with grave"
 description: "U+00CC, Latin capital letter i with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00cc/"
 updated: "2026-12-29"
 lang: "en"
 ---

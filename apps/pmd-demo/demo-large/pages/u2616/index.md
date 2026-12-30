@@ -1,6 +1,7 @@
 ---
 title: "U+2616 White shogi piece"
 description: "U+2616, White shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2616/"
 updated: "2026-12-29"
 lang: "en"
 ---

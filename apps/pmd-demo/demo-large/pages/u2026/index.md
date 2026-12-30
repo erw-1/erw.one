@@ -1,6 +1,7 @@
 ---
 title: "U+2026 Horizontal ellipsis"
 description: "U+2026, Horizontal ellipsis. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2026/"
 updated: "2026-12-29"
 lang: "en"
 ---

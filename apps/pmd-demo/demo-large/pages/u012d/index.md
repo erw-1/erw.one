@@ -1,6 +1,7 @@
 ---
 title: "U+012D Latin small letter i with breve"
 description: "U+012D, Latin small letter i with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u012d/"
 updated: "2026-12-29"
 lang: "en"
 ---

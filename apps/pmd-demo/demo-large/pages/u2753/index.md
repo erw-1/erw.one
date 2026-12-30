@@ -1,6 +1,7 @@
 ---
 title: "U+2753 Black question mark ornament"
 description: "U+2753, Black question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2753/"
 updated: "2026-12-29"
 lang: "en"
 ---

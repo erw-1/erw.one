@@ -1,6 +1,7 @@
 ---
 title: "U+0448 Cyrillic small letter sha"
 description: "U+0448, Cyrillic small letter sha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0448/"
 updated: "2026-12-29"
 lang: "en"
 ---

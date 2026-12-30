@@ -1,6 +1,7 @@
 ---
 title: "U+0424 Cyrillic capital letter ef"
 description: "U+0424, Cyrillic capital letter ef. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0424/"
 updated: "2026-12-29"
 lang: "en"
 ---

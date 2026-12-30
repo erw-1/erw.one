@@ -1,6 +1,7 @@
 ---
 title: "U+22DE Equal to or precedes"
 description: "U+22DE, Equal to or precedes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22de/"
 updated: "2026-12-29"
 lang: "en"
 ---

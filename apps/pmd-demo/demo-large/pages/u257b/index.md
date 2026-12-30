@@ -1,6 +1,7 @@
 ---
 title: "U+257B Box drawings heavy down"
 description: "U+257B, Box drawings heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u257b/"
 updated: "2026-12-29"
 lang: "en"
 ---

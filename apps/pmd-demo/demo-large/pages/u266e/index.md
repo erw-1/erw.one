@@ -1,6 +1,7 @@
 ---
 title: "U+266E Music natural sign"
 description: "U+266E, Music natural sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u266e/"
 updated: "2026-12-29"
 lang: "en"
 ---

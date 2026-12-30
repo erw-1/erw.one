@@ -1,6 +1,7 @@
 ---
 title: "U+0625 Arabic letter alef with hamza below"
 description: "U+0625, Arabic letter alef with hamza below. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0625/"
 updated: "2026-12-29"
 lang: "en"
 ---

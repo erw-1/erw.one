@@ -1,6 +1,7 @@
 ---
 title: "U+21BB Clockwise open circle arrow"
 description: "U+21BB, Clockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21bb/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+016F Latin small letter u with ring above"
 description: "U+016F, Latin small letter u with ring above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u016f/"
 updated: "2026-12-29"
 lang: "en"
 ---

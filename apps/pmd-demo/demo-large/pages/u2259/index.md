@@ -1,6 +1,7 @@
 ---
 title: "U+2259 Estimates"
 description: "U+2259, Estimates. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2259/"
 updated: "2026-12-29"
 lang: "en"
 ---

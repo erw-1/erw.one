@@ -1,6 +1,7 @@
 ---
 title: "U+276A Medium flattened left parenthesis ornament"
 description: "U+276A, Medium flattened left parenthesis ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u276a/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+30E6 Katakana letter yu"
 description: "U+30E6, Katakana letter yu. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30e6/"
 updated: "2026-12-29"
 lang: "en"
 ---

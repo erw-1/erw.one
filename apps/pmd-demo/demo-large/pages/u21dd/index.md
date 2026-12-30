@@ -1,6 +1,7 @@
 ---
 title: "U+21DD Rightwards squiggle arrow"
 description: "U+21DD, Rightwards squiggle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21dd/"
 updated: "2026-12-29"
 lang: "en"
 ---

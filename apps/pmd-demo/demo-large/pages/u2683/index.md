@@ -1,6 +1,7 @@
 ---
 title: "U+2683 Die face-4"
 description: "U+2683, Die face-4. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2683/"
 updated: "2026-12-29"
 lang: "en"
 ---

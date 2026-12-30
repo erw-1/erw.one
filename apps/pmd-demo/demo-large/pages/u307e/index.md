@@ -1,6 +1,7 @@
 ---
 title: "U+307E Hiragana letter ma"
 description: "U+307E, Hiragana letter ma. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u307e/"
 updated: "2026-12-29"
 lang: "en"
 ---

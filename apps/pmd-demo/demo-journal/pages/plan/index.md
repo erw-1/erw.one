@@ -1,5 +1,6 @@
 ---
 title: "Le plan du jardin"
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/plan/"
 updated: "2026-12-28"
 lang: "fr"
 ---

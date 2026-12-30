@@ -1,6 +1,7 @@
 ---
 title: "U+30AB Katakana letter ka"
 description: "U+30AB, Katakana letter ka. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30ab/"
 updated: "2026-12-29"
 lang: "en"
 ---

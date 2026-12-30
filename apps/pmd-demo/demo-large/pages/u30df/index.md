@@ -1,6 +1,7 @@
 ---
 title: "U+30DF Katakana letter mi"
 description: "U+30DF, Katakana letter mi. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30df/"
 updated: "2026-12-29"
 lang: "en"
 ---

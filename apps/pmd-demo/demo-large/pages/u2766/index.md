@@ -1,6 +1,7 @@
 ---
 title: "U+2766 Floral heart"
 description: "U+2766, Floral heart. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2766/"
 updated: "2026-12-29"
 lang: "en"
 ---

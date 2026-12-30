@@ -1,5 +1,6 @@
 ---
 title: "Why the sea moves"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/why/"
 updated: "2026-12-29"
 lang: "en"
 ---

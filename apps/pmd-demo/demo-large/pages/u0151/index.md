@@ -1,6 +1,7 @@
 ---
 title: "U+0151 Latin small letter o with double acute"
 description: "U+0151, Latin small letter o with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0151/"
 updated: "2026-12-29"
 lang: "en"
 ---

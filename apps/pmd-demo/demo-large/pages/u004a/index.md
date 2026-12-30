@@ -1,6 +1,7 @@
 ---
 title: "U+004A Latin capital letter j"
 description: "U+004A, Latin capital letter j. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u004a/"
 updated: "2026-12-29"
 lang: "en"
 ---

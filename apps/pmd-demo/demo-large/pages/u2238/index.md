@@ -1,6 +1,7 @@
 ---
 title: "U+2238 Dot minus"
 description: "U+2238, Dot minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2238/"
 updated: "2026-12-29"
 lang: "en"
 ---

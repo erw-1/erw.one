@@ -1,6 +1,7 @@
 ---
 title: "Janvier 2026"
 description: "Janvier 2026 au potager, en 4 notes. Le mois des plans."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-01/"
 updated: "2026-01-31"
 lang: "fr"
 ---

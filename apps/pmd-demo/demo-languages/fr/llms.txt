@@ -1,0 +1,26 @@
+# Refuge des Marmottes
+
+> Le site d'un refuge de montagne en trois langues : comment y monter, comment s'y passe une nuit, ce qu'elle coûte.
+
+Base URL: https://erw.one/apps/pmd-demo/demo-languages/fr/
+
+## Pages
+
+- [Refuge des Marmottes](index.md): Un refuge de 38 places, à 2 310 m, et son site en trois langues.
+- [Monter au refuge](pages/getting_there/index.md): Trois heures de marche depuis Saint-Orin, et l'heure du dernier car.
+- [Les mots de la montagne](pages/words/index.md): Les quelques mots de ces pages qu'une première visite peut ignorer.
+- [Ce qu'il faut regarder](pages/look/index.md): Ce que fait un projet en plusieurs langues, et la page qui le montre.
+
+## Séjourner
+
+- [Une nuit au refuge](pages/night/index.md): Dîner à sept heures, extinction des feux à dix, et ceux qui se lèvent à quatre.
+- [Couchages et tarifs](pages/prices/index.md): Le prix d'une nuit, comment réserver et comment payer.
+
+## Everything in one file
+
+- [portable.fr.md](../portable.fr.md): every page in this language, as it is written
+
+## In other languages
+
+- [The Marmot Hut](../llms.txt): en
+- [Murmeltierhütte](../de/llms.txt): de

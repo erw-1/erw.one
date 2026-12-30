@@ -1,6 +1,7 @@
 ---
 title: "U+00D8 Latin capital letter o with stroke"
 description: "U+00D8, Latin capital letter o with stroke. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00d8/"
 updated: "2026-12-29"
 lang: "en"
 ---

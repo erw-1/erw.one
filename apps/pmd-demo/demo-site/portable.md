@@ -2,10 +2,10 @@
 id: "home"
 title: "Under the hood"
 kind: "home"
-updated: {"date":"2026-12-29"}
-showUpdated: false
 seoTitle: "Under the hood of portable.md"
 description: "The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is."
+updated: {"date":"2026-12-29"}
+showUpdated: false
 -->
 <div class="hero">
 
@@ -51,7 +51,7 @@ updated: {"date":"2026-12-29"}
 id: "marked"
 title: "Marked"
 parent: "group_text"
-tags: ["text","parser"]
+tags: ["text", "parser"]
 updated: {"date":"2026-12-29"}
 -->
 # Marked
@@ -79,7 +79,7 @@ It is the only library a page of plain text needs.
 id: "highlight"
 title: "Highlight.js"
 parent: "group_text"
-tags: ["text","color"]
+tags: ["text", "color"]
 updated: {"date":"2026-12-29"}
 -->
 # Highlight.js
@@ -105,7 +105,7 @@ A page without code does not load it.
 id: "katex"
 title: "KaTeX"
 parent: "group_text"
-tags: ["text","math"]
+tags: ["text", "math"]
 updated: {"date":"2026-12-29"}
 -->
 # KaTeX
@@ -138,7 +138,7 @@ updated: {"date":"2026-12-29"}
 id: "mermaid"
 title: "Mermaid"
 parent: "group_pictures"
-tags: ["diagram","text"]
+tags: ["diagram", "text"]
 updated: {"date":"2026-12-29"}
 -->
 # Mermaid
@@ -168,7 +168,7 @@ It is the heaviest of the libraries, so it waits until a diagram comes near the 
 id: "excalidraw"
 title: "Excalidraw"
 parent: "group_pictures"
-tags: ["diagram","drawing"]
+tags: ["diagram", "drawing"]
 updated: {"date":"2026-12-29"}
 -->
 # Excalidraw
@@ -255,7 +255,7 @@ Plot describes a chart as marks on scales: a bar for each row, a line through th
 id: "maplibre"
 title: "MapLibre GL"
 parent: "group_data"
-tags: ["data","space"]
+tags: ["data", "space"]
 updated: {"date":"2026-12-29"}
 -->
 # MapLibre GL

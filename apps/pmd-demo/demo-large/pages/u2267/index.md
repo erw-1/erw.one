@@ -1,6 +1,7 @@
 ---
 title: "U+2267 Greater-than over equal to"
 description: "U+2267, Greater-than over equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2267/"
 updated: "2026-12-29"
 lang: "en"
 ---

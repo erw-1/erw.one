@@ -1,6 +1,7 @@
 ---
 title: "U+041A Cyrillic capital letter ka"
 description: "U+041A, Cyrillic capital letter ka. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u041a/"
 updated: "2026-12-29"
 lang: "en"
 ---

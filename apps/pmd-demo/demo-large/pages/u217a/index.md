@@ -1,6 +1,7 @@
 ---
 title: "U+217A Small roman numeral eleven"
 description: "U+217A, Small roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u217a/"
 updated: "2026-12-29"
 lang: "en"
 ---

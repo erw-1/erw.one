@@ -1,0 +1,23 @@
+# Murmeltierhütte
+
+> Die Website einer Berghütte in drei Sprachen: der Weg hinauf, eine Nacht auf der Hütte, die Preise.
+
+Base URL: https://erw.one/apps/pmd-demo/demo-languages/de/
+
+## Pages
+
+- [Murmeltierhütte](index.md): Eine Berghütte mit 38 Betten auf 2310 m und ihre Website in drei Sprachen.
+- [Der Weg zur Hütte](pages/getting_there/index.md): Drei Stunden zu Fuß ab Saint-Orin, und wann der letzte Bus fährt.
+
+## Staying
+
+- [Eine Nacht auf der Hütte](pages/night/index.md): Abendessen um sieben, Hüttenruhe um zehn, und wer um vier aufsteht.
+
+## Everything in one file
+
+- [portable.de.md](../portable.de.md): every page in this language, as it is written
+
+## In other languages
+
+- [The Marmot Hut](../llms.txt): en
+- [Refuge des Marmottes](../fr/llms.txt): fr

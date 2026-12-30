@@ -1,5 +1,6 @@
 ---
 title: "Per-page options"
+url: "https://erw.one/apps/pmd-demo/demo/pages/page_options/"
 updated: "2026-12-29"
 lang: "en"
 ---

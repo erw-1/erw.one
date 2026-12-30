@@ -1,6 +1,7 @@
 ---
 title: "U+273A Sixteen pointed asterisk"
 description: "U+273A, Sixteen pointed asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u273a/"
 updated: "2026-12-29"
 lang: "en"
 ---

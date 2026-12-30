@@ -1,6 +1,7 @@
 ---
 title: "U+00BE Vulgar fraction three quarters"
 description: "U+00BE, Vulgar fraction three quarters. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00be/"
 updated: "2026-12-29"
 lang: "en"
 ---

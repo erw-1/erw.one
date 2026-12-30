@@ -1,6 +1,7 @@
 ---
 title: "U+254C Box drawings light double dash horizontal"
 description: "U+254C, Box drawings light double dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u254c/"
 updated: "2026-12-29"
 lang: "en"
 ---

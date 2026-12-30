@@ -1,6 +1,7 @@
 ---
 title: "Décembre 2026"
 description: "Décembre 2026 au potager, en 5 notes. Bilan."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-12/"
 updated: "2026-12-28"
 lang: "fr"
 ---

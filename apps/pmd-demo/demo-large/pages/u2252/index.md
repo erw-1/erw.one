@@ -1,6 +1,7 @@
 ---
 title: "U+2252 Approximately equal to or the image of"
 description: "U+2252, Approximately equal to or the image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2252/"
 updated: "2026-12-29"
 lang: "en"
 ---

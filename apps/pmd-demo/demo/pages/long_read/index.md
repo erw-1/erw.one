@@ -1,5 +1,6 @@
 ---
 title: "A long read"
+url: "https://erw.one/apps/pmd-demo/demo/pages/long_read/"
 updated: "2026-10-20"
 lang: "en"
 ---

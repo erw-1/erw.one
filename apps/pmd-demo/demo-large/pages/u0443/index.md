@@ -1,6 +1,7 @@
 ---
 title: "U+0443 Cyrillic small letter u"
 description: "U+0443, Cyrillic small letter u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0443/"
 updated: "2026-12-29"
 lang: "en"
 ---

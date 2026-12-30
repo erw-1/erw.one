@@ -1,6 +1,7 @@
 ---
 title: "Juin 2026"
 description: "Juin 2026 au potager, en 4 notes. Les longues soirées."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-06/"
 updated: "2026-06-27"
 lang: "fr"
 ---

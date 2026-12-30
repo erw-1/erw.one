@@ -1,6 +1,7 @@
 ---
 title: "U+27A8 Heavy concave-pointed black rightwards arrow"
 description: "U+27A8, Heavy concave-pointed black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u27a8/"
 updated: "2026-12-29"
 lang: "en"
 ---

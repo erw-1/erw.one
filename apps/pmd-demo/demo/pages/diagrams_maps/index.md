@@ -1,5 +1,6 @@
 ---
 title: "Maps and strategy"
+url: "https://erw.one/apps/pmd-demo/demo/pages/diagrams_maps/"
 updated: "2026-10-04"
 lang: "en"
 ---

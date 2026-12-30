@@ -1,6 +1,7 @@
 ---
 title: "U+041C Cyrillic capital letter em"
 description: "U+041C, Cyrillic capital letter em. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u041c/"
 updated: "2026-12-29"
 lang: "en"
 ---

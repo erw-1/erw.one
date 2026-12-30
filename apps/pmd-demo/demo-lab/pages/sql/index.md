@@ -1,5 +1,6 @@
 ---
 title: "SQL on files"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/sql/"
 updated: "2026-12-29"
 lang: "en"
 ---
@@ -30,7 +31,7 @@ const counted = await sky.sql`
   FROM moons m JOIN planets p ON p.planet = m.planet
   WHERE m.radius_km >= ${smallest}
   GROUP BY p.planet ORDER BY moons DESC, p.planet`;
-display(Inputs.table(counted));
+display(Inputs.table(counted, {select: false}));
 ```
 
 ## SQLite, from one file
@@ -41,5 +42,5 @@ const file = FileAttachment("assets/sky.sqlite").sqlite();
 
 ```js run echo
 const far = await file.query("SELECT name, planet, period_days FROM moons WHERE period_days > 10 ORDER BY period_days DESC");
-display(Inputs.table(far));
+display(Inputs.table(far, {select: false}));
 ```

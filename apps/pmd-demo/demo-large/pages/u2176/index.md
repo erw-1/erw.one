@@ -1,6 +1,7 @@
 ---
 title: "U+2176 Small roman numeral seven"
 description: "U+2176, Small roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2176/"
 updated: "2026-12-29"
 lang: "en"
 ---

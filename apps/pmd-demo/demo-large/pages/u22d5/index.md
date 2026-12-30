@@ -1,6 +1,7 @@
 ---
 title: "U+22D5 Equal and parallel to"
 description: "U+22D5, Equal and parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22d5/"
 updated: "2026-12-29"
 lang: "en"
 ---

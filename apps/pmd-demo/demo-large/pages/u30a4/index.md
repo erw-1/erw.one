@@ -1,6 +1,7 @@
 ---
 title: "U+30A4 Katakana letter i"
 description: "U+30A4, Katakana letter i. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30a4/"
 updated: "2026-12-29"
 lang: "en"
 ---

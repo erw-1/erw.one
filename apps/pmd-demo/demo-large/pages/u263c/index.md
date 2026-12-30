@@ -1,6 +1,7 @@
 ---
 title: "U+263C White sun with rays"
 description: "U+263C, White sun with rays. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u263c/"
 updated: "2026-12-29"
 lang: "en"
 ---

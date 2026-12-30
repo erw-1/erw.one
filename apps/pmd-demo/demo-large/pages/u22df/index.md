@@ -1,6 +1,7 @@
 ---
 title: "U+22DF Equal to or succeeds"
 description: "U+22DF, Equal to or succeeds. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22df/"
 updated: "2026-12-29"
 lang: "en"
 ---

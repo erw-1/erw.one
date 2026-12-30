@@ -1,6 +1,7 @@
 ---
 title: "U+3059 Hiragana letter su"
 description: "U+3059, Hiragana letter su. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3059/"
 updated: "2026-12-29"
 lang: "en"
 ---

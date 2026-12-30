@@ -1,5 +1,6 @@
 ---
 title: "Scripts and the Power API"
+url: "https://erw.one/apps/pmd-demo/demo/pages/power/"
 updated: "2026-10-14"
 lang: "en"
 ---

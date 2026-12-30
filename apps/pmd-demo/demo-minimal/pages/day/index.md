@@ -1,5 +1,6 @@
 ---
 title: "The day it takes"
+url: "https://erw.one/apps/pmd-demo/demo-minimal/pages/day/"
 updated: "2026-12-29"
 lang: "en"
 ---

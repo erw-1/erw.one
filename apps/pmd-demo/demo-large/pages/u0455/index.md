@@ -1,6 +1,7 @@
 ---
 title: "U+0455 Cyrillic small letter dze"
 description: "U+0455, Cyrillic small letter dze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0455/"
 updated: "2026-12-29"
 lang: "en"
 ---

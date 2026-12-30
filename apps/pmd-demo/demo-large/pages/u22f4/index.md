@@ -1,6 +1,7 @@
 ---
 title: "U+22F4 Small element of with vertical bar at end of horizontal stroke"
 description: "U+22F4, Small element of with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22f4/"
 updated: "2026-12-29"
 lang: "en"
 ---

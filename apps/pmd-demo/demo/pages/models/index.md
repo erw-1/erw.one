@@ -1,5 +1,6 @@
 ---
 title: "3D models"
+url: "https://erw.one/apps/pmd-demo/demo/pages/models/"
 updated: "2026-12-29"
 lang: "en"
 ---

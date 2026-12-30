@@ -1,6 +1,7 @@
 ---
 title: "U+00A8 Diaeresis"
 description: "U+00A8, Diaeresis. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00a8/"
 updated: "2026-12-29"
 lang: "en"
 ---

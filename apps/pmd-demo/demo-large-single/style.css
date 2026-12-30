@@ -1,0 +1,38 @@
+/* A character on its own page, and all those of a block. */
+.glyph {
+	margin: 0.5rem 0;
+	font-size: clamp(6rem, 20vw, 10rem);
+	line-height: 1.3;
+}
+
+.glyphs {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(3rem, 1fr));
+	gap: 0.25rem;
+	font-size: 1.5rem;
+}
+
+.glyphs a {
+	padding: 0.35rem 0;
+	color: inherit;
+	text-align: center;
+	text-decoration: none;
+	background: var(--color-main-3percent-contrast);
+	border-radius: var(--r-sm);
+}
+
+.glyphs a:is(:hover, :focus-visible) {
+	color: var(--color-accent);
+	background: var(--color-main-12percent-contrast);
+}
+
+/* No eye beside each character: there are hundreds on a page. */
+.glyphs .pmd-preview-button {
+	display: none;
+}
+
+.glyphs .pmd-preview-trigger,
+.glyphs a.pmd-has-preview {
+	display: block;
+	padding-inline: 0;
+}

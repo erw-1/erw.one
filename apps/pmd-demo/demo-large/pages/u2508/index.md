@@ -1,6 +1,7 @@
 ---
 title: "U+2508 Box drawings light quadruple dash horizontal"
 description: "U+2508, Box drawings light quadruple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2508/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Arrows"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-arrows/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Octobre 2026"
 description: "Octobre 2026 au potager, en 4 notes. On range."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-10/"
 updated: "2026-10-25"
 lang: "fr"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+013E Latin small letter l with caron"
 description: "U+013E, Latin small letter l with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u013e/"
 updated: "2026-12-29"
 lang: "en"
 ---

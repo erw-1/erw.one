@@ -1,6 +1,7 @@
 ---
 title: "U+27AD Heavy lower right-shadowed white rightwards arrow"
 description: "U+27AD, Heavy lower right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u27ad/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+30EE Katakana letter small wa"
 description: "U+30EE, Katakana letter small wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30ee/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+229C Circled equals"
 description: "U+229C, Circled equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u229c/"
 updated: "2026-12-29"
 lang: "en"
 ---

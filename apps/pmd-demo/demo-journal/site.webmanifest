@@ -1,0 +1,15 @@
+{
+  "name": "Carnet du jardin",
+  "short_name": "Carnet du jardin",
+  "description": "Une année de potager, notée jour après jour : semis, récoltes, pluie et merles.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

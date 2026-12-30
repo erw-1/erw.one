@@ -1,6 +1,7 @@
 ---
 title: "U+21F5 Downwards arrow leftwards of upwards arrow"
 description: "U+21F5, Downwards arrow leftwards of upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21f5/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Hiragana"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-hiragana/"
 updated: "2026-12-29"
 lang: "en"
 ---

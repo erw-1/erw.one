@@ -1,6 +1,7 @@
 ---
 title: "U+223F Sine wave"
 description: "U+223F, Sine wave. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u223f/"
 updated: "2026-12-29"
 lang: "en"
 ---

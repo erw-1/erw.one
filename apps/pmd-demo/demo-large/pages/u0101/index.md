@@ -1,6 +1,7 @@
 ---
 title: "U+0101 Latin small letter a with macron"
 description: "U+0101, Latin small letter a with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0101/"
 updated: "2026-12-29"
 lang: "en"
 ---

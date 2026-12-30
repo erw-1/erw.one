@@ -1,6 +1,7 @@
 ---
 title: "U+2617 Black shogi piece"
 description: "U+2617, Black shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2617/"
 updated: "2026-12-29"
 lang: "en"
 ---

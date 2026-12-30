@@ -1,6 +1,7 @@
 ---
 title: "U+0427 Cyrillic capital letter che"
 description: "U+0427, Cyrillic capital letter che. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0427/"
 updated: "2026-12-29"
 lang: "en"
 ---

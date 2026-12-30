@@ -1,5 +1,6 @@
 ---
 title: "Data and charts"
+url: "https://erw.one/apps/pmd-demo/demo/pages/diagrams_data/"
 updated: "2026-10-04"
 lang: "en"
 ---

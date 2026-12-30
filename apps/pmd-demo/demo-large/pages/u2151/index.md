@@ -1,6 +1,7 @@
 ---
 title: "U+2151 Vulgar fraction one ninth"
 description: "U+2151, Vulgar fraction one ninth. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2151/"
 updated: "2026-12-29"
 lang: "en"
 ---

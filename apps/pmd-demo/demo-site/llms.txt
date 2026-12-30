@@ -2,6 +2,8 @@
 
 > The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-site/
+
 ## Pages
 
 - [Under the hood](index.md): The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.

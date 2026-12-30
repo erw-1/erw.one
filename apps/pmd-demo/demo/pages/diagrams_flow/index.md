@@ -1,5 +1,6 @@
 ---
 title: "Flows and structure"
+url: "https://erw.one/apps/pmd-demo/demo/pages/diagrams_flow/"
 updated: "2026-10-04"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+3058 Hiragana letter zi"
 description: "U+3058, Hiragana letter zi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3058/"
 updated: "2026-12-29"
 lang: "en"
 ---

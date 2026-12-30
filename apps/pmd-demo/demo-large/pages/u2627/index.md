@@ -1,6 +1,7 @@
 ---
 title: "U+2627 Chi rho"
 description: "U+2627, Chi rho. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2627/"
 updated: "2026-12-29"
 lang: "en"
 ---

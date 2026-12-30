@@ -1,5 +1,6 @@
 ---
 title: "Dingbats"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-dingbats/"
 updated: "2026-12-29"
 lang: "en"
 ---

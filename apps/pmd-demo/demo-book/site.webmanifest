@@ -1,0 +1,15 @@
+{
+  "name": "Tides",
+  "short_name": "Tides",
+  "description": "A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

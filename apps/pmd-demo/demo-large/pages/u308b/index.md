@@ -1,6 +1,7 @@
 ---
 title: "U+308B Hiragana letter ru"
 description: "U+308B, Hiragana letter ru. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u308b/"
 updated: "2026-12-29"
 lang: "en"
 ---

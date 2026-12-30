@@ -1,6 +1,7 @@
 ---
 title: "U+0171 Latin small letter u with double acute"
 description: "U+0171, Latin small letter u with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0171/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+21AC Rightwards arrow with loop"
 description: "U+21AC, Rightwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21ac/"
 updated: "2026-12-29"
 lang: "en"
 ---

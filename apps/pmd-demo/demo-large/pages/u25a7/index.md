@@ -1,6 +1,7 @@
 ---
 title: "U+25A7 Square with upper left to lower right fill"
 description: "U+25A7, Square with upper left to lower right fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25a7/"
 updated: "2026-12-29"
 lang: "en"
 ---

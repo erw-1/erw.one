@@ -1,6 +1,7 @@
 ---
 title: "U+2557 Box drawings double down and left"
 description: "U+2557, Box drawings double down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2557/"
 updated: "2026-12-29"
 lang: "en"
 ---

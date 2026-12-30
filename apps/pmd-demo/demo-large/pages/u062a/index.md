@@ -1,6 +1,7 @@
 ---
 title: "U+062A Arabic letter teh"
 description: "U+062A, Arabic letter teh. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u062a/"
 updated: "2026-12-29"
 lang: "en"
 ---

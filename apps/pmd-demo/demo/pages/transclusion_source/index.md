@@ -1,6 +1,7 @@
 ---
 title: "A reusable source"
 description: "A block and a section written once, which the Transclusion page includes from here."
+url: "https://erw.one/apps/pmd-demo/demo/pages/transclusion_source/"
 updated: "2026-12-29"
 lang: "en"
 ---

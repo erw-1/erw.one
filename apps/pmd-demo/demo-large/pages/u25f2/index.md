@@ -1,6 +1,7 @@
 ---
 title: "U+25F2 White square with lower right quadrant"
 description: "U+25F2, White square with lower right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25f2/"
 updated: "2026-12-29"
 lang: "en"
 ---

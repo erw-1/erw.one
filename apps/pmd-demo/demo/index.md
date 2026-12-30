@@ -1,6 +1,7 @@
 ---
 title: "portable.md demo"
 description: "A visual tour of everything the portable.md reader can show: text, callouts, tables, code, math, 35 diagram types, media, Canvas, queries, and every way to change the reader's look and navigation."
+url: "https://erw.one/apps/pmd-demo/demo/"
 updated: "2026-12-29"
 lang: "en"
 ---

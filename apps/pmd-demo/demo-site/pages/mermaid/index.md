@@ -1,5 +1,6 @@
 ---
 title: "Mermaid"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/mermaid/"
 updated: "2026-12-29"
 lang: "en"
 ---

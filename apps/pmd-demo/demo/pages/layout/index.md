@@ -1,5 +1,6 @@
 ---
 title: "Columns, tables and alignment"
+url: "https://erw.one/apps/pmd-demo/demo/pages/layout/"
 updated: "2026-12-29"
 lang: "en"
 ---

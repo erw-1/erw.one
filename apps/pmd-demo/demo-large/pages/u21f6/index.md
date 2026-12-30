@@ -1,6 +1,7 @@
 ---
 title: "U+21F6 Three rightwards arrows"
 description: "U+21F6, Three rightwards arrows. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21f6/"
 updated: "2026-12-29"
 lang: "en"
 ---

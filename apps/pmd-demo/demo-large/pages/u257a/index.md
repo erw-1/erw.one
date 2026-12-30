@@ -1,6 +1,7 @@
 ---
 title: "U+257A Box drawings heavy right"
 description: "U+257A, Box drawings heavy right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u257a/"
 updated: "2026-12-29"
 lang: "en"
 ---

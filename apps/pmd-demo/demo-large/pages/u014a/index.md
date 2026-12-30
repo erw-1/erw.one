@@ -1,6 +1,7 @@
 ---
 title: "U+014A Latin capital letter eng"
 description: "U+014A, Latin capital letter eng. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u014a/"
 updated: "2026-12-29"
 lang: "en"
 ---

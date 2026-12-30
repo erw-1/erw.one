@@ -1,6 +1,7 @@
 ---
 title: "U+21E7 Upwards white arrow"
 description: "U+21E7, Upwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21e7/"
 updated: "2026-12-29"
 lang: "en"
 ---

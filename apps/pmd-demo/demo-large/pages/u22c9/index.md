@@ -1,6 +1,7 @@
 ---
 title: "U+22C9 Left normal factor semidirect product"
 description: "U+22C9, Left normal factor semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22c9/"
 updated: "2026-12-29"
 lang: "en"
 ---

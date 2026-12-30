@@ -1,6 +1,7 @@
 ---
-title: "Look and navigation"
+title: ":demo: Look and navigation"
 description: "Every way to change how the portable.md reader looks and moves: theme, table of contents, tree, page graph and the reading surface."
+url: "https://erw.one/apps/pmd-demo/demo/pages/look/"
 updated: "2026-10-05"
 lang: "en"
 ---

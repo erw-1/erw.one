@@ -1,6 +1,7 @@
 ---
 title: "The lab"
 description: "Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib."
+url: "https://erw.one/apps/pmd-demo/demo-lab/"
 updated: "2026-12-29"
 lang: "en"
 ---

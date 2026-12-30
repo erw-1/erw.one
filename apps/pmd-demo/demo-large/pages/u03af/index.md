@@ -1,6 +1,7 @@
 ---
 title: "U+03AF Greek small letter iota with tonos"
 description: "U+03AF, Greek small letter iota with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03af/"
 updated: "2026-12-29"
 lang: "en"
 ---

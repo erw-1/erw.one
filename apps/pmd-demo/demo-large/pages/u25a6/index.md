@@ -1,6 +1,7 @@
 ---
 title: "U+25A6 Square with orthogonal crosshatch fill"
 description: "U+25A6, Square with orthogonal crosshatch fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25a6/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0149 Latin small letter n preceded by apostrophe"
 description: "U+0149, Latin small letter n preceded by apostrophe. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0149/"
 updated: "2026-12-29"
 lang: "en"
 ---

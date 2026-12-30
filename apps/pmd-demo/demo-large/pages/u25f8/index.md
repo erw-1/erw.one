@@ -1,6 +1,7 @@
 ---
 title: "U+25F8 Upper left triangle"
 description: "U+25F8, Upper left triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25f8/"
 updated: "2026-12-29"
 lang: "en"
 ---

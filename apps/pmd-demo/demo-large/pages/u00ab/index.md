@@ -1,6 +1,7 @@
 ---
 title: "U+00AB Left-pointing double angle quotation mark"
 description: "U+00AB, Left-pointing double angle quotation mark. Opening quote of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ab/"
 updated: "2026-12-29"
 lang: "en"
 ---

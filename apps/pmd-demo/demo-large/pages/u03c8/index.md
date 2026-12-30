@@ -1,6 +1,7 @@
 ---
 title: "U+03C8 Greek small letter psi"
 description: "U+03C8, Greek small letter psi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03c8/"
 updated: "2026-12-29"
 lang: "en"
 ---

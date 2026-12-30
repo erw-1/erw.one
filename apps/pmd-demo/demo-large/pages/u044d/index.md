@@ -1,6 +1,7 @@
 ---
 title: "U+044D Cyrillic small letter e"
 description: "U+044D, Cyrillic small letter e. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u044d/"
 updated: "2026-12-29"
 lang: "en"
 ---

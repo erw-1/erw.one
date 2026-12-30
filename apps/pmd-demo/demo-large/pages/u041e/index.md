@@ -1,6 +1,7 @@
 ---
 title: "U+041E Cyrillic capital letter o"
 description: "U+041E, Cyrillic capital letter o. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u041e/"
 updated: "2026-12-29"
 lang: "en"
 ---

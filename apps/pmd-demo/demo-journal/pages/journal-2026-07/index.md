@@ -1,6 +1,7 @@
 ---
 title: "Juillet 2026"
 description: "Juillet 2026 au potager, en 5 notes. Chaleur et arrosage."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-07/"
 updated: "2026-07-30"
 lang: "fr"
 ---

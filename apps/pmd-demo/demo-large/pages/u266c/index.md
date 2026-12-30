@@ -1,6 +1,7 @@
 ---
 title: "U+266C Beamed sixteenth notes"
 description: "U+266C, Beamed sixteenth notes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u266c/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00A6 Broken bar"
 description: "U+00A6, Broken bar. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00a6/"
 updated: "2026-12-29"
 lang: "en"
 ---

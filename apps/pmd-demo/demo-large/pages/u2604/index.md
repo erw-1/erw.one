@@ -1,6 +1,7 @@
 ---
 title: "U+2604 Comet"
 description: "U+2604, Comet. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2604/"
 updated: "2026-12-29"
 lang: "en"
 ---

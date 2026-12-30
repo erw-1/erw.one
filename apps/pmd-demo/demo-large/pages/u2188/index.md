@@ -1,6 +1,7 @@
 ---
 title: "U+2188 Roman numeral one hundred thousand"
 description: "U+2188, Roman numeral one hundred thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2188/"
 updated: "2026-12-29"
 lang: "en"
 ---

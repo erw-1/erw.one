@@ -1,6 +1,7 @@
 ---
 title: "U+21C3 Downwards harpoon with barb leftwards"
 description: "U+21C3, Downwards harpoon with barb leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21c3/"
 updated: "2026-12-29"
 lang: "en"
 ---

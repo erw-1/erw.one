@@ -1,6 +1,7 @@
 ---
 title: "U+0047 Latin capital letter g"
 description: "U+0047, Latin capital letter g. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0047/"
 updated: "2026-12-29"
 lang: "en"
 ---

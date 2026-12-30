@@ -1,6 +1,7 @@
 ---
 title: "U+0435 Cyrillic small letter ie"
 description: "U+0435, Cyrillic small letter ie. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0435/"
 updated: "2026-12-29"
 lang: "en"
 ---

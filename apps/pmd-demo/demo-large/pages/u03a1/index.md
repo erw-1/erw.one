@@ -1,6 +1,7 @@
 ---
 title: "U+03A1 Greek capital letter rho"
 description: "U+03A1, Greek capital letter rho. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03a1/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+201D Right double quotation mark"
 description: "U+201D, Right double quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u201d/"
 updated: "2026-12-29"
 lang: "en"
 ---

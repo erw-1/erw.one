@@ -1,6 +1,7 @@
 ---
 title: "U+26E9 Shinto shrine"
 description: "U+26E9, Shinto shrine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26e9/"
 updated: "2026-12-29"
 lang: "en"
 ---

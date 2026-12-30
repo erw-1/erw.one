@@ -1,6 +1,7 @@
 ---
 title: "U+3095 Hiragana letter small ka"
 description: "U+3095, Hiragana letter small ka. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3095/"
 updated: "2026-12-29"
 lang: "en"
 ---

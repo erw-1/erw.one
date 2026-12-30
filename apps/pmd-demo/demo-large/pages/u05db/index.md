@@ -1,6 +1,7 @@
 ---
 title: "U+05DB Hebrew letter kaf"
 description: "U+05DB, Hebrew letter kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05db/"
 updated: "2026-12-29"
 lang: "en"
 ---

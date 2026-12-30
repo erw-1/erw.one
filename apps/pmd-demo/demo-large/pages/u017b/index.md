@@ -1,6 +1,7 @@
 ---
 title: "U+017B Latin capital letter z with dot above"
 description: "U+017B, Latin capital letter z with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u017b/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00E5 Latin small letter a with ring above"
 description: "U+00E5, Latin small letter a with ring above. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00e5/"
 updated: "2026-12-29"
 lang: "en"
 ---

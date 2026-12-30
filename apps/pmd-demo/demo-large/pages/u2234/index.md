@@ -1,6 +1,7 @@
 ---
 title: "U+2234 Therefore"
 description: "U+2234, Therefore. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2234/"
 updated: "2026-12-29"
 lang: "en"
 ---

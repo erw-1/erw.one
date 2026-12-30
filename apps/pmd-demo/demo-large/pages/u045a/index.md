@@ -1,6 +1,7 @@
 ---
 title: "U+045A Cyrillic small letter nje"
 description: "U+045A, Cyrillic small letter nje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u045a/"
 updated: "2026-12-29"
 lang: "en"
 ---

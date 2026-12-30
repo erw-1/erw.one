@@ -1,6 +1,7 @@
 ---
 title: "U+03A9 Greek capital letter omega"
 description: "U+03A9, Greek capital letter omega. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03a9/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Links and addresses"
+url: "https://erw.one/apps/pmd-demo/demo/pages/links/"
 updated: "2026-12-29"
 lang: "en"
 ---

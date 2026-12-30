@@ -1,6 +1,7 @@
 ---
 title: "U+272F Pinwheel star"
 description: "U+272F, Pinwheel star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u272f/"
 updated: "2026-12-29"
 lang: "en"
 ---

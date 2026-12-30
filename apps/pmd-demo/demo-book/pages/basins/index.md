@@ -1,5 +1,6 @@
 ---
 title: "Basins that resonate"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/basins/"
 updated: "2026-12-29"
 lang: "en"
 ---

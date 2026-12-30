@@ -1,6 +1,7 @@
 ---
 title: "U+004D Latin capital letter m"
 description: "U+004D, Latin capital letter m. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u004d/"
 updated: "2026-12-29"
 lang: "en"
 ---

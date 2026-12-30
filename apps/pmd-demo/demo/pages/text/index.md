@@ -1,5 +1,6 @@
 ---
 title: "Text and typography"
+url: "https://erw.one/apps/pmd-demo/demo/pages/text/"
 updated: "2026-12-29"
 lang: "en"
 ---

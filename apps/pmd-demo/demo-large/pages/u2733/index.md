@@ -1,6 +1,7 @@
 ---
 title: "U+2733 Eight spoked asterisk"
 description: "U+2733, Eight spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2733/"
 updated: "2026-12-29"
 lang: "en"
 ---

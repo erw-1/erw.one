@@ -1,6 +1,7 @@
 ---
 title: "Avril 2026"
 description: "Avril 2026 au potager, en 4 notes. On plante, on couvre, on découvre."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-04/"
 updated: "2026-04-26"
 lang: "fr"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+251B Box drawings heavy up and left"
 description: "U+251B, Box drawings heavy up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u251b/"
 updated: "2026-12-29"
 lang: "en"
 ---

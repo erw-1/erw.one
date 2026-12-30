@@ -1,6 +1,7 @@
 ---
 title: "U+25E4 Black upper left triangle"
 description: "U+25E4, Black upper left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25e4/"
 updated: "2026-12-29"
 lang: "en"
 ---

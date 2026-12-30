@@ -1,6 +1,7 @@
 ---
 title: "U+00C5 Latin capital letter a with ring above"
 description: "U+00C5, Latin capital letter a with ring above. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00c5/"
 updated: "2026-12-29"
 lang: "en"
 ---

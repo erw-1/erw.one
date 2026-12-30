@@ -2,6 +2,8 @@
 
 > Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.
 
+Base URL: https://erw.one/apps/pmd-demo/demo-lab/
+
 ## Pages
 
 - [The lab](index.md): Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.

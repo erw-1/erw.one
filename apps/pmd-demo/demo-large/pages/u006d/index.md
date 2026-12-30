@@ -1,6 +1,7 @@
 ---
 title: "U+006D Latin small letter m"
 description: "U+006D, Latin small letter m. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u006d/"
 updated: "2026-12-29"
 lang: "en"
 ---

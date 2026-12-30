@@ -1,6 +1,7 @@
 ---
 title: "U+277B Dingbat negative circled digit six"
 description: "U+277B, Dingbat negative circled digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u277b/"
 updated: "2026-12-29"
 lang: "en"
 ---

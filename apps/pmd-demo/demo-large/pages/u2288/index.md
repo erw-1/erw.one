@@ -1,6 +1,7 @@
 ---
 title: "U+2288 Neither a subset of nor equal to"
 description: "U+2288, Neither a subset of nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2288/"
 updated: "2026-12-29"
 lang: "en"
 ---

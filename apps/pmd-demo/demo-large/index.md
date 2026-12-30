@@ -1,6 +1,7 @@
 ---
 title: "A page for every character"
 description: "1,886 Unicode characters, a page each: a large project to test the reader with."
+url: "https://erw.one/apps/pmd-demo/demo-large/"
 updated: "2026-12-29"
 lang: "en"
 ---

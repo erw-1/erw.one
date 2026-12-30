@@ -1,6 +1,7 @@
 ---
 title: "U+2754 White question mark ornament"
 description: "U+2754, White question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2754/"
 updated: "2026-12-29"
 lang: "en"
 ---

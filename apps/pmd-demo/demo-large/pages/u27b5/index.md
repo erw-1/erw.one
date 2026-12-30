@@ -1,6 +1,7 @@
 ---
 title: "U+27B5 Black-feathered rightwards arrow"
 description: "U+27B5, Black-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u27b5/"
 updated: "2026-12-29"
 lang: "en"
 ---

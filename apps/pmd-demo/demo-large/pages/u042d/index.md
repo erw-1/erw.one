@@ -1,6 +1,7 @@
 ---
 title: "U+042D Cyrillic capital letter e"
 description: "U+042D, Cyrillic capital letter e. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u042d/"
 updated: "2026-12-29"
 lang: "en"
 ---

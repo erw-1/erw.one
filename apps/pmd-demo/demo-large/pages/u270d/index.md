@@ -1,6 +1,7 @@
 ---
 title: "U+270D Writing hand"
 description: "U+270D, Writing hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u270d/"
 updated: "2026-12-29"
 lang: "en"
 ---

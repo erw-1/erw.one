@@ -1,6 +1,7 @@
 ---
 title: "U+2502 Box drawings light vertical"
 description: "U+2502, Box drawings light vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2502/"
 updated: "2026-12-29"
 lang: "en"
 ---

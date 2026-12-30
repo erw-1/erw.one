@@ -56,7 +56,7 @@ const counted = await sky.sql`
   FROM moons m JOIN planets p ON p.planet = m.planet
   WHERE m.radius_km >= ${smallest}
   GROUP BY p.planet ORDER BY moons DESC, p.planet`;
-display(Inputs.table(counted));
+display(Inputs.table(counted, {select: false}));
 ```
 
 ## SQLite, from one file
@@ -67,7 +67,7 @@ const file = FileAttachment("assets/sky.sqlite").sqlite();
 
 ```js run echo
 const far = await file.query("SELECT name, planet, period_days FROM moons WHERE period_days > 10 ORDER BY period_days DESC");
-display(Inputs.table(far));
+display(Inputs.table(far, {select: false}));
 ```
 
 <!--pmd
@@ -104,7 +104,7 @@ const table = aq.from(await FileAttachment("assets/moons.csv").csv({typed: true}
   .groupby("planet")
   .rollup({moons: d => aq.op.count(), widest: d => aq.op.max(d.radius_km)})
   .orderby(aq.desc("moons"));
-display(Inputs.table(table.objects()));
+display(Inputs.table(table.objects(), {select: false}));
 ```
 
 ## Leaflet
@@ -267,7 +267,7 @@ updated: {"date":"2026-12-29"}
 ```js run echo
 const book = await FileAttachment("assets/sky.xlsx").xlsx();
 display(book.sheetNames);
-display(Inputs.table(book.sheet("Moons", {headers: true}), {rows: 6}));
+display(Inputs.table(book.sheet("Moons", {headers: true}), {rows: 6, select: false}));
 ```
 
 ## An archive
@@ -322,7 +322,7 @@ display(Plot.plot({
 
 ## A picture
 
-![A telescope, drawn as an emoji|96](https://cdn.jsdelivr.net/npm/@discordapp/twemoji@16.0.1/dist/svg/1f52d.svg)
+<img src="https://cdn.jsdelivr.net/npm/@discordapp/twemoji@16.0.1/dist/svg/1f52d.svg" alt="A telescope, drawn as an emoji" width="96" height="96">
 
 ## A PDF
 
@@ -459,9 +459,9 @@ humanize.precisedelta(27.32 * 86400, minimum_unit="hours", format="%d")
 <!--pmd
 id: "embeds"
 title: "Pages from other sites"
+description: "A map and a video of other sites, embedded in the page, each with a plain link beside it."
 parent: "home"
 updated: {"date":"2026-12-29"}
-description: "A map and a video of other sites, embedded in the page, each with a plain link beside it."
 -->
 # Pages from other sites
 

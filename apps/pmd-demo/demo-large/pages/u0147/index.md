@@ -1,6 +1,7 @@
 ---
 title: "U+0147 Latin capital letter n with caron"
 description: "U+0147, Latin capital letter n with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0147/"
 updated: "2026-12-29"
 lang: "en"
 ---

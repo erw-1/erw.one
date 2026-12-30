@@ -1,6 +1,7 @@
 ---
 title: "U+0631 Arabic letter reh"
 description: "U+0631, Arabic letter reh. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0631/"
 updated: "2026-12-29"
 lang: "en"
 ---

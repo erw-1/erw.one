@@ -1,5 +1,6 @@
 ---
 title: "Reading surface"
+url: "https://erw.one/apps/pmd-demo/demo/pages/reading/"
 updated: "2026-12-29"
 lang: "en"
 ---

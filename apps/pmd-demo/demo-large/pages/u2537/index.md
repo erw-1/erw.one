@@ -1,6 +1,7 @@
 ---
 title: "U+2537 Box drawings up light and horizontal heavy"
 description: "U+2537, Box drawings up light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2537/"
 updated: "2026-12-29"
 lang: "en"
 ---

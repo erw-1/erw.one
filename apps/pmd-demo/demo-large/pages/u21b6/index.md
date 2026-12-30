@@ -1,6 +1,7 @@
 ---
 title: "U+21B6 Anticlockwise top semicircle arrow"
 description: "U+21B6, Anticlockwise top semicircle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21b6/"
 updated: "2026-12-29"
 lang: "en"
 ---

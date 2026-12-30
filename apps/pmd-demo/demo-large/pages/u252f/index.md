@@ -1,6 +1,7 @@
 ---
 title: "U+252F Box drawings down light and horizontal heavy"
 description: "U+252F, Box drawings down light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u252f/"
 updated: "2026-12-29"
 lang: "en"
 ---

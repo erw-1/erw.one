@@ -1,6 +1,7 @@
 ---
 title: "U+263D First quarter moon"
 description: "U+263D, First quarter moon. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u263d/"
 updated: "2026-12-29"
 lang: "en"
 ---

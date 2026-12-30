@@ -1,5 +1,6 @@
 ---
 title: "More charts"
+url: "https://erw.one/apps/pmd-demo/demo/pages/charts_more/"
 updated: "2026-12-29"
 lang: "en"
 ---

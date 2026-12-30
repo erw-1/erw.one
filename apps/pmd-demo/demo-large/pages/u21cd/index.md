@@ -1,6 +1,7 @@
 ---
 title: "U+21CD Leftwards double arrow with stroke"
 description: "U+21CD, Leftwards double arrow with stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21cd/"
 updated: "2026-12-29"
 lang: "en"
 ---

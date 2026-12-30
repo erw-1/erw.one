@@ -1,6 +1,7 @@
 ---
 title: "U+252A Box drawings up light and left down heavy"
 description: "U+252A, Box drawings up light and left down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u252a/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "MapLibre GL"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/maplibre/"
 updated: "2026-12-29"
 lang: "en"
 ---

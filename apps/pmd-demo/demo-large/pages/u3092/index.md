@@ -1,6 +1,7 @@
 ---
 title: "U+3092 Hiragana letter wo"
 description: "U+3092, Hiragana letter wo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3092/"
 updated: "2026-12-29"
 lang: "en"
 ---

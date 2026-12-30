@@ -1,6 +1,7 @@
 ---
 title: "U+045D Cyrillic small letter i with grave"
 description: "U+045D, Cyrillic small letter i with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u045d/"
 updated: "2026-12-29"
 lang: "en"
 ---

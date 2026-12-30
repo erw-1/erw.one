@@ -1,6 +1,7 @@
 ---
 title: "Pages from other sites"
 description: "A map and a video of other sites, embedded in the page, each with a plain link beside it."
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/embeds/"
 updated: "2026-12-29"
 lang: "en"
 ---

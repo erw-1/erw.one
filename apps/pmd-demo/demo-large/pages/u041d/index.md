@@ -1,6 +1,7 @@
 ---
 title: "U+041D Cyrillic capital letter en"
 description: "U+041D, Cyrillic capital letter en. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u041d/"
 updated: "2026-12-29"
 lang: "en"
 ---

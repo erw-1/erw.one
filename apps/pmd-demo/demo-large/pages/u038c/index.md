@@ -1,6 +1,7 @@
 ---
 title: "U+038C Greek capital letter omicron with tonos"
 description: "U+038C, Greek capital letter omicron with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u038c/"
 updated: "2026-12-29"
 lang: "en"
 ---

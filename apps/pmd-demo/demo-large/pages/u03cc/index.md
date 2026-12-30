@@ -1,6 +1,7 @@
 ---
 title: "U+03CC Greek small letter omicron with tonos"
 description: "U+03CC, Greek small letter omicron with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03cc/"
 updated: "2026-12-29"
 lang: "en"
 ---

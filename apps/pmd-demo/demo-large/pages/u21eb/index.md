@@ -1,6 +1,7 @@
 ---
 title: "U+21EB Upwards white arrow on pedestal"
 description: "U+21EB, Upwards white arrow on pedestal. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21eb/"
 updated: "2026-12-29"
 lang: "en"
 ---

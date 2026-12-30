@@ -1,6 +1,7 @@
 ---
 title: "U+015B Latin small letter s with acute"
 description: "U+015B, Latin small letter s with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u015b/"
 updated: "2026-12-29"
 lang: "en"
 ---

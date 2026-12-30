@@ -1,0 +1,15 @@
+{
+  "name": "The Marmot Hut",
+  "short_name": "The Marmot Hut",
+  "description": "A mountain hut's website in three languages: how to get there, how a night goes, what it costs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

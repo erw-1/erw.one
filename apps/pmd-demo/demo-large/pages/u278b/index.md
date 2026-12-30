@@ -1,6 +1,7 @@
 ---
 title: "U+278B Dingbat negative circled sans-serif digit two"
 description: "U+278B, Dingbat negative circled sans-serif digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u278b/"
 updated: "2026-12-29"
 lang: "en"
 ---

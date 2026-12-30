@@ -1,6 +1,7 @@
 ---
 title: "U+261B Black right pointing index"
 description: "U+261B, Black right pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u261b/"
 updated: "2026-12-29"
 lang: "en"
 ---

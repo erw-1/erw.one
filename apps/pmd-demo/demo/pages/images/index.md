@@ -1,5 +1,6 @@
 ---
 title: "Images and emoji"
+url: "https://erw.one/apps/pmd-demo/demo/pages/images/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00F6 Latin small letter o with diaeresis"
 description: "U+00F6, Latin small letter o with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00f6/"
 updated: "2026-12-29"
 lang: "en"
 ---

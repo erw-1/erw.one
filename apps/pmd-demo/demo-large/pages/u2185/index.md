@@ -1,6 +1,7 @@
 ---
 title: "U+2185 Roman numeral six late form"
 description: "U+2185, Roman numeral six late form. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2185/"
 updated: "2026-12-29"
 lang: "en"
 ---

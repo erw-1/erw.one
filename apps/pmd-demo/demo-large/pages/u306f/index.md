@@ -1,6 +1,7 @@
 ---
 title: "U+306F Hiragana letter ha"
 description: "U+306F, Hiragana letter ha. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u306f/"
 updated: "2026-12-29"
 lang: "en"
 ---

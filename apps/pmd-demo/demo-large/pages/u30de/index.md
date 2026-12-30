@@ -1,6 +1,7 @@
 ---
 title: "U+30DE Katakana letter ma"
 description: "U+30DE, Katakana letter ma. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30de/"
 updated: "2026-12-29"
 lang: "en"
 ---

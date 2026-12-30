@@ -1,6 +1,7 @@
 ---
 title: "U+0043 Latin capital letter c"
 description: "U+0043, Latin capital letter c. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0043/"
 updated: "2026-12-29"
 lang: "en"
 ---

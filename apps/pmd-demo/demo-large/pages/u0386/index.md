@@ -1,6 +1,7 @@
 ---
 title: "U+0386 Greek capital letter alpha with tonos"
 description: "U+0386, Greek capital letter alpha with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0386/"
 updated: "2026-12-29"
 lang: "en"
 ---

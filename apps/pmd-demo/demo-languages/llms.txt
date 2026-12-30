@@ -1,0 +1,27 @@
+# The Marmot Hut
+
+> A mountain hut's website in three languages: how to get there, how a night goes, what it costs.
+
+Base URL: https://erw.one/apps/pmd-demo/demo-languages/
+
+## Pages
+
+- [The Marmot Hut](index.md): A mountain hut with 38 beds, 2,310 m up, and its website in three languages.
+- [Getting there](pages/getting_there/index.md): Three hours on foot from Saint-Orin, and when the last bus leaves.
+- [Weather on the ridge](pages/weather/index.md): When to leave, when to turn back, and who to call.
+- [Words of the mountain](pages/words/index.md): The few words these pages use that a first visit may not know.
+- [What to look at](pages/look/index.md): What a project in several languages does, and the page that shows it.
+
+## Staying
+
+- [A night at the hut](pages/night/index.md): Dinner at seven, lights out at ten, and who gets up at four.
+- [Beds and prices](pages/prices/index.md): What a night costs, how to book and how to pay.
+
+## Everything in one file
+
+- [portable.md](portable.md): the whole project, as it is written
+
+## In other languages
+
+- [Refuge des Marmottes](fr/llms.txt): fr
+- [Murmeltierhütte](de/llms.txt): de

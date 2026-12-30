@@ -1,0 +1,104 @@
+{
+  "pmd": 1,
+  "title": "The Marmot Hut",
+  "lang": "en",
+  "accent": "#e07a5f",
+  "variables": {
+    "season": "mid-June to the end of September",
+    "phone": "+33 4 65 71 00 64"
+  },
+  "journeys": [
+    {
+      "id": "first-visit",
+      "title": "Your first visit",
+      "pages": [
+        "home",
+        "getting_there",
+        "night"
+      ]
+    }
+  ],
+  "reader": {
+    "sidebarHome": true,
+    "tableFormat": "Table 1. {caption}",
+    "figureFormat": "Figure 1. {caption}",
+    "headerLinks": [
+      {
+        "label": "Book a bed",
+        "url": "#/prices#booking",
+        "icon": "none"
+      }
+    ],
+    "footerText": "The Marmot Hut exists in these pages only.",
+    "footerLinks": [
+      {
+        "label": "What to look at",
+        "url": "#/look"
+      }
+    ]
+  },
+  "site": {
+    "visibility": "public",
+    "description": "A mountain hut's website in three languages: how to get there, how a night goes, what it costs.",
+    "themeColor": "#1e1e1e",
+    "icon": "assets/icon.svg",
+    "shareTitle": "The Marmot Hut",
+    "showFavicon": true
+  },
+  "languages": {
+    "fr": {
+      "title": "Refuge des Marmottes",
+      "variables": {
+        "season": "mi-juin à fin septembre"
+      },
+      "journeyTitles": {
+        "first-visit": "Votre première visite"
+      },
+      "tagNames": {
+        "hut": "refuge",
+        "safety": "sécurité",
+        "walking": "marche"
+      },
+      "linkLabels": {
+        "Book a bed": "Réserver",
+        "What to look at": "Ce qu'il faut regarder"
+      },
+      "reader": {
+        "tableFormat": "Tableau 1. {caption}",
+        "figureFormat": "Figure 1. {caption}",
+        "footerText": "Le refuge des Marmottes n'existe que dans ces pages."
+      },
+      "site": {
+        "description": "Le site d'un refuge de montagne en trois langues : comment y monter, comment s'y passe une nuit, ce qu'elle coûte.",
+        "shareTitle": "Refuge des Marmottes"
+      }
+    },
+    "de": {
+      "title": "Murmeltierhütte",
+      "variables": {
+        "season": "Mitte Juni bis Ende September"
+      },
+      "journeyTitles": {
+        "first-visit": "Ihr erster Besuch"
+      },
+      "tagNames": {
+        "hut": "Hütte",
+        "safety": "Sicherheit",
+        "walking": "Wandern"
+      },
+      "linkLabels": {
+        "Book a bed": "Bett reservieren",
+        "What to look at": "Was es zu sehen gibt"
+      },
+      "reader": {
+        "tableFormat": "Tabelle 1. {caption}",
+        "figureFormat": "Abbildung 1. {caption}",
+        "footerText": "Die Murmeltierhütte gibt es nur auf diesen Seiten."
+      },
+      "site": {
+        "description": "Die Website einer Berghütte in drei Sprachen: der Weg hinauf, eine Nacht auf der Hütte, die Preise.",
+        "shareTitle": "Murmeltierhütte"
+      }
+    }
+  }
+}

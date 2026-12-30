@@ -1,6 +1,7 @@
 ---
 title: "U+0434 Cyrillic small letter de"
 description: "U+0434, Cyrillic small letter de. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0434/"
 updated: "2026-12-29"
 lang: "en"
 ---

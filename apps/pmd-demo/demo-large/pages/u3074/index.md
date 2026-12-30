@@ -1,6 +1,7 @@
 ---
 title: "U+3074 Hiragana letter pi"
 description: "U+3074, Hiragana letter pi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3074/"
 updated: "2026-12-29"
 lang: "en"
 ---

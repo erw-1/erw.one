@@ -1,6 +1,7 @@
 ---
 title: "U+279C Heavy round-tipped rightwards arrow"
 description: "U+279C, Heavy round-tipped rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u279c/"
 updated: "2026-12-29"
 lang: "en"
 ---

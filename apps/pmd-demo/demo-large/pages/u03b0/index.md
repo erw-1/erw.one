@@ -1,6 +1,7 @@
 ---
 title: "U+03B0 Greek small letter upsilon with dialytika and tonos"
 description: "U+03B0, Greek small letter upsilon with dialytika and tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03b0/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+215C Vulgar fraction three eighths"
 description: "U+215C, Vulgar fraction three eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u215c/"
 updated: "2026-12-29"
 lang: "en"
 ---

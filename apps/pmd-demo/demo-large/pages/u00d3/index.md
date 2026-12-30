@@ -1,6 +1,7 @@
 ---
 title: "U+00D3 Latin capital letter o with acute"
 description: "U+00D3, Latin capital letter o with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00d3/"
 updated: "2026-12-29"
 lang: "en"
 ---

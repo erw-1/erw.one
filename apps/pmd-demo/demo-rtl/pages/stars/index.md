@@ -1,5 +1,6 @@
 ---
 title: "قائمة النجوم"
+url: "https://erw.one/apps/pmd-demo/demo-rtl/pages/stars/"
 updated: "2026-12-29"
 lang: "ar"
 ---

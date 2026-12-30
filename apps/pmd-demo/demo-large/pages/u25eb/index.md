@@ -1,6 +1,7 @@
 ---
 title: "U+25EB White square with vertical bisecting line"
 description: "U+25EB, White square with vertical bisecting line. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25eb/"
 updated: "2026-12-29"
 lang: "en"
 ---

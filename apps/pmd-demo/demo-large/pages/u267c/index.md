@@ -1,6 +1,7 @@
 ---
 title: "U+267C Recycled paper symbol"
 description: "U+267C, Recycled paper symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u267c/"
 updated: "2026-12-29"
 lang: "en"
 ---

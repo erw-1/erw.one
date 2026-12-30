@@ -1,5 +1,6 @@
 ---
 title: "d3-force-3d"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/force/"
 updated: "2026-12-29"
 lang: "en"
 ---

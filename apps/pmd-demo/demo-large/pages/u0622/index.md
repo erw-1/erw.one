@@ -1,6 +1,7 @@
 ---
 title: "U+0622 Arabic letter alef with madda above"
 description: "U+0622, Arabic letter alef with madda above. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0622/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+25A3 White square containing black small square"
 description: "U+25A3, White square containing black small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25a3/"
 updated: "2026-12-29"
 lang: "en"
 ---

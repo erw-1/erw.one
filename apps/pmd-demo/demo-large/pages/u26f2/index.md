@@ -1,6 +1,7 @@
 ---
 title: "U+26F2 Fountain"
 description: "U+26F2, Fountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26f2/"
 updated: "2026-12-29"
 lang: "en"
 ---

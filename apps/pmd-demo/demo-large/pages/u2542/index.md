@@ -1,6 +1,7 @@
 ---
 title: "U+2542 Box drawings vertical heavy and horizontal light"
 description: "U+2542, Box drawings vertical heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2542/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+253A Box drawings left light and right up heavy"
 description: "U+253A, Box drawings left light and right up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u253a/"
 updated: "2026-12-29"
 lang: "en"
 ---

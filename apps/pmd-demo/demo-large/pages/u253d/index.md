@@ -1,6 +1,7 @@
 ---
 title: "U+253D Box drawings left heavy and right vertical light"
 description: "U+253D, Box drawings left heavy and right vertical light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u253d/"
 updated: "2026-12-29"
 lang: "en"
 ---

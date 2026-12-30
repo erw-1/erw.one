@@ -1,6 +1,7 @@
 ---
 title: "U+0029 Right parenthesis"
 description: "U+0029, Right parenthesis. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0029/"
 updated: "2026-12-29"
 lang: "en"
 ---

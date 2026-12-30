@@ -1,6 +1,7 @@
 ---
 title: "U+22D4 Pitchfork"
 description: "U+22D4, Pitchfork. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22d4/"
 updated: "2026-12-29"
 lang: "en"
 ---

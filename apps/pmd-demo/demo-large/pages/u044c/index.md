@@ -1,6 +1,7 @@
 ---
 title: "U+044C Cyrillic small letter soft sign"
 description: "U+044C, Cyrillic small letter soft sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u044c/"
 updated: "2026-12-29"
 lang: "en"
 ---

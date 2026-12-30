@@ -1,6 +1,7 @@
 ---
 title: "U+0624 Arabic letter waw with hamza above"
 description: "U+0624, Arabic letter waw with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0624/"
 updated: "2026-12-29"
 lang: "en"
 ---

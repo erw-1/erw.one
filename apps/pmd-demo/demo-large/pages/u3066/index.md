@@ -1,6 +1,7 @@
 ---
 title: "U+3066 Hiragana letter te"
 description: "U+3066, Hiragana letter te. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3066/"
 updated: "2026-12-29"
 lang: "en"
 ---

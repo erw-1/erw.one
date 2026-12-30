@@ -1,6 +1,7 @@
 ---
 title: "U+0391 Greek capital letter alpha"
 description: "U+0391, Greek capital letter alpha. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0391/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+25AB White small square"
 description: "U+25AB, White small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25ab/"
 updated: "2026-12-29"
 lang: "en"
 ---

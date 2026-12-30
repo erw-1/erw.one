@@ -1,6 +1,7 @@
 ---
 title: "U+30DB Katakana letter ho"
 description: "U+30DB, Katakana letter ho. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30db/"
 updated: "2026-12-29"
 lang: "en"
 ---

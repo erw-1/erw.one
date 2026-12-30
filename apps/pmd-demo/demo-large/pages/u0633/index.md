@@ -1,6 +1,7 @@
 ---
 title: "U+0633 Arabic letter seen"
 description: "U+0633, Arabic letter seen. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0633/"
 updated: "2026-12-29"
 lang: "en"
 ---

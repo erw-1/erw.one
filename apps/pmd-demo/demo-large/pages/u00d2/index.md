@@ -1,6 +1,7 @@
 ---
 title: "U+00D2 Latin capital letter o with grave"
 description: "U+00D2, Latin capital letter o with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00d2/"
 updated: "2026-12-29"
 lang: "en"
 ---

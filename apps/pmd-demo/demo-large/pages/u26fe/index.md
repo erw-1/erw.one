@@ -1,6 +1,7 @@
 ---
 title: "U+26FE Cup on black square"
 description: "U+26FE, Cup on black square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26fe/"
 updated: "2026-12-29"
 lang: "en"
 ---

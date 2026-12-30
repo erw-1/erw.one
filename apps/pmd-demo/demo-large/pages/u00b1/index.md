@@ -1,6 +1,7 @@
 ---
 title: "U+00B1 Plus-minus sign"
 description: "U+00B1, Plus-minus sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00b1/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0142 Latin small letter l with stroke"
 description: "U+0142, Latin small letter l with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0142/"
 updated: "2026-12-29"
 lang: "en"
 ---

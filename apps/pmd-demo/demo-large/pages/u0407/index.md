@@ -1,6 +1,7 @@
 ---
 title: "U+0407 Cyrillic capital letter yi"
 description: "U+0407, Cyrillic capital letter yi. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0407/"
 updated: "2026-12-29"
 lang: "en"
 ---

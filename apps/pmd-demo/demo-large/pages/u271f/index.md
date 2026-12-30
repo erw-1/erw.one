@@ -1,6 +1,7 @@
 ---
 title: "U+271F Outlined latin cross"
 description: "U+271F, Outlined latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u271f/"
 updated: "2026-12-29"
 lang: "en"
 ---

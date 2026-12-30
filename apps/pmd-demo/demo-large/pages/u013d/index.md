@@ -1,6 +1,7 @@
 ---
 title: "U+013D Latin capital letter l with caron"
 description: "U+013D, Latin capital letter l with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u013d/"
 updated: "2026-12-29"
 lang: "en"
 ---

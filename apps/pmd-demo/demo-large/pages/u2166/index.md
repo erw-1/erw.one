@@ -1,6 +1,7 @@
 ---
 title: "U+2166 Roman numeral seven"
 description: "U+2166, Roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2166/"
 updated: "2026-12-29"
 lang: "en"
 ---

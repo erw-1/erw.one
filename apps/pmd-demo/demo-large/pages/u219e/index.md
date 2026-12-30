@@ -1,6 +1,7 @@
 ---
 title: "U+219E Leftwards two headed arrow"
 description: "U+219E, Leftwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u219e/"
 updated: "2026-12-29"
 lang: "en"
 ---

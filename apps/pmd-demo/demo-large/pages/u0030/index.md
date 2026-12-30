@@ -1,6 +1,7 @@
 ---
 title: "U+0030 Digit zero"
 description: "U+0030, Digit zero. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0030/"
 updated: "2026-12-29"
 lang: "en"
 ---

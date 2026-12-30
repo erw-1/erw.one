@@ -1,6 +1,7 @@
 ---
 title: "U+014F Latin small letter o with breve"
 description: "U+014F, Latin small letter o with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u014f/"
 updated: "2026-12-29"
 lang: "en"
 ---

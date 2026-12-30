@@ -1,6 +1,7 @@
 ---
 title: "U+00EE Latin small letter i with circumflex"
 description: "U+00EE, Latin small letter i with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ee/"
 updated: "2026-12-29"
 lang: "en"
 ---

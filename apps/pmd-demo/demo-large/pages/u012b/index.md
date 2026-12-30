@@ -1,6 +1,7 @@
 ---
 title: "U+012B Latin small letter i with macron"
 description: "U+012B, Latin small letter i with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u012b/"
 updated: "2026-12-29"
 lang: "en"
 ---

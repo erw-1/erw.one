@@ -1,5 +1,6 @@
 ---
 title: "Graphs"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/graphs/"
 updated: "2026-12-29"
 lang: "en"
 ---

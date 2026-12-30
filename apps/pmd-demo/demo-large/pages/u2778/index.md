@@ -1,6 +1,7 @@
 ---
 title: "U+2778 Dingbat negative circled digit three"
 description: "U+2778, Dingbat negative circled digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2778/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00E4 Latin small letter a with diaeresis"
 description: "U+00E4, Latin small letter a with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00e4/"
 updated: "2026-12-29"
 lang: "en"
 ---

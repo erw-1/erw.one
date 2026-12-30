@@ -1,6 +1,7 @@
 ---
 title: "U+006E Latin small letter n"
 description: "U+006E, Latin small letter n. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u006e/"
 updated: "2026-12-29"
 lang: "en"
 ---

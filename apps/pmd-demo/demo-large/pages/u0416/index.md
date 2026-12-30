@@ -1,6 +1,7 @@
 ---
 title: "U+0416 Cyrillic capital letter zhe"
 description: "U+0416, Cyrillic capital letter zhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0416/"
 updated: "2026-12-29"
 lang: "en"
 ---

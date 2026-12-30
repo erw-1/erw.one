@@ -1,6 +1,7 @@
 ---
 title: "U+229D Circled dash"
 description: "U+229D, Circled dash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u229d/"
 updated: "2026-12-29"
 lang: "en"
 ---

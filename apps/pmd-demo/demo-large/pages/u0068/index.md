@@ -1,6 +1,7 @@
 ---
 title: "U+0068 Latin small letter h"
 description: "U+0068, Latin small letter h. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0068/"
 updated: "2026-12-29"
 lang: "en"
 ---

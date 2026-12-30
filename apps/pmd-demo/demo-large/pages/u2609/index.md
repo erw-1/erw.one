@@ -1,6 +1,7 @@
 ---
 title: "U+2609 Sun"
 description: "U+2609, Sun. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2609/"
 updated: "2026-12-29"
 lang: "en"
 ---

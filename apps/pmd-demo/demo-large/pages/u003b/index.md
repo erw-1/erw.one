@@ -1,6 +1,7 @@
 ---
 title: "U+003B Semicolon"
 description: "U+003B, Semicolon. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u003b/"
 updated: "2026-12-29"
 lang: "en"
 ---

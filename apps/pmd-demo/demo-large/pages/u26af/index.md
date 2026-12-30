@@ -1,6 +1,7 @@
 ---
 title: "U+26AF Unmarried partnership symbol"
 description: "U+26AF, Unmarried partnership symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26af/"
 updated: "2026-12-29"
 lang: "en"
 ---

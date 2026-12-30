@@ -1,6 +1,7 @@
 ---
 title: "U+215E Vulgar fraction seven eighths"
 description: "U+215E, Vulgar fraction seven eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u215e/"
 updated: "2026-12-29"
 lang: "en"
 ---

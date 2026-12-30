@@ -1,6 +1,7 @@
 ---
 title: "نجوم بأسماء عربية"
 description: "ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه."
+url: "https://erw.one/apps/pmd-demo/demo-rtl/"
 updated: "2026-12-29"
 lang: "ar"
 ---

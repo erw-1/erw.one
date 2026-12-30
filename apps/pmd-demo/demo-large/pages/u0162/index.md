@@ -1,6 +1,7 @@
 ---
 title: "U+0162 Latin capital letter t with cedilla"
 description: "U+0162, Latin capital letter t with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0162/"
 updated: "2026-12-29"
 lang: "en"
 ---

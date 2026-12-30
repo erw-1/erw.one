@@ -1,6 +1,7 @@
 ---
 title: "Mars 2026"
 description: "Mars 2026 au potager, en 5 notes. La terre se réchauffe."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-03/"
 updated: "2026-03-29"
 lang: "fr"
 ---

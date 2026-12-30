@@ -1,5 +1,6 @@
 ---
 title: "Récoltes"
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/recoltes/"
 updated: "2026-12-28"
 lang: "fr"
 ---

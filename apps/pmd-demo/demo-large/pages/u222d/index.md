@@ -1,6 +1,7 @@
 ---
 title: "U+222D Triple integral"
 description: "U+222D, Triple integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u222d/"
 updated: "2026-12-29"
 lang: "en"
 ---

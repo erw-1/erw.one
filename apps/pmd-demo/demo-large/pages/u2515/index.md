@@ -1,6 +1,7 @@
 ---
 title: "U+2515 Box drawings up light and right heavy"
 description: "U+2515, Box drawings up light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2515/"
 updated: "2026-12-29"
 lang: "en"
 ---

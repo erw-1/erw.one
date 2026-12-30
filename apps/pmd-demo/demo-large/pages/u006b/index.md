@@ -1,6 +1,7 @@
 ---
 title: "U+006B Latin small letter k"
 description: "U+006B, Latin small letter k. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u006b/"
 updated: "2026-12-29"
 lang: "en"
 ---

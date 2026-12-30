@@ -1,5 +1,6 @@
 ---
 title: "Time, plans and journeys"
+url: "https://erw.one/apps/pmd-demo/demo/pages/diagrams_time/"
 updated: "2026-10-04"
 lang: "en"
 ---

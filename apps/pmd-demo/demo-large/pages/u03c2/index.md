@@ -1,6 +1,7 @@
 ---
 title: "U+03C2 Greek small letter final sigma"
 description: "U+03C2, Greek small letter final sigma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03c2/"
 updated: "2026-12-29"
 lang: "en"
 ---

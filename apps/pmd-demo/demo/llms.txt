@@ -2,6 +2,8 @@
 
 > A visual tour of everything the portable.md reader can show, and every way to change how it looks and moves.
 
+Base URL: https://erw.one/apps/pmd-demo/demo/
+
 ## Pages
 
 - [portable.md demo](index.md): A visual tour of everything the portable.md reader can show: text, callouts, tables, code, math, 35 diagram types, media, Canvas, queries, and every way to change the reader's look and navigation.
@@ -45,9 +47,9 @@
 - [Scripts and the Power API](pages/power/index.md)
 - [Captions and cross-references](pages/captions/index.md)
 
-## Look and navigation
+## :demo: Look and navigation
 
-- [Look and navigation](pages/look/index.md): Every way to change how the portable.md reader looks and moves: theme, table of contents, tree, page graph and the reading surface.
+- [:demo: Look and navigation](pages/look/index.md): Every way to change how the portable.md reader looks and moves: theme, table of contents, tree, page graph and the reading surface.
 - [Theme, accent and custom CSS](pages/theme/index.md)
 - [Table of contents](pages/toc/index.md)
 - [Tree shapes](pages/tree/index.md)

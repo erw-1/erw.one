@@ -1,6 +1,7 @@
 ---
 title: "U+00DB Latin capital letter u with circumflex"
 description: "U+00DB, Latin capital letter u with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00db/"
 updated: "2026-12-29"
 lang: "en"
 ---

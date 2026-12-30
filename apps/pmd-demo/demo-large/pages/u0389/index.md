@@ -1,6 +1,7 @@
 ---
 title: "U+0389 Greek capital letter eta with tonos"
 description: "U+0389, Greek capital letter eta with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0389/"
 updated: "2026-12-29"
 lang: "en"
 ---

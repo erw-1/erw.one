@@ -1,6 +1,7 @@
 ---
 title: "U+2775 Medium right curly bracket ornament"
 description: "U+2775, Medium right curly bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2775/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+3054 Hiragana letter go"
 description: "U+3054, Hiragana letter go. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3054/"
 updated: "2026-12-29"
 lang: "en"
 ---

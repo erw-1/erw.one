@@ -1,6 +1,7 @@
 ---
 title: "U+2711 White nib"
 description: "U+2711, White nib. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2711/"
 updated: "2026-12-29"
 lang: "en"
 ---

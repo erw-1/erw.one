@@ -1,6 +1,7 @@
 ---
 title: "U+00BF Inverted question mark"
 description: "U+00BF, Inverted question mark. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00bf/"
 updated: "2026-12-29"
 lang: "en"
 ---

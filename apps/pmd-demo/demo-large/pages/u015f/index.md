@@ -1,6 +1,7 @@
 ---
 title: "U+015F Latin small letter s with cedilla"
 description: "U+015F, Latin small letter s with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u015f/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0387 Greek ano teleia"
 description: "U+0387, Greek ano teleia. Punctuation of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0387/"
 updated: "2026-12-29"
 lang: "en"
 ---

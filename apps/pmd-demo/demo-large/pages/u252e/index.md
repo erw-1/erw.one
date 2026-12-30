@@ -1,6 +1,7 @@
 ---
 title: "U+252E Box drawings right heavy and left down light"
 description: "U+252E, Box drawings right heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u252e/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+3056 Hiragana letter za"
 description: "U+3056, Hiragana letter za. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3056/"
 updated: "2026-12-29"
 lang: "en"
 ---

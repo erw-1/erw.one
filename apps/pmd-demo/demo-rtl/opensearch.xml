@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>نجوم بأسماء عربي</ShortName>
+  <Description>ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه.</Description>
+  <Image>https://erw.one/apps/pmd-demo/demo-rtl/assets/icon.svg</Image>
+  <Url type="text/html" template="https://erw.one/apps/pmd-demo/demo-rtl/?q={searchTerms}"/>
+</OpenSearchDescription>

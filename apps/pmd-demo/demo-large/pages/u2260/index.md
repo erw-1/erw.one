@@ -1,6 +1,7 @@
 ---
 title: "U+2260 Not equal to"
 description: "U+2260, Not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2260/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+05E9 Hebrew letter shin"
 description: "U+05E9, Hebrew letter shin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05e9/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+307F Hiragana letter mi"
 description: "U+307F, Hiragana letter mi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u307f/"
 updated: "2026-12-29"
 lang: "en"
 ---

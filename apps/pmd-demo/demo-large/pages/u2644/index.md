@@ -1,6 +1,7 @@
 ---
 title: "U+2644 Saturn"
 description: "U+2644, Saturn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2644/"
 updated: "2026-12-29"
 lang: "en"
 ---

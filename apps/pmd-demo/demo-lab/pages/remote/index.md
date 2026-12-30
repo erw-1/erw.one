@@ -1,5 +1,6 @@
 ---
 title: "Data from other sites"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/remote/"
 updated: "2026-12-29"
 lang: "en"
 ---
@@ -21,7 +22,7 @@ display(Plot.plot({
 
 ## A picture
 
-![A telescope, drawn as an emoji|96](https://cdn.jsdelivr.net/npm/@discordapp/twemoji@16.0.1/dist/svg/1f52d.svg)
+<img src="https://cdn.jsdelivr.net/npm/@discordapp/twemoji@16.0.1/dist/svg/1f52d.svg" alt="A telescope, drawn as an emoji" width="96" height="96">
 
 ## A PDF
 

@@ -1,6 +1,7 @@
 ---
 title: "U+20AC Euro sign"
 description: "U+20AC, Euro sign. Currency of the Currency block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u20ac/"
 updated: "2026-12-29"
 lang: "en"
 ---

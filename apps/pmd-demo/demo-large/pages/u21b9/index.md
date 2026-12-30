@@ -1,6 +1,7 @@
 ---
 title: "U+21B9 Leftwards arrow to bar over rightwards arrow to bar"
 description: "U+21B9, Leftwards arrow to bar over rightwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21b9/"
 updated: "2026-12-29"
 lang: "en"
 ---

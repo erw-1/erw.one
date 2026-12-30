@@ -1,6 +1,7 @@
 ---
 title: "U+0118 Latin capital letter e with ogonek"
 description: "U+0118, Latin capital letter e with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0118/"
 updated: "2026-12-29"
 lang: "en"
 ---

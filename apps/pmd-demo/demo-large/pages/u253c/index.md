@@ -1,6 +1,7 @@
 ---
 title: "U+253C Box drawings light vertical and horizontal"
 description: "U+253C, Box drawings light vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u253c/"
 updated: "2026-12-29"
 lang: "en"
 ---

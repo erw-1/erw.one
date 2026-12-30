@@ -1,6 +1,7 @@
 ---
 title: "U+2777 Dingbat negative circled digit two"
 description: "U+2777, Dingbat negative circled digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2777/"
 updated: "2026-12-29"
 lang: "en"
 ---

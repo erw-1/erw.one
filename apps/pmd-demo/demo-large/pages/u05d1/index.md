@@ -1,6 +1,7 @@
 ---
 title: "U+05D1 Hebrew letter bet"
 description: "U+05D1, Hebrew letter bet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05d1/"
 updated: "2026-12-29"
 lang: "en"
 ---

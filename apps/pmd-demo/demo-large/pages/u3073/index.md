@@ -1,6 +1,7 @@
 ---
 title: "U+3073 Hiragana letter bi"
 description: "U+3073, Hiragana letter bi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3073/"
 updated: "2026-12-29"
 lang: "en"
 ---

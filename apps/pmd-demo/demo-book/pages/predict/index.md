@@ -1,5 +1,6 @@
 ---
 title: "Predicting it"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/predict/"
 updated: "2026-12-29"
 lang: "en"
 ---

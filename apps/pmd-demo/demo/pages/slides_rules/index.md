@@ -1,5 +1,6 @@
 ---
 title: "Slides between rules"
+url: "https://erw.one/apps/pmd-demo/demo/pages/slides_rules/"
 updated: "2026-12-29"
 lang: "en"
 ---

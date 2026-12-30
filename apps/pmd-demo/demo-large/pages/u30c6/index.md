@@ -1,6 +1,7 @@
 ---
 title: "U+30C6 Katakana letter te"
 description: "U+30C6, Katakana letter te. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30c6/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+040F Cyrillic capital letter dzhe"
 description: "U+040F, Cyrillic capital letter dzhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u040f/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -2,9 +2,9 @@
 id: "home"
 title: "A page for every character"
 kind: "home"
+description: "1,886 Unicode characters, a page each: a large project to test the reader with."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "1,886 Unicode characters, a page each: a large project to test the reader with."
 -->
 # A page for every character
 
@@ -68,9 +68,9 @@ id: "u0021"
 title: "U+0021 Exclamation mark"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0021, Exclamation mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0021, Exclamation mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Exclamation mark
 
@@ -89,9 +89,9 @@ id: "u0022"
 title: "U+0022 Quotation mark"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0022, Quotation mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0022, Quotation mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Quotation mark
 
@@ -110,9 +110,9 @@ id: "u0023"
 title: "U+0023 Number sign"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0023, Number sign. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0023, Number sign. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Number sign
 
@@ -131,9 +131,9 @@ id: "u0024"
 title: "U+0024 Dollar sign"
 parent: "block-basic-latin"
 tags: ["currency"]
+description: "U+0024, Dollar sign. Currency of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0024, Dollar sign. Currency of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Dollar sign
 
@@ -152,9 +152,9 @@ id: "u0025"
 title: "U+0025 Percent sign"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0025, Percent sign. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0025, Percent sign. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Percent sign
 
@@ -173,9 +173,9 @@ id: "u0026"
 title: "U+0026 Ampersand"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0026, Ampersand. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0026, Ampersand. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Ampersand
 
@@ -194,9 +194,9 @@ id: "u0027"
 title: "U+0027 Apostrophe"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0027, Apostrophe. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0027, Apostrophe. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Apostrophe
 
@@ -215,9 +215,9 @@ id: "u0028"
 title: "U+0028 Left parenthesis"
 parent: "block-basic-latin"
 tags: ["opening"]
+description: "U+0028, Left parenthesis. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0028, Left parenthesis. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Left parenthesis
 
@@ -236,9 +236,9 @@ id: "u0029"
 title: "U+0029 Right parenthesis"
 parent: "block-basic-latin"
 tags: ["closing"]
+description: "U+0029, Right parenthesis. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0029, Right parenthesis. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Right parenthesis
 
@@ -257,9 +257,9 @@ id: "u002a"
 title: "U+002A Asterisk"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+002A, Asterisk. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002A, Asterisk. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Asterisk
 
@@ -278,9 +278,9 @@ id: "u002b"
 title: "U+002B Plus sign"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+002B, Plus sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002B, Plus sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Plus sign
 
@@ -299,9 +299,9 @@ id: "u002c"
 title: "U+002C Comma"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+002C, Comma. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002C, Comma. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Comma
 
@@ -320,9 +320,9 @@ id: "u002d"
 title: "U+002D Hyphen-minus"
 parent: "block-basic-latin"
 tags: ["dash"]
+description: "U+002D, Hyphen-minus. Dash of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002D, Hyphen-minus. Dash of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Hyphen-minus
 
@@ -341,9 +341,9 @@ id: "u002e"
 title: "U+002E Full stop"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+002E, Full stop. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002E, Full stop. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Full stop
 
@@ -362,9 +362,9 @@ id: "u002f"
 title: "U+002F Solidus"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+002F, Solidus. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+002F, Solidus. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Solidus
 
@@ -383,9 +383,9 @@ id: "u0030"
 title: "U+0030 Digit zero"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0030, Digit zero. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0030, Digit zero. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit zero
 
@@ -405,9 +405,9 @@ id: "u0031"
 title: "U+0031 Digit one"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0031, Digit one. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0031, Digit one. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit one
 
@@ -427,9 +427,9 @@ id: "u0032"
 title: "U+0032 Digit two"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0032, Digit two. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0032, Digit two. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit two
 
@@ -449,9 +449,9 @@ id: "u0033"
 title: "U+0033 Digit three"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0033, Digit three. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0033, Digit three. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit three
 
@@ -471,9 +471,9 @@ id: "u0034"
 title: "U+0034 Digit four"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0034, Digit four. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0034, Digit four. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit four
 
@@ -493,9 +493,9 @@ id: "u0035"
 title: "U+0035 Digit five"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0035, Digit five. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0035, Digit five. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit five
 
@@ -515,9 +515,9 @@ id: "u0036"
 title: "U+0036 Digit six"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0036, Digit six. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0036, Digit six. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit six
 
@@ -537,9 +537,9 @@ id: "u0037"
 title: "U+0037 Digit seven"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0037, Digit seven. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0037, Digit seven. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit seven
 
@@ -559,9 +559,9 @@ id: "u0038"
 title: "U+0038 Digit eight"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0038, Digit eight. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0038, Digit eight. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit eight
 
@@ -581,9 +581,9 @@ id: "u0039"
 title: "U+0039 Digit nine"
 parent: "block-basic-latin"
 tags: ["digit"]
+description: "U+0039, Digit nine. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0039, Digit nine. Digit of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Digit nine
 
@@ -603,9 +603,9 @@ id: "u003a"
 title: "U+003A Colon"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+003A, Colon. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003A, Colon. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Colon
 
@@ -624,9 +624,9 @@ id: "u003b"
 title: "U+003B Semicolon"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+003B, Semicolon. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003B, Semicolon. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Semicolon
 
@@ -645,9 +645,9 @@ id: "u003c"
 title: "U+003C Less-than sign"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+003C, Less-than sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003C, Less-than sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Less-than sign
 
@@ -666,9 +666,9 @@ id: "u003d"
 title: "U+003D Equals sign"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+003D, Equals sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003D, Equals sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Equals sign
 
@@ -687,9 +687,9 @@ id: "u003e"
 title: "U+003E Greater-than sign"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+003E, Greater-than sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003E, Greater-than sign. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Greater-than sign
 
@@ -708,9 +708,9 @@ id: "u003f"
 title: "U+003F Question mark"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+003F, Question mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+003F, Question mark. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Question mark
 
@@ -729,9 +729,9 @@ id: "u0040"
 title: "U+0040 Commercial at"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+0040, Commercial at. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0040, Commercial at. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Commercial at
 
@@ -750,9 +750,9 @@ id: "u0041"
 title: "U+0041 Latin capital letter a"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0041, Latin capital letter a. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0041, Latin capital letter a. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a
 
@@ -772,9 +772,9 @@ id: "u0042"
 title: "U+0042 Latin capital letter b"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0042, Latin capital letter b. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0042, Latin capital letter b. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter b
 
@@ -794,9 +794,9 @@ id: "u0043"
 title: "U+0043 Latin capital letter c"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0043, Latin capital letter c. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0043, Latin capital letter c. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c
 
@@ -816,9 +816,9 @@ id: "u0044"
 title: "U+0044 Latin capital letter d"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0044, Latin capital letter d. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0044, Latin capital letter d. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter d
 
@@ -838,9 +838,9 @@ id: "u0045"
 title: "U+0045 Latin capital letter e"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0045, Latin capital letter e. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0045, Latin capital letter e. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e
 
@@ -860,9 +860,9 @@ id: "u0046"
 title: "U+0046 Latin capital letter f"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0046, Latin capital letter f. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0046, Latin capital letter f. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter f
 
@@ -882,9 +882,9 @@ id: "u0047"
 title: "U+0047 Latin capital letter g"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0047, Latin capital letter g. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0047, Latin capital letter g. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter g
 
@@ -904,9 +904,9 @@ id: "u0048"
 title: "U+0048 Latin capital letter h"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0048, Latin capital letter h. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0048, Latin capital letter h. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter h
 
@@ -926,9 +926,9 @@ id: "u0049"
 title: "U+0049 Latin capital letter i"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0049, Latin capital letter i. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0049, Latin capital letter i. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i
 
@@ -948,9 +948,9 @@ id: "u004a"
 title: "U+004A Latin capital letter j"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004A, Latin capital letter j. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004A, Latin capital letter j. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter j
 
@@ -970,9 +970,9 @@ id: "u004b"
 title: "U+004B Latin capital letter k"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004B, Latin capital letter k. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004B, Latin capital letter k. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter k
 
@@ -992,9 +992,9 @@ id: "u004c"
 title: "U+004C Latin capital letter l"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004C, Latin capital letter l. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004C, Latin capital letter l. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l
 
@@ -1014,9 +1014,9 @@ id: "u004d"
 title: "U+004D Latin capital letter m"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004D, Latin capital letter m. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004D, Latin capital letter m. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter m
 
@@ -1036,9 +1036,9 @@ id: "u004e"
 title: "U+004E Latin capital letter n"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004E, Latin capital letter n. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004E, Latin capital letter n. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter n
 
@@ -1058,9 +1058,9 @@ id: "u004f"
 title: "U+004F Latin capital letter o"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+004F, Latin capital letter o. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+004F, Latin capital letter o. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o
 
@@ -1080,9 +1080,9 @@ id: "u0050"
 title: "U+0050 Latin capital letter p"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0050, Latin capital letter p. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0050, Latin capital letter p. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter p
 
@@ -1102,9 +1102,9 @@ id: "u0051"
 title: "U+0051 Latin capital letter q"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0051, Latin capital letter q. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0051, Latin capital letter q. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter q
 
@@ -1124,9 +1124,9 @@ id: "u0052"
 title: "U+0052 Latin capital letter r"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0052, Latin capital letter r. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0052, Latin capital letter r. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter r
 
@@ -1146,9 +1146,9 @@ id: "u0053"
 title: "U+0053 Latin capital letter s"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0053, Latin capital letter s. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0053, Latin capital letter s. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter s
 
@@ -1168,9 +1168,9 @@ id: "u0054"
 title: "U+0054 Latin capital letter t"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0054, Latin capital letter t. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0054, Latin capital letter t. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter t
 
@@ -1190,9 +1190,9 @@ id: "u0055"
 title: "U+0055 Latin capital letter u"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0055, Latin capital letter u. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0055, Latin capital letter u. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u
 
@@ -1212,9 +1212,9 @@ id: "u0056"
 title: "U+0056 Latin capital letter v"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0056, Latin capital letter v. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0056, Latin capital letter v. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter v
 
@@ -1234,9 +1234,9 @@ id: "u0057"
 title: "U+0057 Latin capital letter w"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0057, Latin capital letter w. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0057, Latin capital letter w. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter w
 
@@ -1256,9 +1256,9 @@ id: "u0058"
 title: "U+0058 Latin capital letter x"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0058, Latin capital letter x. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0058, Latin capital letter x. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter x
 
@@ -1278,9 +1278,9 @@ id: "u0059"
 title: "U+0059 Latin capital letter y"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+0059, Latin capital letter y. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0059, Latin capital letter y. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter y
 
@@ -1300,9 +1300,9 @@ id: "u005a"
 title: "U+005A Latin capital letter z"
 parent: "block-basic-latin"
 tags: ["uppercase-letter"]
+description: "U+005A, Latin capital letter z. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005A, Latin capital letter z. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter z
 
@@ -1322,9 +1322,9 @@ id: "u005b"
 title: "U+005B Left square bracket"
 parent: "block-basic-latin"
 tags: ["opening"]
+description: "U+005B, Left square bracket. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005B, Left square bracket. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Left square bracket
 
@@ -1343,9 +1343,9 @@ id: "u005c"
 title: "U+005C Reverse solidus"
 parent: "block-basic-latin"
 tags: ["punctuation"]
+description: "U+005C, Reverse solidus. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005C, Reverse solidus. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Reverse solidus
 
@@ -1364,9 +1364,9 @@ id: "u005d"
 title: "U+005D Right square bracket"
 parent: "block-basic-latin"
 tags: ["closing"]
+description: "U+005D, Right square bracket. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005D, Right square bracket. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Right square bracket
 
@@ -1385,9 +1385,9 @@ id: "u005e"
 title: "U+005E Circumflex accent"
 parent: "block-basic-latin"
 tags: ["modifier"]
+description: "U+005E, Circumflex accent. Modifier of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005E, Circumflex accent. Modifier of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Circumflex accent
 
@@ -1406,9 +1406,9 @@ id: "u005f"
 title: "U+005F Low line"
 parent: "block-basic-latin"
 tags: ["connector"]
+description: "U+005F, Low line. Connector of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+005F, Low line. Connector of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Low line
 
@@ -1427,9 +1427,9 @@ id: "u0060"
 title: "U+0060 Grave accent"
 parent: "block-basic-latin"
 tags: ["modifier"]
+description: "U+0060, Grave accent. Modifier of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0060, Grave accent. Modifier of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Grave accent
 
@@ -1448,9 +1448,9 @@ id: "u0061"
 title: "U+0061 Latin small letter a"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0061, Latin small letter a. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0061, Latin small letter a. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a
 
@@ -1470,9 +1470,9 @@ id: "u0062"
 title: "U+0062 Latin small letter b"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0062, Latin small letter b. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0062, Latin small letter b. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter b
 
@@ -1492,9 +1492,9 @@ id: "u0063"
 title: "U+0063 Latin small letter c"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0063, Latin small letter c. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0063, Latin small letter c. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c
 
@@ -1514,9 +1514,9 @@ id: "u0064"
 title: "U+0064 Latin small letter d"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0064, Latin small letter d. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0064, Latin small letter d. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter d
 
@@ -1536,9 +1536,9 @@ id: "u0065"
 title: "U+0065 Latin small letter e"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0065, Latin small letter e. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0065, Latin small letter e. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e
 
@@ -1558,9 +1558,9 @@ id: "u0066"
 title: "U+0066 Latin small letter f"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0066, Latin small letter f. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0066, Latin small letter f. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter f
 
@@ -1580,9 +1580,9 @@ id: "u0067"
 title: "U+0067 Latin small letter g"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0067, Latin small letter g. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0067, Latin small letter g. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter g
 
@@ -1602,9 +1602,9 @@ id: "u0068"
 title: "U+0068 Latin small letter h"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0068, Latin small letter h. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0068, Latin small letter h. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter h
 
@@ -1624,9 +1624,9 @@ id: "u0069"
 title: "U+0069 Latin small letter i"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0069, Latin small letter i. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0069, Latin small letter i. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i
 
@@ -1646,9 +1646,9 @@ id: "u006a"
 title: "U+006A Latin small letter j"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006A, Latin small letter j. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006A, Latin small letter j. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter j
 
@@ -1668,9 +1668,9 @@ id: "u006b"
 title: "U+006B Latin small letter k"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006B, Latin small letter k. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006B, Latin small letter k. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter k
 
@@ -1690,9 +1690,9 @@ id: "u006c"
 title: "U+006C Latin small letter l"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006C, Latin small letter l. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006C, Latin small letter l. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l
 
@@ -1712,9 +1712,9 @@ id: "u006d"
 title: "U+006D Latin small letter m"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006D, Latin small letter m. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006D, Latin small letter m. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter m
 
@@ -1734,9 +1734,9 @@ id: "u006e"
 title: "U+006E Latin small letter n"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006E, Latin small letter n. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006E, Latin small letter n. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n
 
@@ -1756,9 +1756,9 @@ id: "u006f"
 title: "U+006F Latin small letter o"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+006F, Latin small letter o. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+006F, Latin small letter o. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o
 
@@ -1778,9 +1778,9 @@ id: "u0070"
 title: "U+0070 Latin small letter p"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0070, Latin small letter p. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0070, Latin small letter p. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter p
 
@@ -1800,9 +1800,9 @@ id: "u0071"
 title: "U+0071 Latin small letter q"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0071, Latin small letter q. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0071, Latin small letter q. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter q
 
@@ -1822,9 +1822,9 @@ id: "u0072"
 title: "U+0072 Latin small letter r"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0072, Latin small letter r. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0072, Latin small letter r. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter r
 
@@ -1844,9 +1844,9 @@ id: "u0073"
 title: "U+0073 Latin small letter s"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0073, Latin small letter s. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0073, Latin small letter s. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter s
 
@@ -1866,9 +1866,9 @@ id: "u0074"
 title: "U+0074 Latin small letter t"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0074, Latin small letter t. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0074, Latin small letter t. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter t
 
@@ -1888,9 +1888,9 @@ id: "u0075"
 title: "U+0075 Latin small letter u"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0075, Latin small letter u. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0075, Latin small letter u. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u
 
@@ -1910,9 +1910,9 @@ id: "u0076"
 title: "U+0076 Latin small letter v"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0076, Latin small letter v. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0076, Latin small letter v. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter v
 
@@ -1932,9 +1932,9 @@ id: "u0077"
 title: "U+0077 Latin small letter w"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0077, Latin small letter w. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0077, Latin small letter w. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter w
 
@@ -1954,9 +1954,9 @@ id: "u0078"
 title: "U+0078 Latin small letter x"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0078, Latin small letter x. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0078, Latin small letter x. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter x
 
@@ -1976,9 +1976,9 @@ id: "u0079"
 title: "U+0079 Latin small letter y"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+0079, Latin small letter y. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0079, Latin small letter y. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter y
 
@@ -1998,9 +1998,9 @@ id: "u007a"
 title: "U+007A Latin small letter z"
 parent: "block-basic-latin"
 tags: ["lowercase-letter"]
+description: "U+007A, Latin small letter z. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+007A, Latin small letter z. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter z
 
@@ -2020,9 +2020,9 @@ id: "u007b"
 title: "U+007B Left curly bracket"
 parent: "block-basic-latin"
 tags: ["opening"]
+description: "U+007B, Left curly bracket. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+007B, Left curly bracket. Opening of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Left curly bracket
 
@@ -2041,9 +2041,9 @@ id: "u007c"
 title: "U+007C Vertical line"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+007C, Vertical line. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+007C, Vertical line. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Vertical line
 
@@ -2062,9 +2062,9 @@ id: "u007d"
 title: "U+007D Right curly bracket"
 parent: "block-basic-latin"
 tags: ["closing"]
+description: "U+007D, Right curly bracket. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+007D, Right curly bracket. Closing of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Right curly bracket
 
@@ -2083,9 +2083,9 @@ id: "u007e"
 title: "U+007E Tilde"
 parent: "block-basic-latin"
 tags: ["math"]
+description: "U+007E, Tilde. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+007E, Tilde. Math of the Basic Latin block: its bytes, its HTML and its relatives."
 -->
 # Tilde
 
@@ -2119,9 +2119,9 @@ id: "u00a1"
 title: "U+00A1 Inverted exclamation mark"
 parent: "block-latin-1-supplement"
 tags: ["punctuation"]
+description: "U+00A1, Inverted exclamation mark. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A1, Inverted exclamation mark. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Inverted exclamation mark
 
@@ -2140,9 +2140,9 @@ id: "u00a2"
 title: "U+00A2 Cent sign"
 parent: "block-latin-1-supplement"
 tags: ["currency"]
+description: "U+00A2, Cent sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A2, Cent sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Cent sign
 
@@ -2161,9 +2161,9 @@ id: "u00a3"
 title: "U+00A3 Pound sign"
 parent: "block-latin-1-supplement"
 tags: ["currency"]
+description: "U+00A3, Pound sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A3, Pound sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Pound sign
 
@@ -2182,9 +2182,9 @@ id: "u00a4"
 title: "U+00A4 Currency sign"
 parent: "block-latin-1-supplement"
 tags: ["currency"]
+description: "U+00A4, Currency sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A4, Currency sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Currency sign
 
@@ -2203,9 +2203,9 @@ id: "u00a5"
 title: "U+00A5 Yen sign"
 parent: "block-latin-1-supplement"
 tags: ["currency"]
+description: "U+00A5, Yen sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A5, Yen sign. Currency of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Yen sign
 
@@ -2224,9 +2224,9 @@ id: "u00a6"
 title: "U+00A6 Broken bar"
 parent: "block-latin-1-supplement"
 tags: ["symbol"]
+description: "U+00A6, Broken bar. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A6, Broken bar. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Broken bar
 
@@ -2245,9 +2245,9 @@ id: "u00a7"
 title: "U+00A7 Section sign"
 parent: "block-latin-1-supplement"
 tags: ["punctuation"]
+description: "U+00A7, Section sign. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A7, Section sign. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Section sign
 
@@ -2266,9 +2266,9 @@ id: "u00a8"
 title: "U+00A8 Diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["modifier"]
+description: "U+00A8, Diaeresis. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A8, Diaeresis. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Diaeresis
 
@@ -2287,9 +2287,9 @@ id: "u00a9"
 title: "U+00A9 Copyright sign"
 parent: "block-latin-1-supplement"
 tags: ["symbol"]
+description: "U+00A9, Copyright sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00A9, Copyright sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Copyright sign
 
@@ -2308,9 +2308,9 @@ id: "u00aa"
 title: "U+00AA Feminine ordinal indicator"
 parent: "block-latin-1-supplement"
 tags: ["letter"]
+description: "U+00AA, Feminine ordinal indicator. Letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AA, Feminine ordinal indicator. Letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Feminine ordinal indicator
 
@@ -2330,9 +2330,9 @@ id: "u00ab"
 title: "U+00AB Left-pointing double angle quotation mark"
 parent: "block-latin-1-supplement"
 tags: ["opening-quote"]
+description: "U+00AB, Left-pointing double angle quotation mark. Opening quote of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AB, Left-pointing double angle quotation mark. Opening quote of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Left-pointing double angle quotation mark
 
@@ -2351,9 +2351,9 @@ id: "u00ac"
 title: "U+00AC Not sign"
 parent: "block-latin-1-supplement"
 tags: ["math"]
+description: "U+00AC, Not sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AC, Not sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Not sign
 
@@ -2372,9 +2372,9 @@ id: "u00ad"
 title: "U+00AD Soft hyphen"
 parent: "block-latin-1-supplement"
 tags: ["format"]
+description: "U+00AD, Soft hyphen. Format of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AD, Soft hyphen. Format of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Soft hyphen
 
@@ -2393,9 +2393,9 @@ id: "u00ae"
 title: "U+00AE Registered sign"
 parent: "block-latin-1-supplement"
 tags: ["symbol"]
+description: "U+00AE, Registered sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AE, Registered sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Registered sign
 
@@ -2414,9 +2414,9 @@ id: "u00af"
 title: "U+00AF Macron"
 parent: "block-latin-1-supplement"
 tags: ["modifier"]
+description: "U+00AF, Macron. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00AF, Macron. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Macron
 
@@ -2435,9 +2435,9 @@ id: "u00b0"
 title: "U+00B0 Degree sign"
 parent: "block-latin-1-supplement"
 tags: ["symbol"]
+description: "U+00B0, Degree sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B0, Degree sign. Symbol of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Degree sign
 
@@ -2456,9 +2456,9 @@ id: "u00b1"
 title: "U+00B1 Plus-minus sign"
 parent: "block-latin-1-supplement"
 tags: ["math"]
+description: "U+00B1, Plus-minus sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B1, Plus-minus sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Plus-minus sign
 
@@ -2477,9 +2477,9 @@ id: "u00b2"
 title: "U+00B2 Superscript two"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00B2, Superscript two. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B2, Superscript two. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Superscript two
 
@@ -2500,9 +2500,9 @@ id: "u00b3"
 title: "U+00B3 Superscript three"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00B3, Superscript three. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B3, Superscript three. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Superscript three
 
@@ -2523,9 +2523,9 @@ id: "u00b4"
 title: "U+00B4 Acute accent"
 parent: "block-latin-1-supplement"
 tags: ["modifier"]
+description: "U+00B4, Acute accent. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B4, Acute accent. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Acute accent
 
@@ -2544,9 +2544,9 @@ id: "u00b5"
 title: "U+00B5 Micro sign"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00B5, Micro sign. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B5, Micro sign. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Micro sign
 
@@ -2567,9 +2567,9 @@ id: "u00b6"
 title: "U+00B6 Pilcrow sign"
 parent: "block-latin-1-supplement"
 tags: ["punctuation"]
+description: "U+00B6, Pilcrow sign. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B6, Pilcrow sign. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Pilcrow sign
 
@@ -2588,9 +2588,9 @@ id: "u00b7"
 title: "U+00B7 Middle dot"
 parent: "block-latin-1-supplement"
 tags: ["punctuation"]
+description: "U+00B7, Middle dot. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B7, Middle dot. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Middle dot
 
@@ -2609,9 +2609,9 @@ id: "u00b8"
 title: "U+00B8 Cedilla"
 parent: "block-latin-1-supplement"
 tags: ["modifier"]
+description: "U+00B8, Cedilla. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B8, Cedilla. Modifier of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Cedilla
 
@@ -2630,9 +2630,9 @@ id: "u00b9"
 title: "U+00B9 Superscript one"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00B9, Superscript one. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00B9, Superscript one. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Superscript one
 
@@ -2653,9 +2653,9 @@ id: "u00ba"
 title: "U+00BA Masculine ordinal indicator"
 parent: "block-latin-1-supplement"
 tags: ["letter"]
+description: "U+00BA, Masculine ordinal indicator. Letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BA, Masculine ordinal indicator. Letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Masculine ordinal indicator
 
@@ -2675,9 +2675,9 @@ id: "u00bb"
 title: "U+00BB Right-pointing double angle quotation mark"
 parent: "block-latin-1-supplement"
 tags: ["closing-quote"]
+description: "U+00BB, Right-pointing double angle quotation mark. Closing quote of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BB, Right-pointing double angle quotation mark. Closing quote of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Right-pointing double angle quotation mark
 
@@ -2696,9 +2696,9 @@ id: "u00bc"
 title: "U+00BC Vulgar fraction one quarter"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00BC, Vulgar fraction one quarter. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BC, Vulgar fraction one quarter. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one quarter
 
@@ -2720,9 +2720,9 @@ id: "u00bd"
 title: "U+00BD Vulgar fraction one half"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00BD, Vulgar fraction one half. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BD, Vulgar fraction one half. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one half
 
@@ -2744,9 +2744,9 @@ id: "u00be"
 title: "U+00BE Vulgar fraction three quarters"
 parent: "block-latin-1-supplement"
 tags: ["number"]
+description: "U+00BE, Vulgar fraction three quarters. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BE, Vulgar fraction three quarters. Number of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction three quarters
 
@@ -2768,9 +2768,9 @@ id: "u00bf"
 title: "U+00BF Inverted question mark"
 parent: "block-latin-1-supplement"
 tags: ["punctuation"]
+description: "U+00BF, Inverted question mark. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00BF, Inverted question mark. Punctuation of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Inverted question mark
 
@@ -2789,9 +2789,9 @@ id: "u00c0"
 title: "U+00C0 Latin capital letter a with grave"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C0, Latin capital letter a with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C0, Latin capital letter a with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with grave
 
@@ -2812,9 +2812,9 @@ id: "u00c1"
 title: "U+00C1 Latin capital letter a with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C1, Latin capital letter a with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C1, Latin capital letter a with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with acute
 
@@ -2835,9 +2835,9 @@ id: "u00c2"
 title: "U+00C2 Latin capital letter a with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C2, Latin capital letter a with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C2, Latin capital letter a with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with circumflex
 
@@ -2858,9 +2858,9 @@ id: "u00c3"
 title: "U+00C3 Latin capital letter a with tilde"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C3, Latin capital letter a with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C3, Latin capital letter a with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with tilde
 
@@ -2881,9 +2881,9 @@ id: "u00c4"
 title: "U+00C4 Latin capital letter a with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C4, Latin capital letter a with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C4, Latin capital letter a with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with diaeresis
 
@@ -2904,9 +2904,9 @@ id: "u00c5"
 title: "U+00C5 Latin capital letter a with ring above"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C5, Latin capital letter a with ring above. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C5, Latin capital letter a with ring above. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with ring above
 
@@ -2927,9 +2927,9 @@ id: "u00c6"
 title: "U+00C6 Latin capital letter ae"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C6, Latin capital letter ae. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C6, Latin capital letter ae. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter ae
 
@@ -2949,9 +2949,9 @@ id: "u00c7"
 title: "U+00C7 Latin capital letter c with cedilla"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C7, Latin capital letter c with cedilla. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C7, Latin capital letter c with cedilla. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c with cedilla
 
@@ -2972,9 +2972,9 @@ id: "u00c8"
 title: "U+00C8 Latin capital letter e with grave"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C8, Latin capital letter e with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C8, Latin capital letter e with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with grave
 
@@ -2995,9 +2995,9 @@ id: "u00c9"
 title: "U+00C9 Latin capital letter e with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00C9, Latin capital letter e with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00C9, Latin capital letter e with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with acute
 
@@ -3018,9 +3018,9 @@ id: "u00ca"
 title: "U+00CA Latin capital letter e with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CA, Latin capital letter e with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CA, Latin capital letter e with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with circumflex
 
@@ -3041,9 +3041,9 @@ id: "u00cb"
 title: "U+00CB Latin capital letter e with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CB, Latin capital letter e with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CB, Latin capital letter e with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with diaeresis
 
@@ -3064,9 +3064,9 @@ id: "u00cc"
 title: "U+00CC Latin capital letter i with grave"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CC, Latin capital letter i with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CC, Latin capital letter i with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with grave
 
@@ -3087,9 +3087,9 @@ id: "u00cd"
 title: "U+00CD Latin capital letter i with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CD, Latin capital letter i with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CD, Latin capital letter i with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with acute
 
@@ -3110,9 +3110,9 @@ id: "u00ce"
 title: "U+00CE Latin capital letter i with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CE, Latin capital letter i with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CE, Latin capital letter i with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with circumflex
 
@@ -3133,9 +3133,9 @@ id: "u00cf"
 title: "U+00CF Latin capital letter i with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00CF, Latin capital letter i with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00CF, Latin capital letter i with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with diaeresis
 
@@ -3156,9 +3156,9 @@ id: "u00d0"
 title: "U+00D0 Latin capital letter eth"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D0, Latin capital letter eth. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D0, Latin capital letter eth. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter eth
 
@@ -3178,9 +3178,9 @@ id: "u00d1"
 title: "U+00D1 Latin capital letter n with tilde"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D1, Latin capital letter n with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D1, Latin capital letter n with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter n with tilde
 
@@ -3201,9 +3201,9 @@ id: "u00d2"
 title: "U+00D2 Latin capital letter o with grave"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D2, Latin capital letter o with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D2, Latin capital letter o with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with grave
 
@@ -3224,9 +3224,9 @@ id: "u00d3"
 title: "U+00D3 Latin capital letter o with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D3, Latin capital letter o with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D3, Latin capital letter o with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with acute
 
@@ -3247,9 +3247,9 @@ id: "u00d4"
 title: "U+00D4 Latin capital letter o with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D4, Latin capital letter o with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D4, Latin capital letter o with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with circumflex
 
@@ -3270,9 +3270,9 @@ id: "u00d5"
 title: "U+00D5 Latin capital letter o with tilde"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D5, Latin capital letter o with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D5, Latin capital letter o with tilde. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with tilde
 
@@ -3293,9 +3293,9 @@ id: "u00d6"
 title: "U+00D6 Latin capital letter o with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D6, Latin capital letter o with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D6, Latin capital letter o with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with diaeresis
 
@@ -3316,9 +3316,9 @@ id: "u00d7"
 title: "U+00D7 Multiplication sign"
 parent: "block-latin-1-supplement"
 tags: ["math"]
+description: "U+00D7, Multiplication sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D7, Multiplication sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Multiplication sign
 
@@ -3337,9 +3337,9 @@ id: "u00d8"
 title: "U+00D8 Latin capital letter o with stroke"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D8, Latin capital letter o with stroke. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D8, Latin capital letter o with stroke. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with stroke
 
@@ -3359,9 +3359,9 @@ id: "u00d9"
 title: "U+00D9 Latin capital letter u with grave"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00D9, Latin capital letter u with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00D9, Latin capital letter u with grave. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with grave
 
@@ -3382,9 +3382,9 @@ id: "u00da"
 title: "U+00DA Latin capital letter u with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00DA, Latin capital letter u with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DA, Latin capital letter u with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with acute
 
@@ -3405,9 +3405,9 @@ id: "u00db"
 title: "U+00DB Latin capital letter u with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00DB, Latin capital letter u with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DB, Latin capital letter u with circumflex. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with circumflex
 
@@ -3428,9 +3428,9 @@ id: "u00dc"
 title: "U+00DC Latin capital letter u with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00DC, Latin capital letter u with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DC, Latin capital letter u with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with diaeresis
 
@@ -3451,9 +3451,9 @@ id: "u00dd"
 title: "U+00DD Latin capital letter y with acute"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00DD, Latin capital letter y with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DD, Latin capital letter y with acute. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter y with acute
 
@@ -3474,9 +3474,9 @@ id: "u00de"
 title: "U+00DE Latin capital letter thorn"
 parent: "block-latin-1-supplement"
 tags: ["uppercase-letter"]
+description: "U+00DE, Latin capital letter thorn. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DE, Latin capital letter thorn. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter thorn
 
@@ -3496,9 +3496,9 @@ id: "u00df"
 title: "U+00DF Latin small letter sharp s"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00DF, Latin small letter sharp s. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00DF, Latin small letter sharp s. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter sharp s
 
@@ -3517,9 +3517,9 @@ id: "u00e0"
 title: "U+00E0 Latin small letter a with grave"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E0, Latin small letter a with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E0, Latin small letter a with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with grave
 
@@ -3540,9 +3540,9 @@ id: "u00e1"
 title: "U+00E1 Latin small letter a with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E1, Latin small letter a with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E1, Latin small letter a with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with acute
 
@@ -3563,9 +3563,9 @@ id: "u00e2"
 title: "U+00E2 Latin small letter a with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E2, Latin small letter a with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E2, Latin small letter a with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with circumflex
 
@@ -3586,9 +3586,9 @@ id: "u00e3"
 title: "U+00E3 Latin small letter a with tilde"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E3, Latin small letter a with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E3, Latin small letter a with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with tilde
 
@@ -3609,9 +3609,9 @@ id: "u00e4"
 title: "U+00E4 Latin small letter a with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E4, Latin small letter a with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E4, Latin small letter a with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with diaeresis
 
@@ -3632,9 +3632,9 @@ id: "u00e5"
 title: "U+00E5 Latin small letter a with ring above"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E5, Latin small letter a with ring above. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E5, Latin small letter a with ring above. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with ring above
 
@@ -3655,9 +3655,9 @@ id: "u00e6"
 title: "U+00E6 Latin small letter ae"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E6, Latin small letter ae. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E6, Latin small letter ae. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter ae
 
@@ -3677,9 +3677,9 @@ id: "u00e7"
 title: "U+00E7 Latin small letter c with cedilla"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E7, Latin small letter c with cedilla. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E7, Latin small letter c with cedilla. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c with cedilla
 
@@ -3700,9 +3700,9 @@ id: "u00e8"
 title: "U+00E8 Latin small letter e with grave"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E8, Latin small letter e with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E8, Latin small letter e with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with grave
 
@@ -3723,9 +3723,9 @@ id: "u00e9"
 title: "U+00E9 Latin small letter e with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00E9, Latin small letter e with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00E9, Latin small letter e with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with acute
 
@@ -3746,9 +3746,9 @@ id: "u00ea"
 title: "U+00EA Latin small letter e with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00EA, Latin small letter e with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00EA, Latin small letter e with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with circumflex
 
@@ -3769,9 +3769,9 @@ id: "u00eb"
 title: "U+00EB Latin small letter e with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00EB, Latin small letter e with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00EB, Latin small letter e with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with diaeresis
 
@@ -3792,9 +3792,9 @@ id: "u00ec"
 title: "U+00EC Latin small letter i with grave"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00EC, Latin small letter i with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00EC, Latin small letter i with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with grave
 
@@ -3815,9 +3815,9 @@ id: "u00ed"
 title: "U+00ED Latin small letter i with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00ED, Latin small letter i with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00ED, Latin small letter i with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with acute
 
@@ -3838,9 +3838,9 @@ id: "u00ee"
 title: "U+00EE Latin small letter i with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00EE, Latin small letter i with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00EE, Latin small letter i with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with circumflex
 
@@ -3861,9 +3861,9 @@ id: "u00ef"
 title: "U+00EF Latin small letter i with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00EF, Latin small letter i with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00EF, Latin small letter i with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with diaeresis
 
@@ -3884,9 +3884,9 @@ id: "u00f0"
 title: "U+00F0 Latin small letter eth"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F0, Latin small letter eth. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F0, Latin small letter eth. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter eth
 
@@ -3906,9 +3906,9 @@ id: "u00f1"
 title: "U+00F1 Latin small letter n with tilde"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F1, Latin small letter n with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F1, Latin small letter n with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n with tilde
 
@@ -3929,9 +3929,9 @@ id: "u00f2"
 title: "U+00F2 Latin small letter o with grave"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F2, Latin small letter o with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F2, Latin small letter o with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with grave
 
@@ -3952,9 +3952,9 @@ id: "u00f3"
 title: "U+00F3 Latin small letter o with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F3, Latin small letter o with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F3, Latin small letter o with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with acute
 
@@ -3975,9 +3975,9 @@ id: "u00f4"
 title: "U+00F4 Latin small letter o with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F4, Latin small letter o with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F4, Latin small letter o with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with circumflex
 
@@ -3998,9 +3998,9 @@ id: "u00f5"
 title: "U+00F5 Latin small letter o with tilde"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F5, Latin small letter o with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F5, Latin small letter o with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with tilde
 
@@ -4021,9 +4021,9 @@ id: "u00f6"
 title: "U+00F6 Latin small letter o with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F6, Latin small letter o with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F6, Latin small letter o with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with diaeresis
 
@@ -4044,9 +4044,9 @@ id: "u00f7"
 title: "U+00F7 Division sign"
 parent: "block-latin-1-supplement"
 tags: ["math"]
+description: "U+00F7, Division sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F7, Division sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Division sign
 
@@ -4065,9 +4065,9 @@ id: "u00f8"
 title: "U+00F8 Latin small letter o with stroke"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F8, Latin small letter o with stroke. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F8, Latin small letter o with stroke. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with stroke
 
@@ -4087,9 +4087,9 @@ id: "u00f9"
 title: "U+00F9 Latin small letter u with grave"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00F9, Latin small letter u with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00F9, Latin small letter u with grave. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with grave
 
@@ -4110,9 +4110,9 @@ id: "u00fa"
 title: "U+00FA Latin small letter u with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FA, Latin small letter u with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FA, Latin small letter u with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with acute
 
@@ -4133,9 +4133,9 @@ id: "u00fb"
 title: "U+00FB Latin small letter u with circumflex"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FB, Latin small letter u with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FB, Latin small letter u with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with circumflex
 
@@ -4156,9 +4156,9 @@ id: "u00fc"
 title: "U+00FC Latin small letter u with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FC, Latin small letter u with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FC, Latin small letter u with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with diaeresis
 
@@ -4179,9 +4179,9 @@ id: "u00fd"
 title: "U+00FD Latin small letter y with acute"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FD, Latin small letter y with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FD, Latin small letter y with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter y with acute
 
@@ -4202,9 +4202,9 @@ id: "u00fe"
 title: "U+00FE Latin small letter thorn"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FE, Latin small letter thorn. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FE, Latin small letter thorn. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter thorn
 
@@ -4224,9 +4224,9 @@ id: "u00ff"
 title: "U+00FF Latin small letter y with diaeresis"
 parent: "block-latin-1-supplement"
 tags: ["lowercase-letter"]
+description: "U+00FF, Latin small letter y with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+00FF, Latin small letter y with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter y with diaeresis
 
@@ -4262,9 +4262,9 @@ id: "u0100"
 title: "U+0100 Latin capital letter a with macron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0100, Latin capital letter a with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0100, Latin capital letter a with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with macron
 
@@ -4285,9 +4285,9 @@ id: "u0101"
 title: "U+0101 Latin small letter a with macron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0101, Latin small letter a with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0101, Latin small letter a with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with macron
 
@@ -4308,9 +4308,9 @@ id: "u0102"
 title: "U+0102 Latin capital letter a with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0102, Latin capital letter a with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0102, Latin capital letter a with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with breve
 
@@ -4331,9 +4331,9 @@ id: "u0103"
 title: "U+0103 Latin small letter a with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0103, Latin small letter a with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0103, Latin small letter a with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with breve
 
@@ -4354,9 +4354,9 @@ id: "u0104"
 title: "U+0104 Latin capital letter a with ogonek"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0104, Latin capital letter a with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0104, Latin capital letter a with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter a with ogonek
 
@@ -4377,9 +4377,9 @@ id: "u0105"
 title: "U+0105 Latin small letter a with ogonek"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0105, Latin small letter a with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0105, Latin small letter a with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter a with ogonek
 
@@ -4400,9 +4400,9 @@ id: "u0106"
 title: "U+0106 Latin capital letter c with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0106, Latin capital letter c with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0106, Latin capital letter c with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c with acute
 
@@ -4423,9 +4423,9 @@ id: "u0107"
 title: "U+0107 Latin small letter c with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0107, Latin small letter c with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0107, Latin small letter c with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c with acute
 
@@ -4446,9 +4446,9 @@ id: "u0108"
 title: "U+0108 Latin capital letter c with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0108, Latin capital letter c with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0108, Latin capital letter c with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c with circumflex
 
@@ -4469,9 +4469,9 @@ id: "u0109"
 title: "U+0109 Latin small letter c with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0109, Latin small letter c with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0109, Latin small letter c with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c with circumflex
 
@@ -4492,9 +4492,9 @@ id: "u010a"
 title: "U+010A Latin capital letter c with dot above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+010A, Latin capital letter c with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010A, Latin capital letter c with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c with dot above
 
@@ -4515,9 +4515,9 @@ id: "u010b"
 title: "U+010B Latin small letter c with dot above"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+010B, Latin small letter c with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010B, Latin small letter c with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c with dot above
 
@@ -4538,9 +4538,9 @@ id: "u010c"
 title: "U+010C Latin capital letter c with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+010C, Latin capital letter c with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010C, Latin capital letter c with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter c with caron
 
@@ -4561,9 +4561,9 @@ id: "u010d"
 title: "U+010D Latin small letter c with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+010D, Latin small letter c with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010D, Latin small letter c with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter c with caron
 
@@ -4584,9 +4584,9 @@ id: "u010e"
 title: "U+010E Latin capital letter d with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+010E, Latin capital letter d with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010E, Latin capital letter d with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter d with caron
 
@@ -4607,9 +4607,9 @@ id: "u010f"
 title: "U+010F Latin small letter d with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+010F, Latin small letter d with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+010F, Latin small letter d with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter d with caron
 
@@ -4630,9 +4630,9 @@ id: "u0110"
 title: "U+0110 Latin capital letter d with stroke"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0110, Latin capital letter d with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0110, Latin capital letter d with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter d with stroke
 
@@ -4652,9 +4652,9 @@ id: "u0111"
 title: "U+0111 Latin small letter d with stroke"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0111, Latin small letter d with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0111, Latin small letter d with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter d with stroke
 
@@ -4674,9 +4674,9 @@ id: "u0112"
 title: "U+0112 Latin capital letter e with macron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0112, Latin capital letter e with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0112, Latin capital letter e with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with macron
 
@@ -4697,9 +4697,9 @@ id: "u0113"
 title: "U+0113 Latin small letter e with macron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0113, Latin small letter e with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0113, Latin small letter e with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with macron
 
@@ -4720,9 +4720,9 @@ id: "u0114"
 title: "U+0114 Latin capital letter e with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0114, Latin capital letter e with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0114, Latin capital letter e with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with breve
 
@@ -4743,9 +4743,9 @@ id: "u0115"
 title: "U+0115 Latin small letter e with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0115, Latin small letter e with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0115, Latin small letter e with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with breve
 
@@ -4766,9 +4766,9 @@ id: "u0116"
 title: "U+0116 Latin capital letter e with dot above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0116, Latin capital letter e with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0116, Latin capital letter e with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with dot above
 
@@ -4789,9 +4789,9 @@ id: "u0117"
 title: "U+0117 Latin small letter e with dot above"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0117, Latin small letter e with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0117, Latin small letter e with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with dot above
 
@@ -4812,9 +4812,9 @@ id: "u0118"
 title: "U+0118 Latin capital letter e with ogonek"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0118, Latin capital letter e with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0118, Latin capital letter e with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with ogonek
 
@@ -4835,9 +4835,9 @@ id: "u0119"
 title: "U+0119 Latin small letter e with ogonek"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0119, Latin small letter e with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0119, Latin small letter e with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with ogonek
 
@@ -4858,9 +4858,9 @@ id: "u011a"
 title: "U+011A Latin capital letter e with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+011A, Latin capital letter e with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011A, Latin capital letter e with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter e with caron
 
@@ -4881,9 +4881,9 @@ id: "u011b"
 title: "U+011B Latin small letter e with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+011B, Latin small letter e with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011B, Latin small letter e with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter e with caron
 
@@ -4904,9 +4904,9 @@ id: "u011c"
 title: "U+011C Latin capital letter g with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+011C, Latin capital letter g with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011C, Latin capital letter g with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter g with circumflex
 
@@ -4927,9 +4927,9 @@ id: "u011d"
 title: "U+011D Latin small letter g with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+011D, Latin small letter g with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011D, Latin small letter g with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter g with circumflex
 
@@ -4950,9 +4950,9 @@ id: "u011e"
 title: "U+011E Latin capital letter g with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+011E, Latin capital letter g with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011E, Latin capital letter g with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter g with breve
 
@@ -4973,9 +4973,9 @@ id: "u011f"
 title: "U+011F Latin small letter g with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+011F, Latin small letter g with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+011F, Latin small letter g with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter g with breve
 
@@ -4996,9 +4996,9 @@ id: "u0120"
 title: "U+0120 Latin capital letter g with dot above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0120, Latin capital letter g with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0120, Latin capital letter g with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter g with dot above
 
@@ -5019,9 +5019,9 @@ id: "u0121"
 title: "U+0121 Latin small letter g with dot above"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0121, Latin small letter g with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0121, Latin small letter g with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter g with dot above
 
@@ -5042,9 +5042,9 @@ id: "u0122"
 title: "U+0122 Latin capital letter g with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0122, Latin capital letter g with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0122, Latin capital letter g with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter g with cedilla
 
@@ -5065,9 +5065,9 @@ id: "u0123"
 title: "U+0123 Latin small letter g with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0123, Latin small letter g with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0123, Latin small letter g with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter g with cedilla
 
@@ -5088,9 +5088,9 @@ id: "u0124"
 title: "U+0124 Latin capital letter h with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0124, Latin capital letter h with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0124, Latin capital letter h with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter h with circumflex
 
@@ -5111,9 +5111,9 @@ id: "u0125"
 title: "U+0125 Latin small letter h with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0125, Latin small letter h with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0125, Latin small letter h with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter h with circumflex
 
@@ -5134,9 +5134,9 @@ id: "u0126"
 title: "U+0126 Latin capital letter h with stroke"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0126, Latin capital letter h with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0126, Latin capital letter h with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter h with stroke
 
@@ -5156,9 +5156,9 @@ id: "u0127"
 title: "U+0127 Latin small letter h with stroke"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0127, Latin small letter h with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0127, Latin small letter h with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter h with stroke
 
@@ -5178,9 +5178,9 @@ id: "u0128"
 title: "U+0128 Latin capital letter i with tilde"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0128, Latin capital letter i with tilde. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0128, Latin capital letter i with tilde. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with tilde
 
@@ -5201,9 +5201,9 @@ id: "u0129"
 title: "U+0129 Latin small letter i with tilde"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0129, Latin small letter i with tilde. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0129, Latin small letter i with tilde. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with tilde
 
@@ -5224,9 +5224,9 @@ id: "u012a"
 title: "U+012A Latin capital letter i with macron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+012A, Latin capital letter i with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012A, Latin capital letter i with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with macron
 
@@ -5247,9 +5247,9 @@ id: "u012b"
 title: "U+012B Latin small letter i with macron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+012B, Latin small letter i with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012B, Latin small letter i with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with macron
 
@@ -5270,9 +5270,9 @@ id: "u012c"
 title: "U+012C Latin capital letter i with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+012C, Latin capital letter i with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012C, Latin capital letter i with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with breve
 
@@ -5293,9 +5293,9 @@ id: "u012d"
 title: "U+012D Latin small letter i with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+012D, Latin small letter i with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012D, Latin small letter i with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with breve
 
@@ -5316,9 +5316,9 @@ id: "u012e"
 title: "U+012E Latin capital letter i with ogonek"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+012E, Latin capital letter i with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012E, Latin capital letter i with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with ogonek
 
@@ -5339,9 +5339,9 @@ id: "u012f"
 title: "U+012F Latin small letter i with ogonek"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+012F, Latin small letter i with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+012F, Latin small letter i with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter i with ogonek
 
@@ -5362,9 +5362,9 @@ id: "u0130"
 title: "U+0130 Latin capital letter i with dot above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0130, Latin capital letter i with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0130, Latin capital letter i with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter i with dot above
 
@@ -5384,9 +5384,9 @@ id: "u0131"
 title: "U+0131 Latin small letter dotless i"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0131, Latin small letter dotless i. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0131, Latin small letter dotless i. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter dotless i
 
@@ -5406,9 +5406,9 @@ id: "u0132"
 title: "U+0132 Latin capital ligature ij"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0132, Latin capital ligature ij. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0132, Latin capital ligature ij. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital ligature ij
 
@@ -5430,9 +5430,9 @@ id: "u0133"
 title: "U+0133 Latin small ligature ij"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0133, Latin small ligature ij. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0133, Latin small ligature ij. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small ligature ij
 
@@ -5454,9 +5454,9 @@ id: "u0134"
 title: "U+0134 Latin capital letter j with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0134, Latin capital letter j with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0134, Latin capital letter j with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter j with circumflex
 
@@ -5477,9 +5477,9 @@ id: "u0135"
 title: "U+0135 Latin small letter j with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0135, Latin small letter j with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0135, Latin small letter j with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter j with circumflex
 
@@ -5500,9 +5500,9 @@ id: "u0136"
 title: "U+0136 Latin capital letter k with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0136, Latin capital letter k with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0136, Latin capital letter k with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter k with cedilla
 
@@ -5523,9 +5523,9 @@ id: "u0137"
 title: "U+0137 Latin small letter k with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0137, Latin small letter k with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0137, Latin small letter k with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter k with cedilla
 
@@ -5546,9 +5546,9 @@ id: "u0138"
 title: "U+0138 Latin small letter kra"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0138, Latin small letter kra. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0138, Latin small letter kra. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter kra
 
@@ -5567,9 +5567,9 @@ id: "u0139"
 title: "U+0139 Latin capital letter l with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0139, Latin capital letter l with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0139, Latin capital letter l with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l with acute
 
@@ -5590,9 +5590,9 @@ id: "u013a"
 title: "U+013A Latin small letter l with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+013A, Latin small letter l with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013A, Latin small letter l with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l with acute
 
@@ -5613,9 +5613,9 @@ id: "u013b"
 title: "U+013B Latin capital letter l with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+013B, Latin capital letter l with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013B, Latin capital letter l with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l with cedilla
 
@@ -5636,9 +5636,9 @@ id: "u013c"
 title: "U+013C Latin small letter l with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+013C, Latin small letter l with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013C, Latin small letter l with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l with cedilla
 
@@ -5659,9 +5659,9 @@ id: "u013d"
 title: "U+013D Latin capital letter l with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+013D, Latin capital letter l with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013D, Latin capital letter l with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l with caron
 
@@ -5682,9 +5682,9 @@ id: "u013e"
 title: "U+013E Latin small letter l with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+013E, Latin small letter l with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013E, Latin small letter l with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l with caron
 
@@ -5705,9 +5705,9 @@ id: "u013f"
 title: "U+013F Latin capital letter l with middle dot"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+013F, Latin capital letter l with middle dot. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+013F, Latin capital letter l with middle dot. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l with middle dot
 
@@ -5729,9 +5729,9 @@ id: "u0140"
 title: "U+0140 Latin small letter l with middle dot"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0140, Latin small letter l with middle dot. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0140, Latin small letter l with middle dot. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l with middle dot
 
@@ -5753,9 +5753,9 @@ id: "u0141"
 title: "U+0141 Latin capital letter l with stroke"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0141, Latin capital letter l with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0141, Latin capital letter l with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter l with stroke
 
@@ -5775,9 +5775,9 @@ id: "u0142"
 title: "U+0142 Latin small letter l with stroke"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0142, Latin small letter l with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0142, Latin small letter l with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter l with stroke
 
@@ -5797,9 +5797,9 @@ id: "u0143"
 title: "U+0143 Latin capital letter n with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0143, Latin capital letter n with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0143, Latin capital letter n with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter n with acute
 
@@ -5820,9 +5820,9 @@ id: "u0144"
 title: "U+0144 Latin small letter n with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0144, Latin small letter n with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0144, Latin small letter n with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n with acute
 
@@ -5843,9 +5843,9 @@ id: "u0145"
 title: "U+0145 Latin capital letter n with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0145, Latin capital letter n with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0145, Latin capital letter n with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter n with cedilla
 
@@ -5866,9 +5866,9 @@ id: "u0146"
 title: "U+0146 Latin small letter n with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0146, Latin small letter n with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0146, Latin small letter n with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n with cedilla
 
@@ -5889,9 +5889,9 @@ id: "u0147"
 title: "U+0147 Latin capital letter n with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0147, Latin capital letter n with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0147, Latin capital letter n with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter n with caron
 
@@ -5912,9 +5912,9 @@ id: "u0148"
 title: "U+0148 Latin small letter n with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0148, Latin small letter n with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0148, Latin small letter n with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n with caron
 
@@ -5935,9 +5935,9 @@ id: "u0149"
 title: "U+0149 Latin small letter n preceded by apostrophe"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0149, Latin small letter n preceded by apostrophe. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0149, Latin small letter n preceded by apostrophe. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter n preceded by apostrophe
 
@@ -5957,9 +5957,9 @@ id: "u014a"
 title: "U+014A Latin capital letter eng"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+014A, Latin capital letter eng. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014A, Latin capital letter eng. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter eng
 
@@ -5979,9 +5979,9 @@ id: "u014b"
 title: "U+014B Latin small letter eng"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+014B, Latin small letter eng. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014B, Latin small letter eng. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter eng
 
@@ -6001,9 +6001,9 @@ id: "u014c"
 title: "U+014C Latin capital letter o with macron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+014C, Latin capital letter o with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014C, Latin capital letter o with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with macron
 
@@ -6024,9 +6024,9 @@ id: "u014d"
 title: "U+014D Latin small letter o with macron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+014D, Latin small letter o with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014D, Latin small letter o with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with macron
 
@@ -6047,9 +6047,9 @@ id: "u014e"
 title: "U+014E Latin capital letter o with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+014E, Latin capital letter o with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014E, Latin capital letter o with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with breve
 
@@ -6070,9 +6070,9 @@ id: "u014f"
 title: "U+014F Latin small letter o with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+014F, Latin small letter o with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+014F, Latin small letter o with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with breve
 
@@ -6093,9 +6093,9 @@ id: "u0150"
 title: "U+0150 Latin capital letter o with double acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0150, Latin capital letter o with double acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0150, Latin capital letter o with double acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter o with double acute
 
@@ -6116,9 +6116,9 @@ id: "u0151"
 title: "U+0151 Latin small letter o with double acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0151, Latin small letter o with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0151, Latin small letter o with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter o with double acute
 
@@ -6139,9 +6139,9 @@ id: "u0152"
 title: "U+0152 Latin capital ligature oe"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0152, Latin capital ligature oe. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0152, Latin capital ligature oe. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital ligature oe
 
@@ -6161,9 +6161,9 @@ id: "u0153"
 title: "U+0153 Latin small ligature oe"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0153, Latin small ligature oe. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0153, Latin small ligature oe. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small ligature oe
 
@@ -6183,9 +6183,9 @@ id: "u0154"
 title: "U+0154 Latin capital letter r with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0154, Latin capital letter r with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0154, Latin capital letter r with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter r with acute
 
@@ -6206,9 +6206,9 @@ id: "u0155"
 title: "U+0155 Latin small letter r with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0155, Latin small letter r with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0155, Latin small letter r with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter r with acute
 
@@ -6229,9 +6229,9 @@ id: "u0156"
 title: "U+0156 Latin capital letter r with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0156, Latin capital letter r with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0156, Latin capital letter r with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter r with cedilla
 
@@ -6252,9 +6252,9 @@ id: "u0157"
 title: "U+0157 Latin small letter r with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0157, Latin small letter r with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0157, Latin small letter r with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter r with cedilla
 
@@ -6275,9 +6275,9 @@ id: "u0158"
 title: "U+0158 Latin capital letter r with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0158, Latin capital letter r with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0158, Latin capital letter r with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter r with caron
 
@@ -6298,9 +6298,9 @@ id: "u0159"
 title: "U+0159 Latin small letter r with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0159, Latin small letter r with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0159, Latin small letter r with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter r with caron
 
@@ -6321,9 +6321,9 @@ id: "u015a"
 title: "U+015A Latin capital letter s with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+015A, Latin capital letter s with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015A, Latin capital letter s with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter s with acute
 
@@ -6344,9 +6344,9 @@ id: "u015b"
 title: "U+015B Latin small letter s with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+015B, Latin small letter s with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015B, Latin small letter s with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter s with acute
 
@@ -6367,9 +6367,9 @@ id: "u015c"
 title: "U+015C Latin capital letter s with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+015C, Latin capital letter s with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015C, Latin capital letter s with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter s with circumflex
 
@@ -6390,9 +6390,9 @@ id: "u015d"
 title: "U+015D Latin small letter s with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+015D, Latin small letter s with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015D, Latin small letter s with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter s with circumflex
 
@@ -6413,9 +6413,9 @@ id: "u015e"
 title: "U+015E Latin capital letter s with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+015E, Latin capital letter s with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015E, Latin capital letter s with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter s with cedilla
 
@@ -6436,9 +6436,9 @@ id: "u015f"
 title: "U+015F Latin small letter s with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+015F, Latin small letter s with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+015F, Latin small letter s with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter s with cedilla
 
@@ -6459,9 +6459,9 @@ id: "u0160"
 title: "U+0160 Latin capital letter s with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0160, Latin capital letter s with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0160, Latin capital letter s with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter s with caron
 
@@ -6482,9 +6482,9 @@ id: "u0161"
 title: "U+0161 Latin small letter s with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0161, Latin small letter s with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0161, Latin small letter s with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter s with caron
 
@@ -6505,9 +6505,9 @@ id: "u0162"
 title: "U+0162 Latin capital letter t with cedilla"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0162, Latin capital letter t with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0162, Latin capital letter t with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter t with cedilla
 
@@ -6528,9 +6528,9 @@ id: "u0163"
 title: "U+0163 Latin small letter t with cedilla"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0163, Latin small letter t with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0163, Latin small letter t with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter t with cedilla
 
@@ -6551,9 +6551,9 @@ id: "u0164"
 title: "U+0164 Latin capital letter t with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0164, Latin capital letter t with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0164, Latin capital letter t with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter t with caron
 
@@ -6574,9 +6574,9 @@ id: "u0165"
 title: "U+0165 Latin small letter t with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0165, Latin small letter t with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0165, Latin small letter t with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter t with caron
 
@@ -6597,9 +6597,9 @@ id: "u0166"
 title: "U+0166 Latin capital letter t with stroke"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0166, Latin capital letter t with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0166, Latin capital letter t with stroke. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter t with stroke
 
@@ -6619,9 +6619,9 @@ id: "u0167"
 title: "U+0167 Latin small letter t with stroke"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0167, Latin small letter t with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0167, Latin small letter t with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter t with stroke
 
@@ -6641,9 +6641,9 @@ id: "u0168"
 title: "U+0168 Latin capital letter u with tilde"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0168, Latin capital letter u with tilde. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0168, Latin capital letter u with tilde. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with tilde
 
@@ -6664,9 +6664,9 @@ id: "u0169"
 title: "U+0169 Latin small letter u with tilde"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0169, Latin small letter u with tilde. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0169, Latin small letter u with tilde. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with tilde
 
@@ -6687,9 +6687,9 @@ id: "u016a"
 title: "U+016A Latin capital letter u with macron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+016A, Latin capital letter u with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016A, Latin capital letter u with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with macron
 
@@ -6710,9 +6710,9 @@ id: "u016b"
 title: "U+016B Latin small letter u with macron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+016B, Latin small letter u with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016B, Latin small letter u with macron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with macron
 
@@ -6733,9 +6733,9 @@ id: "u016c"
 title: "U+016C Latin capital letter u with breve"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+016C, Latin capital letter u with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016C, Latin capital letter u with breve. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with breve
 
@@ -6756,9 +6756,9 @@ id: "u016d"
 title: "U+016D Latin small letter u with breve"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+016D, Latin small letter u with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016D, Latin small letter u with breve. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with breve
 
@@ -6779,9 +6779,9 @@ id: "u016e"
 title: "U+016E Latin capital letter u with ring above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+016E, Latin capital letter u with ring above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016E, Latin capital letter u with ring above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with ring above
 
@@ -6802,9 +6802,9 @@ id: "u016f"
 title: "U+016F Latin small letter u with ring above"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+016F, Latin small letter u with ring above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+016F, Latin small letter u with ring above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with ring above
 
@@ -6825,9 +6825,9 @@ id: "u0170"
 title: "U+0170 Latin capital letter u with double acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0170, Latin capital letter u with double acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0170, Latin capital letter u with double acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with double acute
 
@@ -6848,9 +6848,9 @@ id: "u0171"
 title: "U+0171 Latin small letter u with double acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0171, Latin small letter u with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0171, Latin small letter u with double acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with double acute
 
@@ -6871,9 +6871,9 @@ id: "u0172"
 title: "U+0172 Latin capital letter u with ogonek"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0172, Latin capital letter u with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0172, Latin capital letter u with ogonek. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter u with ogonek
 
@@ -6894,9 +6894,9 @@ id: "u0173"
 title: "U+0173 Latin small letter u with ogonek"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0173, Latin small letter u with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0173, Latin small letter u with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter u with ogonek
 
@@ -6917,9 +6917,9 @@ id: "u0174"
 title: "U+0174 Latin capital letter w with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0174, Latin capital letter w with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0174, Latin capital letter w with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter w with circumflex
 
@@ -6940,9 +6940,9 @@ id: "u0175"
 title: "U+0175 Latin small letter w with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0175, Latin small letter w with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0175, Latin small letter w with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter w with circumflex
 
@@ -6963,9 +6963,9 @@ id: "u0176"
 title: "U+0176 Latin capital letter y with circumflex"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0176, Latin capital letter y with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0176, Latin capital letter y with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter y with circumflex
 
@@ -6986,9 +6986,9 @@ id: "u0177"
 title: "U+0177 Latin small letter y with circumflex"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+0177, Latin small letter y with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0177, Latin small letter y with circumflex. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter y with circumflex
 
@@ -7009,9 +7009,9 @@ id: "u0178"
 title: "U+0178 Latin capital letter y with diaeresis"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0178, Latin capital letter y with diaeresis. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0178, Latin capital letter y with diaeresis. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter y with diaeresis
 
@@ -7032,9 +7032,9 @@ id: "u0179"
 title: "U+0179 Latin capital letter z with acute"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+0179, Latin capital letter z with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0179, Latin capital letter z with acute. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter z with acute
 
@@ -7055,9 +7055,9 @@ id: "u017a"
 title: "U+017A Latin small letter z with acute"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+017A, Latin small letter z with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017A, Latin small letter z with acute. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter z with acute
 
@@ -7078,9 +7078,9 @@ id: "u017b"
 title: "U+017B Latin capital letter z with dot above"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+017B, Latin capital letter z with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017B, Latin capital letter z with dot above. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter z with dot above
 
@@ -7101,9 +7101,9 @@ id: "u017c"
 title: "U+017C Latin small letter z with dot above"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+017C, Latin small letter z with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017C, Latin small letter z with dot above. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter z with dot above
 
@@ -7124,9 +7124,9 @@ id: "u017d"
 title: "U+017D Latin capital letter z with caron"
 parent: "block-latin-extended-a"
 tags: ["uppercase-letter"]
+description: "U+017D, Latin capital letter z with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017D, Latin capital letter z with caron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin capital letter z with caron
 
@@ -7147,9 +7147,9 @@ id: "u017e"
 title: "U+017E Latin small letter z with caron"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+017E, Latin small letter z with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017E, Latin small letter z with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter z with caron
 
@@ -7170,9 +7170,9 @@ id: "u017f"
 title: "U+017F Latin small letter long s"
 parent: "block-latin-extended-a"
 tags: ["lowercase-letter"]
+description: "U+017F, Latin small letter long s. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+017F, Latin small letter long s. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter long s
 
@@ -7208,9 +7208,9 @@ id: "u0384"
 title: "U+0384 Greek tonos"
 parent: "block-greek"
 tags: ["modifier"]
+description: "U+0384, Greek tonos. Modifier of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0384, Greek tonos. Modifier of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek tonos
 
@@ -7229,9 +7229,9 @@ id: "u0385"
 title: "U+0385 Greek dialytika tonos"
 parent: "block-greek"
 tags: ["modifier"]
+description: "U+0385, Greek dialytika tonos. Modifier of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0385, Greek dialytika tonos. Modifier of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek dialytika tonos
 
@@ -7251,9 +7251,9 @@ id: "u0386"
 title: "U+0386 Greek capital letter alpha with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0386, Greek capital letter alpha with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0386, Greek capital letter alpha with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter alpha with tonos
 
@@ -7274,9 +7274,9 @@ id: "u0387"
 title: "U+0387 Greek ano teleia"
 parent: "block-greek"
 tags: ["punctuation"]
+description: "U+0387, Greek ano teleia. Punctuation of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0387, Greek ano teleia. Punctuation of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek ano teleia
 
@@ -7296,9 +7296,9 @@ id: "u0388"
 title: "U+0388 Greek capital letter epsilon with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0388, Greek capital letter epsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0388, Greek capital letter epsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter epsilon with tonos
 
@@ -7319,9 +7319,9 @@ id: "u0389"
 title: "U+0389 Greek capital letter eta with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0389, Greek capital letter eta with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0389, Greek capital letter eta with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter eta with tonos
 
@@ -7342,9 +7342,9 @@ id: "u038a"
 title: "U+038A Greek capital letter iota with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+038A, Greek capital letter iota with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+038A, Greek capital letter iota with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter iota with tonos
 
@@ -7365,9 +7365,9 @@ id: "u038c"
 title: "U+038C Greek capital letter omicron with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+038C, Greek capital letter omicron with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+038C, Greek capital letter omicron with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter omicron with tonos
 
@@ -7388,9 +7388,9 @@ id: "u038e"
 title: "U+038E Greek capital letter upsilon with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+038E, Greek capital letter upsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+038E, Greek capital letter upsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter upsilon with tonos
 
@@ -7411,9 +7411,9 @@ id: "u038f"
 title: "U+038F Greek capital letter omega with tonos"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+038F, Greek capital letter omega with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+038F, Greek capital letter omega with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter omega with tonos
 
@@ -7434,9 +7434,9 @@ id: "u0390"
 title: "U+0390 Greek small letter iota with dialytika and tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+0390, Greek small letter iota with dialytika and tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0390, Greek small letter iota with dialytika and tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter iota with dialytika and tonos
 
@@ -7456,9 +7456,9 @@ id: "u0391"
 title: "U+0391 Greek capital letter alpha"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0391, Greek capital letter alpha. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0391, Greek capital letter alpha. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter alpha
 
@@ -7478,9 +7478,9 @@ id: "u0392"
 title: "U+0392 Greek capital letter beta"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0392, Greek capital letter beta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0392, Greek capital letter beta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter beta
 
@@ -7500,9 +7500,9 @@ id: "u0393"
 title: "U+0393 Greek capital letter gamma"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0393, Greek capital letter gamma. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0393, Greek capital letter gamma. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter gamma
 
@@ -7522,9 +7522,9 @@ id: "u0394"
 title: "U+0394 Greek capital letter delta"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0394, Greek capital letter delta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0394, Greek capital letter delta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter delta
 
@@ -7544,9 +7544,9 @@ id: "u0395"
 title: "U+0395 Greek capital letter epsilon"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0395, Greek capital letter epsilon. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0395, Greek capital letter epsilon. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter epsilon
 
@@ -7566,9 +7566,9 @@ id: "u0396"
 title: "U+0396 Greek capital letter zeta"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0396, Greek capital letter zeta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0396, Greek capital letter zeta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter zeta
 
@@ -7588,9 +7588,9 @@ id: "u0397"
 title: "U+0397 Greek capital letter eta"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0397, Greek capital letter eta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0397, Greek capital letter eta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter eta
 
@@ -7610,9 +7610,9 @@ id: "u0398"
 title: "U+0398 Greek capital letter theta"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0398, Greek capital letter theta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0398, Greek capital letter theta. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter theta
 
@@ -7632,9 +7632,9 @@ id: "u0399"
 title: "U+0399 Greek capital letter iota"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+0399, Greek capital letter iota. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0399, Greek capital letter iota. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter iota
 
@@ -7654,9 +7654,9 @@ id: "u039a"
 title: "U+039A Greek capital letter kappa"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039A, Greek capital letter kappa. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039A, Greek capital letter kappa. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter kappa
 
@@ -7676,9 +7676,9 @@ id: "u039b"
 title: "U+039B Greek capital letter lamda"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039B, Greek capital letter lamda. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039B, Greek capital letter lamda. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter lamda
 
@@ -7698,9 +7698,9 @@ id: "u039c"
 title: "U+039C Greek capital letter mu"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039C, Greek capital letter mu. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039C, Greek capital letter mu. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter mu
 
@@ -7720,9 +7720,9 @@ id: "u039d"
 title: "U+039D Greek capital letter nu"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039D, Greek capital letter nu. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039D, Greek capital letter nu. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter nu
 
@@ -7742,9 +7742,9 @@ id: "u039e"
 title: "U+039E Greek capital letter xi"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039E, Greek capital letter xi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039E, Greek capital letter xi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter xi
 
@@ -7764,9 +7764,9 @@ id: "u039f"
 title: "U+039F Greek capital letter omicron"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+039F, Greek capital letter omicron. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+039F, Greek capital letter omicron. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter omicron
 
@@ -7786,9 +7786,9 @@ id: "u03a0"
 title: "U+03A0 Greek capital letter pi"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A0, Greek capital letter pi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A0, Greek capital letter pi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter pi
 
@@ -7808,9 +7808,9 @@ id: "u03a1"
 title: "U+03A1 Greek capital letter rho"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A1, Greek capital letter rho. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A1, Greek capital letter rho. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter rho
 
@@ -7830,9 +7830,9 @@ id: "u03a3"
 title: "U+03A3 Greek capital letter sigma"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A3, Greek capital letter sigma. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A3, Greek capital letter sigma. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter sigma
 
@@ -7852,9 +7852,9 @@ id: "u03a4"
 title: "U+03A4 Greek capital letter tau"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A4, Greek capital letter tau. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A4, Greek capital letter tau. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter tau
 
@@ -7874,9 +7874,9 @@ id: "u03a5"
 title: "U+03A5 Greek capital letter upsilon"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A5, Greek capital letter upsilon. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A5, Greek capital letter upsilon. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter upsilon
 
@@ -7896,9 +7896,9 @@ id: "u03a6"
 title: "U+03A6 Greek capital letter phi"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A6, Greek capital letter phi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A6, Greek capital letter phi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter phi
 
@@ -7918,9 +7918,9 @@ id: "u03a7"
 title: "U+03A7 Greek capital letter chi"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A7, Greek capital letter chi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A7, Greek capital letter chi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter chi
 
@@ -7940,9 +7940,9 @@ id: "u03a8"
 title: "U+03A8 Greek capital letter psi"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A8, Greek capital letter psi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A8, Greek capital letter psi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter psi
 
@@ -7962,9 +7962,9 @@ id: "u03a9"
 title: "U+03A9 Greek capital letter omega"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03A9, Greek capital letter omega. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03A9, Greek capital letter omega. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter omega
 
@@ -7984,9 +7984,9 @@ id: "u03aa"
 title: "U+03AA Greek capital letter iota with dialytika"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03AA, Greek capital letter iota with dialytika. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AA, Greek capital letter iota with dialytika. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter iota with dialytika
 
@@ -8007,9 +8007,9 @@ id: "u03ab"
 title: "U+03AB Greek capital letter upsilon with dialytika"
 parent: "block-greek"
 tags: ["uppercase-letter"]
+description: "U+03AB, Greek capital letter upsilon with dialytika. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AB, Greek capital letter upsilon with dialytika. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek capital letter upsilon with dialytika
 
@@ -8030,9 +8030,9 @@ id: "u03ac"
 title: "U+03AC Greek small letter alpha with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03AC, Greek small letter alpha with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AC, Greek small letter alpha with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter alpha with tonos
 
@@ -8053,9 +8053,9 @@ id: "u03ad"
 title: "U+03AD Greek small letter epsilon with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03AD, Greek small letter epsilon with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AD, Greek small letter epsilon with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter epsilon with tonos
 
@@ -8076,9 +8076,9 @@ id: "u03ae"
 title: "U+03AE Greek small letter eta with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03AE, Greek small letter eta with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AE, Greek small letter eta with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter eta with tonos
 
@@ -8099,9 +8099,9 @@ id: "u03af"
 title: "U+03AF Greek small letter iota with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03AF, Greek small letter iota with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03AF, Greek small letter iota with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter iota with tonos
 
@@ -8122,9 +8122,9 @@ id: "u03b0"
 title: "U+03B0 Greek small letter upsilon with dialytika and tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B0, Greek small letter upsilon with dialytika and tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B0, Greek small letter upsilon with dialytika and tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter upsilon with dialytika and tonos
 
@@ -8144,9 +8144,9 @@ id: "u03b1"
 title: "U+03B1 Greek small letter alpha"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B1, Greek small letter alpha. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B1, Greek small letter alpha. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter alpha
 
@@ -8166,9 +8166,9 @@ id: "u03b2"
 title: "U+03B2 Greek small letter beta"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B2, Greek small letter beta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B2, Greek small letter beta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter beta
 
@@ -8188,9 +8188,9 @@ id: "u03b3"
 title: "U+03B3 Greek small letter gamma"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B3, Greek small letter gamma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B3, Greek small letter gamma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter gamma
 
@@ -8210,9 +8210,9 @@ id: "u03b4"
 title: "U+03B4 Greek small letter delta"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B4, Greek small letter delta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B4, Greek small letter delta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter delta
 
@@ -8232,9 +8232,9 @@ id: "u03b5"
 title: "U+03B5 Greek small letter epsilon"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B5, Greek small letter epsilon. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B5, Greek small letter epsilon. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter epsilon
 
@@ -8254,9 +8254,9 @@ id: "u03b6"
 title: "U+03B6 Greek small letter zeta"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B6, Greek small letter zeta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B6, Greek small letter zeta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter zeta
 
@@ -8276,9 +8276,9 @@ id: "u03b7"
 title: "U+03B7 Greek small letter eta"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B7, Greek small letter eta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B7, Greek small letter eta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter eta
 
@@ -8298,9 +8298,9 @@ id: "u03b8"
 title: "U+03B8 Greek small letter theta"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B8, Greek small letter theta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B8, Greek small letter theta. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter theta
 
@@ -8320,9 +8320,9 @@ id: "u03b9"
 title: "U+03B9 Greek small letter iota"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03B9, Greek small letter iota. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03B9, Greek small letter iota. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter iota
 
@@ -8342,9 +8342,9 @@ id: "u03ba"
 title: "U+03BA Greek small letter kappa"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BA, Greek small letter kappa. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BA, Greek small letter kappa. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter kappa
 
@@ -8364,9 +8364,9 @@ id: "u03bb"
 title: "U+03BB Greek small letter lamda"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BB, Greek small letter lamda. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BB, Greek small letter lamda. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter lamda
 
@@ -8386,9 +8386,9 @@ id: "u03bc"
 title: "U+03BC Greek small letter mu"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BC, Greek small letter mu. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BC, Greek small letter mu. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter mu
 
@@ -8408,9 +8408,9 @@ id: "u03bd"
 title: "U+03BD Greek small letter nu"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BD, Greek small letter nu. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BD, Greek small letter nu. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter nu
 
@@ -8430,9 +8430,9 @@ id: "u03be"
 title: "U+03BE Greek small letter xi"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BE, Greek small letter xi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BE, Greek small letter xi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter xi
 
@@ -8452,9 +8452,9 @@ id: "u03bf"
 title: "U+03BF Greek small letter omicron"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03BF, Greek small letter omicron. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03BF, Greek small letter omicron. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter omicron
 
@@ -8474,9 +8474,9 @@ id: "u03c0"
 title: "U+03C0 Greek small letter pi"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C0, Greek small letter pi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C0, Greek small letter pi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter pi
 
@@ -8496,9 +8496,9 @@ id: "u03c1"
 title: "U+03C1 Greek small letter rho"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C1, Greek small letter rho. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C1, Greek small letter rho. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter rho
 
@@ -8518,9 +8518,9 @@ id: "u03c2"
 title: "U+03C2 Greek small letter final sigma"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C2, Greek small letter final sigma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C2, Greek small letter final sigma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter final sigma
 
@@ -8540,9 +8540,9 @@ id: "u03c3"
 title: "U+03C3 Greek small letter sigma"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C3, Greek small letter sigma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C3, Greek small letter sigma. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter sigma
 
@@ -8562,9 +8562,9 @@ id: "u03c4"
 title: "U+03C4 Greek small letter tau"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C4, Greek small letter tau. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C4, Greek small letter tau. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter tau
 
@@ -8584,9 +8584,9 @@ id: "u03c5"
 title: "U+03C5 Greek small letter upsilon"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C5, Greek small letter upsilon. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C5, Greek small letter upsilon. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter upsilon
 
@@ -8606,9 +8606,9 @@ id: "u03c6"
 title: "U+03C6 Greek small letter phi"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C6, Greek small letter phi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C6, Greek small letter phi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter phi
 
@@ -8628,9 +8628,9 @@ id: "u03c7"
 title: "U+03C7 Greek small letter chi"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C7, Greek small letter chi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C7, Greek small letter chi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter chi
 
@@ -8650,9 +8650,9 @@ id: "u03c8"
 title: "U+03C8 Greek small letter psi"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C8, Greek small letter psi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C8, Greek small letter psi. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter psi
 
@@ -8672,9 +8672,9 @@ id: "u03c9"
 title: "U+03C9 Greek small letter omega"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03C9, Greek small letter omega. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03C9, Greek small letter omega. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter omega
 
@@ -8694,9 +8694,9 @@ id: "u03ca"
 title: "U+03CA Greek small letter iota with dialytika"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03CA, Greek small letter iota with dialytika. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03CA, Greek small letter iota with dialytika. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter iota with dialytika
 
@@ -8717,9 +8717,9 @@ id: "u03cb"
 title: "U+03CB Greek small letter upsilon with dialytika"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03CB, Greek small letter upsilon with dialytika. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03CB, Greek small letter upsilon with dialytika. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter upsilon with dialytika
 
@@ -8740,9 +8740,9 @@ id: "u03cc"
 title: "U+03CC Greek small letter omicron with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03CC, Greek small letter omicron with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03CC, Greek small letter omicron with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter omicron with tonos
 
@@ -8763,9 +8763,9 @@ id: "u03cd"
 title: "U+03CD Greek small letter upsilon with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03CD, Greek small letter upsilon with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03CD, Greek small letter upsilon with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter upsilon with tonos
 
@@ -8786,9 +8786,9 @@ id: "u03ce"
 title: "U+03CE Greek small letter omega with tonos"
 parent: "block-greek"
 tags: ["lowercase-letter"]
+description: "U+03CE, Greek small letter omega with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+03CE, Greek small letter omega with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
 -->
 # Greek small letter omega with tonos
 
@@ -8824,9 +8824,9 @@ id: "u0400"
 title: "U+0400 Cyrillic capital letter ie with grave"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0400, Cyrillic capital letter ie with grave. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0400, Cyrillic capital letter ie with grave. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ie with grave
 
@@ -8847,9 +8847,9 @@ id: "u0401"
 title: "U+0401 Cyrillic capital letter io"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0401, Cyrillic capital letter io. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0401, Cyrillic capital letter io. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter io
 
@@ -8870,9 +8870,9 @@ id: "u0402"
 title: "U+0402 Cyrillic capital letter dje"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0402, Cyrillic capital letter dje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0402, Cyrillic capital letter dje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter dje
 
@@ -8892,9 +8892,9 @@ id: "u0403"
 title: "U+0403 Cyrillic capital letter gje"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0403, Cyrillic capital letter gje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0403, Cyrillic capital letter gje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter gje
 
@@ -8915,9 +8915,9 @@ id: "u0404"
 title: "U+0404 Cyrillic capital letter ukrainian ie"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0404, Cyrillic capital letter ukrainian ie. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0404, Cyrillic capital letter ukrainian ie. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ukrainian ie
 
@@ -8937,9 +8937,9 @@ id: "u0405"
 title: "U+0405 Cyrillic capital letter dze"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0405, Cyrillic capital letter dze. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0405, Cyrillic capital letter dze. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter dze
 
@@ -8959,9 +8959,9 @@ id: "u0406"
 title: "U+0406 Cyrillic capital letter byelorussian-ukrainian i"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0406, Cyrillic capital letter byelorussian-ukrainian i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0406, Cyrillic capital letter byelorussian-ukrainian i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter byelorussian-ukrainian i
 
@@ -8981,9 +8981,9 @@ id: "u0407"
 title: "U+0407 Cyrillic capital letter yi"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0407, Cyrillic capital letter yi. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0407, Cyrillic capital letter yi. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter yi
 
@@ -9004,9 +9004,9 @@ id: "u0408"
 title: "U+0408 Cyrillic capital letter je"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0408, Cyrillic capital letter je. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0408, Cyrillic capital letter je. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter je
 
@@ -9026,9 +9026,9 @@ id: "u0409"
 title: "U+0409 Cyrillic capital letter lje"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0409, Cyrillic capital letter lje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0409, Cyrillic capital letter lje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter lje
 
@@ -9048,9 +9048,9 @@ id: "u040a"
 title: "U+040A Cyrillic capital letter nje"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040A, Cyrillic capital letter nje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040A, Cyrillic capital letter nje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter nje
 
@@ -9070,9 +9070,9 @@ id: "u040b"
 title: "U+040B Cyrillic capital letter tshe"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040B, Cyrillic capital letter tshe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040B, Cyrillic capital letter tshe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter tshe
 
@@ -9092,9 +9092,9 @@ id: "u040c"
 title: "U+040C Cyrillic capital letter kje"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040C, Cyrillic capital letter kje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040C, Cyrillic capital letter kje. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter kje
 
@@ -9115,9 +9115,9 @@ id: "u040d"
 title: "U+040D Cyrillic capital letter i with grave"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040D, Cyrillic capital letter i with grave. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040D, Cyrillic capital letter i with grave. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter i with grave
 
@@ -9138,9 +9138,9 @@ id: "u040e"
 title: "U+040E Cyrillic capital letter short u"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040E, Cyrillic capital letter short u. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040E, Cyrillic capital letter short u. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter short u
 
@@ -9161,9 +9161,9 @@ id: "u040f"
 title: "U+040F Cyrillic capital letter dzhe"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+040F, Cyrillic capital letter dzhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+040F, Cyrillic capital letter dzhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter dzhe
 
@@ -9183,9 +9183,9 @@ id: "u0410"
 title: "U+0410 Cyrillic capital letter a"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0410, Cyrillic capital letter a. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0410, Cyrillic capital letter a. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter a
 
@@ -9205,9 +9205,9 @@ id: "u0411"
 title: "U+0411 Cyrillic capital letter be"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0411, Cyrillic capital letter be. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0411, Cyrillic capital letter be. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter be
 
@@ -9227,9 +9227,9 @@ id: "u0412"
 title: "U+0412 Cyrillic capital letter ve"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0412, Cyrillic capital letter ve. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0412, Cyrillic capital letter ve. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ve
 
@@ -9249,9 +9249,9 @@ id: "u0413"
 title: "U+0413 Cyrillic capital letter ghe"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0413, Cyrillic capital letter ghe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0413, Cyrillic capital letter ghe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ghe
 
@@ -9271,9 +9271,9 @@ id: "u0414"
 title: "U+0414 Cyrillic capital letter de"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0414, Cyrillic capital letter de. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0414, Cyrillic capital letter de. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter de
 
@@ -9293,9 +9293,9 @@ id: "u0415"
 title: "U+0415 Cyrillic capital letter ie"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0415, Cyrillic capital letter ie. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0415, Cyrillic capital letter ie. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ie
 
@@ -9315,9 +9315,9 @@ id: "u0416"
 title: "U+0416 Cyrillic capital letter zhe"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0416, Cyrillic capital letter zhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0416, Cyrillic capital letter zhe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter zhe
 
@@ -9337,9 +9337,9 @@ id: "u0417"
 title: "U+0417 Cyrillic capital letter ze"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0417, Cyrillic capital letter ze. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0417, Cyrillic capital letter ze. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ze
 
@@ -9359,9 +9359,9 @@ id: "u0418"
 title: "U+0418 Cyrillic capital letter i"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0418, Cyrillic capital letter i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0418, Cyrillic capital letter i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter i
 
@@ -9381,9 +9381,9 @@ id: "u0419"
 title: "U+0419 Cyrillic capital letter short i"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0419, Cyrillic capital letter short i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0419, Cyrillic capital letter short i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter short i
 
@@ -9404,9 +9404,9 @@ id: "u041a"
 title: "U+041A Cyrillic capital letter ka"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041A, Cyrillic capital letter ka. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041A, Cyrillic capital letter ka. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ka
 
@@ -9426,9 +9426,9 @@ id: "u041b"
 title: "U+041B Cyrillic capital letter el"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041B, Cyrillic capital letter el. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041B, Cyrillic capital letter el. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter el
 
@@ -9448,9 +9448,9 @@ id: "u041c"
 title: "U+041C Cyrillic capital letter em"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041C, Cyrillic capital letter em. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041C, Cyrillic capital letter em. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter em
 
@@ -9470,9 +9470,9 @@ id: "u041d"
 title: "U+041D Cyrillic capital letter en"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041D, Cyrillic capital letter en. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041D, Cyrillic capital letter en. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter en
 
@@ -9492,9 +9492,9 @@ id: "u041e"
 title: "U+041E Cyrillic capital letter o"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041E, Cyrillic capital letter o. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041E, Cyrillic capital letter o. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter o
 
@@ -9514,9 +9514,9 @@ id: "u041f"
 title: "U+041F Cyrillic capital letter pe"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+041F, Cyrillic capital letter pe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+041F, Cyrillic capital letter pe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter pe
 
@@ -9536,9 +9536,9 @@ id: "u0420"
 title: "U+0420 Cyrillic capital letter er"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0420, Cyrillic capital letter er. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0420, Cyrillic capital letter er. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter er
 
@@ -9558,9 +9558,9 @@ id: "u0421"
 title: "U+0421 Cyrillic capital letter es"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0421, Cyrillic capital letter es. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0421, Cyrillic capital letter es. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter es
 
@@ -9580,9 +9580,9 @@ id: "u0422"
 title: "U+0422 Cyrillic capital letter te"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0422, Cyrillic capital letter te. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0422, Cyrillic capital letter te. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter te
 
@@ -9602,9 +9602,9 @@ id: "u0423"
 title: "U+0423 Cyrillic capital letter u"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0423, Cyrillic capital letter u. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0423, Cyrillic capital letter u. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter u
 
@@ -9624,9 +9624,9 @@ id: "u0424"
 title: "U+0424 Cyrillic capital letter ef"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0424, Cyrillic capital letter ef. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0424, Cyrillic capital letter ef. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ef
 
@@ -9646,9 +9646,9 @@ id: "u0425"
 title: "U+0425 Cyrillic capital letter ha"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0425, Cyrillic capital letter ha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0425, Cyrillic capital letter ha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ha
 
@@ -9668,9 +9668,9 @@ id: "u0426"
 title: "U+0426 Cyrillic capital letter tse"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0426, Cyrillic capital letter tse. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0426, Cyrillic capital letter tse. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter tse
 
@@ -9690,9 +9690,9 @@ id: "u0427"
 title: "U+0427 Cyrillic capital letter che"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0427, Cyrillic capital letter che. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0427, Cyrillic capital letter che. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter che
 
@@ -9712,9 +9712,9 @@ id: "u0428"
 title: "U+0428 Cyrillic capital letter sha"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0428, Cyrillic capital letter sha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0428, Cyrillic capital letter sha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter sha
 
@@ -9734,9 +9734,9 @@ id: "u0429"
 title: "U+0429 Cyrillic capital letter shcha"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+0429, Cyrillic capital letter shcha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0429, Cyrillic capital letter shcha. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter shcha
 
@@ -9756,9 +9756,9 @@ id: "u042a"
 title: "U+042A Cyrillic capital letter hard sign"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042A, Cyrillic capital letter hard sign. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042A, Cyrillic capital letter hard sign. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter hard sign
 
@@ -9778,9 +9778,9 @@ id: "u042b"
 title: "U+042B Cyrillic capital letter yeru"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042B, Cyrillic capital letter yeru. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042B, Cyrillic capital letter yeru. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter yeru
 
@@ -9800,9 +9800,9 @@ id: "u042c"
 title: "U+042C Cyrillic capital letter soft sign"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042C, Cyrillic capital letter soft sign. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042C, Cyrillic capital letter soft sign. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter soft sign
 
@@ -9822,9 +9822,9 @@ id: "u042d"
 title: "U+042D Cyrillic capital letter e"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042D, Cyrillic capital letter e. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042D, Cyrillic capital letter e. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter e
 
@@ -9844,9 +9844,9 @@ id: "u042e"
 title: "U+042E Cyrillic capital letter yu"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042E, Cyrillic capital letter yu. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042E, Cyrillic capital letter yu. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter yu
 
@@ -9866,9 +9866,9 @@ id: "u042f"
 title: "U+042F Cyrillic capital letter ya"
 parent: "block-cyrillic"
 tags: ["uppercase-letter"]
+description: "U+042F, Cyrillic capital letter ya. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+042F, Cyrillic capital letter ya. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic capital letter ya
 
@@ -9888,9 +9888,9 @@ id: "u0430"
 title: "U+0430 Cyrillic small letter a"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0430, Cyrillic small letter a. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0430, Cyrillic small letter a. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter a
 
@@ -9910,9 +9910,9 @@ id: "u0431"
 title: "U+0431 Cyrillic small letter be"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0431, Cyrillic small letter be. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0431, Cyrillic small letter be. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter be
 
@@ -9932,9 +9932,9 @@ id: "u0432"
 title: "U+0432 Cyrillic small letter ve"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0432, Cyrillic small letter ve. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0432, Cyrillic small letter ve. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ve
 
@@ -9954,9 +9954,9 @@ id: "u0433"
 title: "U+0433 Cyrillic small letter ghe"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0433, Cyrillic small letter ghe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0433, Cyrillic small letter ghe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ghe
 
@@ -9976,9 +9976,9 @@ id: "u0434"
 title: "U+0434 Cyrillic small letter de"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0434, Cyrillic small letter de. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0434, Cyrillic small letter de. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter de
 
@@ -9998,9 +9998,9 @@ id: "u0435"
 title: "U+0435 Cyrillic small letter ie"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0435, Cyrillic small letter ie. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0435, Cyrillic small letter ie. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ie
 
@@ -10020,9 +10020,9 @@ id: "u0436"
 title: "U+0436 Cyrillic small letter zhe"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0436, Cyrillic small letter zhe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0436, Cyrillic small letter zhe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter zhe
 
@@ -10042,9 +10042,9 @@ id: "u0437"
 title: "U+0437 Cyrillic small letter ze"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0437, Cyrillic small letter ze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0437, Cyrillic small letter ze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ze
 
@@ -10064,9 +10064,9 @@ id: "u0438"
 title: "U+0438 Cyrillic small letter i"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0438, Cyrillic small letter i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0438, Cyrillic small letter i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter i
 
@@ -10086,9 +10086,9 @@ id: "u0439"
 title: "U+0439 Cyrillic small letter short i"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0439, Cyrillic small letter short i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0439, Cyrillic small letter short i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter short i
 
@@ -10109,9 +10109,9 @@ id: "u043a"
 title: "U+043A Cyrillic small letter ka"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043A, Cyrillic small letter ka. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043A, Cyrillic small letter ka. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ka
 
@@ -10131,9 +10131,9 @@ id: "u043b"
 title: "U+043B Cyrillic small letter el"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043B, Cyrillic small letter el. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043B, Cyrillic small letter el. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter el
 
@@ -10153,9 +10153,9 @@ id: "u043c"
 title: "U+043C Cyrillic small letter em"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043C, Cyrillic small letter em. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043C, Cyrillic small letter em. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter em
 
@@ -10175,9 +10175,9 @@ id: "u043d"
 title: "U+043D Cyrillic small letter en"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043D, Cyrillic small letter en. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043D, Cyrillic small letter en. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter en
 
@@ -10197,9 +10197,9 @@ id: "u043e"
 title: "U+043E Cyrillic small letter o"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043E, Cyrillic small letter o. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043E, Cyrillic small letter o. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter o
 
@@ -10219,9 +10219,9 @@ id: "u043f"
 title: "U+043F Cyrillic small letter pe"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+043F, Cyrillic small letter pe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+043F, Cyrillic small letter pe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter pe
 
@@ -10241,9 +10241,9 @@ id: "u0440"
 title: "U+0440 Cyrillic small letter er"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0440, Cyrillic small letter er. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0440, Cyrillic small letter er. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter er
 
@@ -10263,9 +10263,9 @@ id: "u0441"
 title: "U+0441 Cyrillic small letter es"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0441, Cyrillic small letter es. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0441, Cyrillic small letter es. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter es
 
@@ -10285,9 +10285,9 @@ id: "u0442"
 title: "U+0442 Cyrillic small letter te"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0442, Cyrillic small letter te. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0442, Cyrillic small letter te. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter te
 
@@ -10307,9 +10307,9 @@ id: "u0443"
 title: "U+0443 Cyrillic small letter u"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0443, Cyrillic small letter u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0443, Cyrillic small letter u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter u
 
@@ -10329,9 +10329,9 @@ id: "u0444"
 title: "U+0444 Cyrillic small letter ef"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0444, Cyrillic small letter ef. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0444, Cyrillic small letter ef. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ef
 
@@ -10351,9 +10351,9 @@ id: "u0445"
 title: "U+0445 Cyrillic small letter ha"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0445, Cyrillic small letter ha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0445, Cyrillic small letter ha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ha
 
@@ -10373,9 +10373,9 @@ id: "u0446"
 title: "U+0446 Cyrillic small letter tse"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0446, Cyrillic small letter tse. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0446, Cyrillic small letter tse. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter tse
 
@@ -10395,9 +10395,9 @@ id: "u0447"
 title: "U+0447 Cyrillic small letter che"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0447, Cyrillic small letter che. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0447, Cyrillic small letter che. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter che
 
@@ -10417,9 +10417,9 @@ id: "u0448"
 title: "U+0448 Cyrillic small letter sha"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0448, Cyrillic small letter sha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0448, Cyrillic small letter sha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter sha
 
@@ -10439,9 +10439,9 @@ id: "u0449"
 title: "U+0449 Cyrillic small letter shcha"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0449, Cyrillic small letter shcha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0449, Cyrillic small letter shcha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter shcha
 
@@ -10461,9 +10461,9 @@ id: "u044a"
 title: "U+044A Cyrillic small letter hard sign"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044A, Cyrillic small letter hard sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044A, Cyrillic small letter hard sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter hard sign
 
@@ -10483,9 +10483,9 @@ id: "u044b"
 title: "U+044B Cyrillic small letter yeru"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044B, Cyrillic small letter yeru. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044B, Cyrillic small letter yeru. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter yeru
 
@@ -10505,9 +10505,9 @@ id: "u044c"
 title: "U+044C Cyrillic small letter soft sign"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044C, Cyrillic small letter soft sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044C, Cyrillic small letter soft sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter soft sign
 
@@ -10527,9 +10527,9 @@ id: "u044d"
 title: "U+044D Cyrillic small letter e"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044D, Cyrillic small letter e. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044D, Cyrillic small letter e. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter e
 
@@ -10549,9 +10549,9 @@ id: "u044e"
 title: "U+044E Cyrillic small letter yu"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044E, Cyrillic small letter yu. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044E, Cyrillic small letter yu. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter yu
 
@@ -10571,9 +10571,9 @@ id: "u044f"
 title: "U+044F Cyrillic small letter ya"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+044F, Cyrillic small letter ya. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+044F, Cyrillic small letter ya. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ya
 
@@ -10593,9 +10593,9 @@ id: "u0450"
 title: "U+0450 Cyrillic small letter ie with grave"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0450, Cyrillic small letter ie with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0450, Cyrillic small letter ie with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ie with grave
 
@@ -10616,9 +10616,9 @@ id: "u0451"
 title: "U+0451 Cyrillic small letter io"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0451, Cyrillic small letter io. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0451, Cyrillic small letter io. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter io
 
@@ -10639,9 +10639,9 @@ id: "u0452"
 title: "U+0452 Cyrillic small letter dje"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0452, Cyrillic small letter dje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0452, Cyrillic small letter dje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter dje
 
@@ -10661,9 +10661,9 @@ id: "u0453"
 title: "U+0453 Cyrillic small letter gje"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0453, Cyrillic small letter gje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0453, Cyrillic small letter gje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter gje
 
@@ -10684,9 +10684,9 @@ id: "u0454"
 title: "U+0454 Cyrillic small letter ukrainian ie"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0454, Cyrillic small letter ukrainian ie. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0454, Cyrillic small letter ukrainian ie. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter ukrainian ie
 
@@ -10706,9 +10706,9 @@ id: "u0455"
 title: "U+0455 Cyrillic small letter dze"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0455, Cyrillic small letter dze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0455, Cyrillic small letter dze. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter dze
 
@@ -10728,9 +10728,9 @@ id: "u0456"
 title: "U+0456 Cyrillic small letter byelorussian-ukrainian i"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0456, Cyrillic small letter byelorussian-ukrainian i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0456, Cyrillic small letter byelorussian-ukrainian i. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter byelorussian-ukrainian i
 
@@ -10750,9 +10750,9 @@ id: "u0457"
 title: "U+0457 Cyrillic small letter yi"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0457, Cyrillic small letter yi. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0457, Cyrillic small letter yi. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter yi
 
@@ -10773,9 +10773,9 @@ id: "u0458"
 title: "U+0458 Cyrillic small letter je"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0458, Cyrillic small letter je. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0458, Cyrillic small letter je. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter je
 
@@ -10795,9 +10795,9 @@ id: "u0459"
 title: "U+0459 Cyrillic small letter lje"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+0459, Cyrillic small letter lje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0459, Cyrillic small letter lje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter lje
 
@@ -10817,9 +10817,9 @@ id: "u045a"
 title: "U+045A Cyrillic small letter nje"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045A, Cyrillic small letter nje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045A, Cyrillic small letter nje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter nje
 
@@ -10839,9 +10839,9 @@ id: "u045b"
 title: "U+045B Cyrillic small letter tshe"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045B, Cyrillic small letter tshe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045B, Cyrillic small letter tshe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter tshe
 
@@ -10861,9 +10861,9 @@ id: "u045c"
 title: "U+045C Cyrillic small letter kje"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045C, Cyrillic small letter kje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045C, Cyrillic small letter kje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter kje
 
@@ -10884,9 +10884,9 @@ id: "u045d"
 title: "U+045D Cyrillic small letter i with grave"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045D, Cyrillic small letter i with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045D, Cyrillic small letter i with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter i with grave
 
@@ -10907,9 +10907,9 @@ id: "u045e"
 title: "U+045E Cyrillic small letter short u"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045E, Cyrillic small letter short u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045E, Cyrillic small letter short u. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter short u
 
@@ -10930,9 +10930,9 @@ id: "u045f"
 title: "U+045F Cyrillic small letter dzhe"
 parent: "block-cyrillic"
 tags: ["lowercase-letter"]
+description: "U+045F, Cyrillic small letter dzhe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+045F, Cyrillic small letter dzhe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
 -->
 # Cyrillic small letter dzhe
 
@@ -10967,9 +10967,9 @@ id: "u05d0"
 title: "U+05D0 Hebrew letter alef"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D0, Hebrew letter alef. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D0, Hebrew letter alef. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter alef
 
@@ -10988,9 +10988,9 @@ id: "u05d1"
 title: "U+05D1 Hebrew letter bet"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D1, Hebrew letter bet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D1, Hebrew letter bet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter bet
 
@@ -11009,9 +11009,9 @@ id: "u05d2"
 title: "U+05D2 Hebrew letter gimel"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D2, Hebrew letter gimel. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D2, Hebrew letter gimel. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter gimel
 
@@ -11030,9 +11030,9 @@ id: "u05d3"
 title: "U+05D3 Hebrew letter dalet"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D3, Hebrew letter dalet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D3, Hebrew letter dalet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter dalet
 
@@ -11051,9 +11051,9 @@ id: "u05d4"
 title: "U+05D4 Hebrew letter he"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D4, Hebrew letter he. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D4, Hebrew letter he. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter he
 
@@ -11072,9 +11072,9 @@ id: "u05d5"
 title: "U+05D5 Hebrew letter vav"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D5, Hebrew letter vav. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D5, Hebrew letter vav. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter vav
 
@@ -11093,9 +11093,9 @@ id: "u05d6"
 title: "U+05D6 Hebrew letter zayin"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D6, Hebrew letter zayin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D6, Hebrew letter zayin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter zayin
 
@@ -11114,9 +11114,9 @@ id: "u05d7"
 title: "U+05D7 Hebrew letter het"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D7, Hebrew letter het. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D7, Hebrew letter het. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter het
 
@@ -11135,9 +11135,9 @@ id: "u05d8"
 title: "U+05D8 Hebrew letter tet"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D8, Hebrew letter tet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D8, Hebrew letter tet. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter tet
 
@@ -11156,9 +11156,9 @@ id: "u05d9"
 title: "U+05D9 Hebrew letter yod"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05D9, Hebrew letter yod. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05D9, Hebrew letter yod. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter yod
 
@@ -11177,9 +11177,9 @@ id: "u05da"
 title: "U+05DA Hebrew letter final kaf"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DA, Hebrew letter final kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DA, Hebrew letter final kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter final kaf
 
@@ -11198,9 +11198,9 @@ id: "u05db"
 title: "U+05DB Hebrew letter kaf"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DB, Hebrew letter kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DB, Hebrew letter kaf. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter kaf
 
@@ -11219,9 +11219,9 @@ id: "u05dc"
 title: "U+05DC Hebrew letter lamed"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DC, Hebrew letter lamed. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DC, Hebrew letter lamed. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter lamed
 
@@ -11240,9 +11240,9 @@ id: "u05dd"
 title: "U+05DD Hebrew letter final mem"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DD, Hebrew letter final mem. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DD, Hebrew letter final mem. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter final mem
 
@@ -11261,9 +11261,9 @@ id: "u05de"
 title: "U+05DE Hebrew letter mem"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DE, Hebrew letter mem. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DE, Hebrew letter mem. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter mem
 
@@ -11282,9 +11282,9 @@ id: "u05df"
 title: "U+05DF Hebrew letter final nun"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05DF, Hebrew letter final nun. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05DF, Hebrew letter final nun. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter final nun
 
@@ -11303,9 +11303,9 @@ id: "u05e0"
 title: "U+05E0 Hebrew letter nun"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E0, Hebrew letter nun. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E0, Hebrew letter nun. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter nun
 
@@ -11324,9 +11324,9 @@ id: "u05e1"
 title: "U+05E1 Hebrew letter samekh"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E1, Hebrew letter samekh. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E1, Hebrew letter samekh. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter samekh
 
@@ -11345,9 +11345,9 @@ id: "u05e2"
 title: "U+05E2 Hebrew letter ayin"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E2, Hebrew letter ayin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E2, Hebrew letter ayin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter ayin
 
@@ -11366,9 +11366,9 @@ id: "u05e3"
 title: "U+05E3 Hebrew letter final pe"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E3, Hebrew letter final pe. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E3, Hebrew letter final pe. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter final pe
 
@@ -11387,9 +11387,9 @@ id: "u05e4"
 title: "U+05E4 Hebrew letter pe"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E4, Hebrew letter pe. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E4, Hebrew letter pe. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter pe
 
@@ -11408,9 +11408,9 @@ id: "u05e5"
 title: "U+05E5 Hebrew letter final tsadi"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E5, Hebrew letter final tsadi. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E5, Hebrew letter final tsadi. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter final tsadi
 
@@ -11429,9 +11429,9 @@ id: "u05e6"
 title: "U+05E6 Hebrew letter tsadi"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E6, Hebrew letter tsadi. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E6, Hebrew letter tsadi. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter tsadi
 
@@ -11450,9 +11450,9 @@ id: "u05e7"
 title: "U+05E7 Hebrew letter qof"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E7, Hebrew letter qof. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E7, Hebrew letter qof. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter qof
 
@@ -11471,9 +11471,9 @@ id: "u05e8"
 title: "U+05E8 Hebrew letter resh"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E8, Hebrew letter resh. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E8, Hebrew letter resh. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter resh
 
@@ -11492,9 +11492,9 @@ id: "u05e9"
 title: "U+05E9 Hebrew letter shin"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05E9, Hebrew letter shin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05E9, Hebrew letter shin. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter shin
 
@@ -11513,9 +11513,9 @@ id: "u05ea"
 title: "U+05EA Hebrew letter tav"
 parent: "block-hebrew"
 tags: ["letter"]
+description: "U+05EA, Hebrew letter tav. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+05EA, Hebrew letter tav. Letter of the Hebrew block: its bytes, its HTML and its relatives."
 -->
 # Hebrew letter tav
 
@@ -11549,9 +11549,9 @@ id: "u0621"
 title: "U+0621 Arabic letter hamza"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0621, Arabic letter hamza. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0621, Arabic letter hamza. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter hamza
 
@@ -11570,9 +11570,9 @@ id: "u0622"
 title: "U+0622 Arabic letter alef with madda above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0622, Arabic letter alef with madda above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0622, Arabic letter alef with madda above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter alef with madda above
 
@@ -11592,9 +11592,9 @@ id: "u0623"
 title: "U+0623 Arabic letter alef with hamza above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0623, Arabic letter alef with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0623, Arabic letter alef with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter alef with hamza above
 
@@ -11614,9 +11614,9 @@ id: "u0624"
 title: "U+0624 Arabic letter waw with hamza above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0624, Arabic letter waw with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0624, Arabic letter waw with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter waw with hamza above
 
@@ -11636,9 +11636,9 @@ id: "u0625"
 title: "U+0625 Arabic letter alef with hamza below"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0625, Arabic letter alef with hamza below. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0625, Arabic letter alef with hamza below. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter alef with hamza below
 
@@ -11658,9 +11658,9 @@ id: "u0626"
 title: "U+0626 Arabic letter yeh with hamza above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0626, Arabic letter yeh with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0626, Arabic letter yeh with hamza above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter yeh with hamza above
 
@@ -11680,9 +11680,9 @@ id: "u0627"
 title: "U+0627 Arabic letter alef"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0627, Arabic letter alef. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0627, Arabic letter alef. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter alef
 
@@ -11701,9 +11701,9 @@ id: "u0628"
 title: "U+0628 Arabic letter beh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0628, Arabic letter beh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0628, Arabic letter beh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter beh
 
@@ -11722,9 +11722,9 @@ id: "u0629"
 title: "U+0629 Arabic letter teh marbuta"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0629, Arabic letter teh marbuta. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0629, Arabic letter teh marbuta. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter teh marbuta
 
@@ -11743,9 +11743,9 @@ id: "u062a"
 title: "U+062A Arabic letter teh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062A, Arabic letter teh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062A, Arabic letter teh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter teh
 
@@ -11764,9 +11764,9 @@ id: "u062b"
 title: "U+062B Arabic letter theh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062B, Arabic letter theh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062B, Arabic letter theh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter theh
 
@@ -11785,9 +11785,9 @@ id: "u062c"
 title: "U+062C Arabic letter jeem"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062C, Arabic letter jeem. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062C, Arabic letter jeem. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter jeem
 
@@ -11806,9 +11806,9 @@ id: "u062d"
 title: "U+062D Arabic letter hah"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062D, Arabic letter hah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062D, Arabic letter hah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter hah
 
@@ -11827,9 +11827,9 @@ id: "u062e"
 title: "U+062E Arabic letter khah"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062E, Arabic letter khah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062E, Arabic letter khah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter khah
 
@@ -11848,9 +11848,9 @@ id: "u062f"
 title: "U+062F Arabic letter dal"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+062F, Arabic letter dal. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+062F, Arabic letter dal. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter dal
 
@@ -11869,9 +11869,9 @@ id: "u0630"
 title: "U+0630 Arabic letter thal"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0630, Arabic letter thal. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0630, Arabic letter thal. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter thal
 
@@ -11890,9 +11890,9 @@ id: "u0631"
 title: "U+0631 Arabic letter reh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0631, Arabic letter reh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0631, Arabic letter reh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter reh
 
@@ -11911,9 +11911,9 @@ id: "u0632"
 title: "U+0632 Arabic letter zain"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0632, Arabic letter zain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0632, Arabic letter zain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter zain
 
@@ -11932,9 +11932,9 @@ id: "u0633"
 title: "U+0633 Arabic letter seen"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0633, Arabic letter seen. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0633, Arabic letter seen. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter seen
 
@@ -11953,9 +11953,9 @@ id: "u0634"
 title: "U+0634 Arabic letter sheen"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0634, Arabic letter sheen. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0634, Arabic letter sheen. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter sheen
 
@@ -11974,9 +11974,9 @@ id: "u0635"
 title: "U+0635 Arabic letter sad"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0635, Arabic letter sad. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0635, Arabic letter sad. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter sad
 
@@ -11995,9 +11995,9 @@ id: "u0636"
 title: "U+0636 Arabic letter dad"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0636, Arabic letter dad. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0636, Arabic letter dad. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter dad
 
@@ -12016,9 +12016,9 @@ id: "u0637"
 title: "U+0637 Arabic letter tah"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0637, Arabic letter tah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0637, Arabic letter tah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter tah
 
@@ -12037,9 +12037,9 @@ id: "u0638"
 title: "U+0638 Arabic letter zah"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0638, Arabic letter zah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0638, Arabic letter zah. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter zah
 
@@ -12058,9 +12058,9 @@ id: "u0639"
 title: "U+0639 Arabic letter ain"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0639, Arabic letter ain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0639, Arabic letter ain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter ain
 
@@ -12079,9 +12079,9 @@ id: "u063a"
 title: "U+063A Arabic letter ghain"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063A, Arabic letter ghain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063A, Arabic letter ghain. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter ghain
 
@@ -12100,9 +12100,9 @@ id: "u063b"
 title: "U+063B Arabic letter keheh with two dots above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063B, Arabic letter keheh with two dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063B, Arabic letter keheh with two dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter keheh with two dots above
 
@@ -12121,9 +12121,9 @@ id: "u063c"
 title: "U+063C Arabic letter keheh with three dots below"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063C, Arabic letter keheh with three dots below. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063C, Arabic letter keheh with three dots below. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter keheh with three dots below
 
@@ -12142,9 +12142,9 @@ id: "u063d"
 title: "U+063D Arabic letter farsi yeh with inverted v"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063D, Arabic letter farsi yeh with inverted v. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063D, Arabic letter farsi yeh with inverted v. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter farsi yeh with inverted v
 
@@ -12163,9 +12163,9 @@ id: "u063e"
 title: "U+063E Arabic letter farsi yeh with two dots above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063E, Arabic letter farsi yeh with two dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063E, Arabic letter farsi yeh with two dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter farsi yeh with two dots above
 
@@ -12184,9 +12184,9 @@ id: "u063f"
 title: "U+063F Arabic letter farsi yeh with three dots above"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+063F, Arabic letter farsi yeh with three dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+063F, Arabic letter farsi yeh with three dots above. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter farsi yeh with three dots above
 
@@ -12205,9 +12205,9 @@ id: "u0640"
 title: "U+0640 Arabic tatweel"
 parent: "block-arabic"
 tags: ["modifier-letter"]
+description: "U+0640, Arabic tatweel. Modifier letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0640, Arabic tatweel. Modifier letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic tatweel
 
@@ -12226,9 +12226,9 @@ id: "u0641"
 title: "U+0641 Arabic letter feh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0641, Arabic letter feh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0641, Arabic letter feh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter feh
 
@@ -12247,9 +12247,9 @@ id: "u0642"
 title: "U+0642 Arabic letter qaf"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0642, Arabic letter qaf. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0642, Arabic letter qaf. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter qaf
 
@@ -12268,9 +12268,9 @@ id: "u0643"
 title: "U+0643 Arabic letter kaf"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0643, Arabic letter kaf. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0643, Arabic letter kaf. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter kaf
 
@@ -12289,9 +12289,9 @@ id: "u0644"
 title: "U+0644 Arabic letter lam"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0644, Arabic letter lam. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0644, Arabic letter lam. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter lam
 
@@ -12310,9 +12310,9 @@ id: "u0645"
 title: "U+0645 Arabic letter meem"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0645, Arabic letter meem. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0645, Arabic letter meem. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter meem
 
@@ -12331,9 +12331,9 @@ id: "u0646"
 title: "U+0646 Arabic letter noon"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0646, Arabic letter noon. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0646, Arabic letter noon. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter noon
 
@@ -12352,9 +12352,9 @@ id: "u0647"
 title: "U+0647 Arabic letter heh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0647, Arabic letter heh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0647, Arabic letter heh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter heh
 
@@ -12373,9 +12373,9 @@ id: "u0648"
 title: "U+0648 Arabic letter waw"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0648, Arabic letter waw. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0648, Arabic letter waw. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter waw
 
@@ -12394,9 +12394,9 @@ id: "u0649"
 title: "U+0649 Arabic letter alef maksura"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+0649, Arabic letter alef maksura. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+0649, Arabic letter alef maksura. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter alef maksura
 
@@ -12415,9 +12415,9 @@ id: "u064a"
 title: "U+064A Arabic letter yeh"
 parent: "block-arabic"
 tags: ["letter"]
+description: "U+064A, Arabic letter yeh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+064A, Arabic letter yeh. Letter of the Arabic block: its bytes, its HTML and its relatives."
 -->
 # Arabic letter yeh
 
@@ -12451,9 +12451,9 @@ id: "u3041"
 title: "U+3041 Hiragana letter small a"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3041, Hiragana letter small a. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3041, Hiragana letter small a. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small a
 
@@ -12472,9 +12472,9 @@ id: "u3042"
 title: "U+3042 Hiragana letter a"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3042, Hiragana letter a. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3042, Hiragana letter a. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter a
 
@@ -12493,9 +12493,9 @@ id: "u3043"
 title: "U+3043 Hiragana letter small i"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3043, Hiragana letter small i. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3043, Hiragana letter small i. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small i
 
@@ -12514,9 +12514,9 @@ id: "u3044"
 title: "U+3044 Hiragana letter i"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3044, Hiragana letter i. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3044, Hiragana letter i. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter i
 
@@ -12535,9 +12535,9 @@ id: "u3045"
 title: "U+3045 Hiragana letter small u"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3045, Hiragana letter small u. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3045, Hiragana letter small u. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small u
 
@@ -12556,9 +12556,9 @@ id: "u3046"
 title: "U+3046 Hiragana letter u"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3046, Hiragana letter u. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3046, Hiragana letter u. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter u
 
@@ -12577,9 +12577,9 @@ id: "u3047"
 title: "U+3047 Hiragana letter small e"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3047, Hiragana letter small e. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3047, Hiragana letter small e. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small e
 
@@ -12598,9 +12598,9 @@ id: "u3048"
 title: "U+3048 Hiragana letter e"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3048, Hiragana letter e. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3048, Hiragana letter e. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter e
 
@@ -12619,9 +12619,9 @@ id: "u3049"
 title: "U+3049 Hiragana letter small o"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3049, Hiragana letter small o. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3049, Hiragana letter small o. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small o
 
@@ -12640,9 +12640,9 @@ id: "u304a"
 title: "U+304A Hiragana letter o"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304A, Hiragana letter o. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304A, Hiragana letter o. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter o
 
@@ -12661,9 +12661,9 @@ id: "u304b"
 title: "U+304B Hiragana letter ka"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304B, Hiragana letter ka. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304B, Hiragana letter ka. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ka
 
@@ -12682,9 +12682,9 @@ id: "u304c"
 title: "U+304C Hiragana letter ga"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304C, Hiragana letter ga. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304C, Hiragana letter ga. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ga
 
@@ -12704,9 +12704,9 @@ id: "u304d"
 title: "U+304D Hiragana letter ki"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304D, Hiragana letter ki. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304D, Hiragana letter ki. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ki
 
@@ -12725,9 +12725,9 @@ id: "u304e"
 title: "U+304E Hiragana letter gi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304E, Hiragana letter gi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304E, Hiragana letter gi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter gi
 
@@ -12747,9 +12747,9 @@ id: "u304f"
 title: "U+304F Hiragana letter ku"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+304F, Hiragana letter ku. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+304F, Hiragana letter ku. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ku
 
@@ -12768,9 +12768,9 @@ id: "u3050"
 title: "U+3050 Hiragana letter gu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3050, Hiragana letter gu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3050, Hiragana letter gu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter gu
 
@@ -12790,9 +12790,9 @@ id: "u3051"
 title: "U+3051 Hiragana letter ke"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3051, Hiragana letter ke. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3051, Hiragana letter ke. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ke
 
@@ -12811,9 +12811,9 @@ id: "u3052"
 title: "U+3052 Hiragana letter ge"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3052, Hiragana letter ge. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3052, Hiragana letter ge. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ge
 
@@ -12833,9 +12833,9 @@ id: "u3053"
 title: "U+3053 Hiragana letter ko"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3053, Hiragana letter ko. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3053, Hiragana letter ko. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ko
 
@@ -12854,9 +12854,9 @@ id: "u3054"
 title: "U+3054 Hiragana letter go"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3054, Hiragana letter go. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3054, Hiragana letter go. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter go
 
@@ -12876,9 +12876,9 @@ id: "u3055"
 title: "U+3055 Hiragana letter sa"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3055, Hiragana letter sa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3055, Hiragana letter sa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter sa
 
@@ -12897,9 +12897,9 @@ id: "u3056"
 title: "U+3056 Hiragana letter za"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3056, Hiragana letter za. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3056, Hiragana letter za. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter za
 
@@ -12919,9 +12919,9 @@ id: "u3057"
 title: "U+3057 Hiragana letter si"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3057, Hiragana letter si. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3057, Hiragana letter si. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter si
 
@@ -12940,9 +12940,9 @@ id: "u3058"
 title: "U+3058 Hiragana letter zi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3058, Hiragana letter zi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3058, Hiragana letter zi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter zi
 
@@ -12962,9 +12962,9 @@ id: "u3059"
 title: "U+3059 Hiragana letter su"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3059, Hiragana letter su. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3059, Hiragana letter su. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter su
 
@@ -12983,9 +12983,9 @@ id: "u305a"
 title: "U+305A Hiragana letter zu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305A, Hiragana letter zu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305A, Hiragana letter zu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter zu
 
@@ -13005,9 +13005,9 @@ id: "u305b"
 title: "U+305B Hiragana letter se"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305B, Hiragana letter se. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305B, Hiragana letter se. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter se
 
@@ -13026,9 +13026,9 @@ id: "u305c"
 title: "U+305C Hiragana letter ze"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305C, Hiragana letter ze. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305C, Hiragana letter ze. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ze
 
@@ -13048,9 +13048,9 @@ id: "u305d"
 title: "U+305D Hiragana letter so"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305D, Hiragana letter so. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305D, Hiragana letter so. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter so
 
@@ -13069,9 +13069,9 @@ id: "u305e"
 title: "U+305E Hiragana letter zo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305E, Hiragana letter zo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305E, Hiragana letter zo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter zo
 
@@ -13091,9 +13091,9 @@ id: "u305f"
 title: "U+305F Hiragana letter ta"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+305F, Hiragana letter ta. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+305F, Hiragana letter ta. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ta
 
@@ -13112,9 +13112,9 @@ id: "u3060"
 title: "U+3060 Hiragana letter da"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3060, Hiragana letter da. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3060, Hiragana letter da. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter da
 
@@ -13134,9 +13134,9 @@ id: "u3061"
 title: "U+3061 Hiragana letter ti"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3061, Hiragana letter ti. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3061, Hiragana letter ti. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ti
 
@@ -13155,9 +13155,9 @@ id: "u3062"
 title: "U+3062 Hiragana letter di"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3062, Hiragana letter di. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3062, Hiragana letter di. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter di
 
@@ -13177,9 +13177,9 @@ id: "u3063"
 title: "U+3063 Hiragana letter small tu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3063, Hiragana letter small tu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3063, Hiragana letter small tu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small tu
 
@@ -13198,9 +13198,9 @@ id: "u3064"
 title: "U+3064 Hiragana letter tu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3064, Hiragana letter tu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3064, Hiragana letter tu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter tu
 
@@ -13219,9 +13219,9 @@ id: "u3065"
 title: "U+3065 Hiragana letter du"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3065, Hiragana letter du. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3065, Hiragana letter du. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter du
 
@@ -13241,9 +13241,9 @@ id: "u3066"
 title: "U+3066 Hiragana letter te"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3066, Hiragana letter te. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3066, Hiragana letter te. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter te
 
@@ -13262,9 +13262,9 @@ id: "u3067"
 title: "U+3067 Hiragana letter de"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3067, Hiragana letter de. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3067, Hiragana letter de. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter de
 
@@ -13284,9 +13284,9 @@ id: "u3068"
 title: "U+3068 Hiragana letter to"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3068, Hiragana letter to. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3068, Hiragana letter to. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter to
 
@@ -13305,9 +13305,9 @@ id: "u3069"
 title: "U+3069 Hiragana letter do"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3069, Hiragana letter do. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3069, Hiragana letter do. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter do
 
@@ -13327,9 +13327,9 @@ id: "u306a"
 title: "U+306A Hiragana letter na"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306A, Hiragana letter na. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306A, Hiragana letter na. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter na
 
@@ -13348,9 +13348,9 @@ id: "u306b"
 title: "U+306B Hiragana letter ni"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306B, Hiragana letter ni. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306B, Hiragana letter ni. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ni
 
@@ -13369,9 +13369,9 @@ id: "u306c"
 title: "U+306C Hiragana letter nu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306C, Hiragana letter nu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306C, Hiragana letter nu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter nu
 
@@ -13390,9 +13390,9 @@ id: "u306d"
 title: "U+306D Hiragana letter ne"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306D, Hiragana letter ne. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306D, Hiragana letter ne. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ne
 
@@ -13411,9 +13411,9 @@ id: "u306e"
 title: "U+306E Hiragana letter no"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306E, Hiragana letter no. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306E, Hiragana letter no. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter no
 
@@ -13432,9 +13432,9 @@ id: "u306f"
 title: "U+306F Hiragana letter ha"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+306F, Hiragana letter ha. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+306F, Hiragana letter ha. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ha
 
@@ -13453,9 +13453,9 @@ id: "u3070"
 title: "U+3070 Hiragana letter ba"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3070, Hiragana letter ba. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3070, Hiragana letter ba. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ba
 
@@ -13475,9 +13475,9 @@ id: "u3071"
 title: "U+3071 Hiragana letter pa"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3071, Hiragana letter pa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3071, Hiragana letter pa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter pa
 
@@ -13497,9 +13497,9 @@ id: "u3072"
 title: "U+3072 Hiragana letter hi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3072, Hiragana letter hi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3072, Hiragana letter hi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter hi
 
@@ -13518,9 +13518,9 @@ id: "u3073"
 title: "U+3073 Hiragana letter bi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3073, Hiragana letter bi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3073, Hiragana letter bi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter bi
 
@@ -13540,9 +13540,9 @@ id: "u3074"
 title: "U+3074 Hiragana letter pi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3074, Hiragana letter pi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3074, Hiragana letter pi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter pi
 
@@ -13562,9 +13562,9 @@ id: "u3075"
 title: "U+3075 Hiragana letter hu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3075, Hiragana letter hu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3075, Hiragana letter hu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter hu
 
@@ -13583,9 +13583,9 @@ id: "u3076"
 title: "U+3076 Hiragana letter bu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3076, Hiragana letter bu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3076, Hiragana letter bu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter bu
 
@@ -13605,9 +13605,9 @@ id: "u3077"
 title: "U+3077 Hiragana letter pu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3077, Hiragana letter pu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3077, Hiragana letter pu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter pu
 
@@ -13627,9 +13627,9 @@ id: "u3078"
 title: "U+3078 Hiragana letter he"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3078, Hiragana letter he. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3078, Hiragana letter he. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter he
 
@@ -13648,9 +13648,9 @@ id: "u3079"
 title: "U+3079 Hiragana letter be"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3079, Hiragana letter be. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3079, Hiragana letter be. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter be
 
@@ -13670,9 +13670,9 @@ id: "u307a"
 title: "U+307A Hiragana letter pe"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307A, Hiragana letter pe. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307A, Hiragana letter pe. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter pe
 
@@ -13692,9 +13692,9 @@ id: "u307b"
 title: "U+307B Hiragana letter ho"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307B, Hiragana letter ho. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307B, Hiragana letter ho. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ho
 
@@ -13713,9 +13713,9 @@ id: "u307c"
 title: "U+307C Hiragana letter bo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307C, Hiragana letter bo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307C, Hiragana letter bo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter bo
 
@@ -13735,9 +13735,9 @@ id: "u307d"
 title: "U+307D Hiragana letter po"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307D, Hiragana letter po. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307D, Hiragana letter po. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter po
 
@@ -13757,9 +13757,9 @@ id: "u307e"
 title: "U+307E Hiragana letter ma"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307E, Hiragana letter ma. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307E, Hiragana letter ma. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ma
 
@@ -13778,9 +13778,9 @@ id: "u307f"
 title: "U+307F Hiragana letter mi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+307F, Hiragana letter mi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+307F, Hiragana letter mi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter mi
 
@@ -13799,9 +13799,9 @@ id: "u3080"
 title: "U+3080 Hiragana letter mu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3080, Hiragana letter mu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3080, Hiragana letter mu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter mu
 
@@ -13820,9 +13820,9 @@ id: "u3081"
 title: "U+3081 Hiragana letter me"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3081, Hiragana letter me. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3081, Hiragana letter me. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter me
 
@@ -13841,9 +13841,9 @@ id: "u3082"
 title: "U+3082 Hiragana letter mo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3082, Hiragana letter mo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3082, Hiragana letter mo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter mo
 
@@ -13862,9 +13862,9 @@ id: "u3083"
 title: "U+3083 Hiragana letter small ya"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3083, Hiragana letter small ya. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3083, Hiragana letter small ya. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small ya
 
@@ -13883,9 +13883,9 @@ id: "u3084"
 title: "U+3084 Hiragana letter ya"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3084, Hiragana letter ya. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3084, Hiragana letter ya. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ya
 
@@ -13904,9 +13904,9 @@ id: "u3085"
 title: "U+3085 Hiragana letter small yu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3085, Hiragana letter small yu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3085, Hiragana letter small yu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small yu
 
@@ -13925,9 +13925,9 @@ id: "u3086"
 title: "U+3086 Hiragana letter yu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3086, Hiragana letter yu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3086, Hiragana letter yu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter yu
 
@@ -13946,9 +13946,9 @@ id: "u3087"
 title: "U+3087 Hiragana letter small yo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3087, Hiragana letter small yo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3087, Hiragana letter small yo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small yo
 
@@ -13967,9 +13967,9 @@ id: "u3088"
 title: "U+3088 Hiragana letter yo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3088, Hiragana letter yo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3088, Hiragana letter yo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter yo
 
@@ -13988,9 +13988,9 @@ id: "u3089"
 title: "U+3089 Hiragana letter ra"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3089, Hiragana letter ra. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3089, Hiragana letter ra. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ra
 
@@ -14009,9 +14009,9 @@ id: "u308a"
 title: "U+308A Hiragana letter ri"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308A, Hiragana letter ri. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308A, Hiragana letter ri. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ri
 
@@ -14030,9 +14030,9 @@ id: "u308b"
 title: "U+308B Hiragana letter ru"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308B, Hiragana letter ru. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308B, Hiragana letter ru. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ru
 
@@ -14051,9 +14051,9 @@ id: "u308c"
 title: "U+308C Hiragana letter re"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308C, Hiragana letter re. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308C, Hiragana letter re. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter re
 
@@ -14072,9 +14072,9 @@ id: "u308d"
 title: "U+308D Hiragana letter ro"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308D, Hiragana letter ro. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308D, Hiragana letter ro. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter ro
 
@@ -14093,9 +14093,9 @@ id: "u308e"
 title: "U+308E Hiragana letter small wa"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308E, Hiragana letter small wa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308E, Hiragana letter small wa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small wa
 
@@ -14114,9 +14114,9 @@ id: "u308f"
 title: "U+308F Hiragana letter wa"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+308F, Hiragana letter wa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+308F, Hiragana letter wa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter wa
 
@@ -14135,9 +14135,9 @@ id: "u3090"
 title: "U+3090 Hiragana letter wi"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3090, Hiragana letter wi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3090, Hiragana letter wi. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter wi
 
@@ -14156,9 +14156,9 @@ id: "u3091"
 title: "U+3091 Hiragana letter we"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3091, Hiragana letter we. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3091, Hiragana letter we. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter we
 
@@ -14177,9 +14177,9 @@ id: "u3092"
 title: "U+3092 Hiragana letter wo"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3092, Hiragana letter wo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3092, Hiragana letter wo. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter wo
 
@@ -14198,9 +14198,9 @@ id: "u3093"
 title: "U+3093 Hiragana letter n"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3093, Hiragana letter n. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3093, Hiragana letter n. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter n
 
@@ -14219,9 +14219,9 @@ id: "u3094"
 title: "U+3094 Hiragana letter vu"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3094, Hiragana letter vu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3094, Hiragana letter vu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter vu
 
@@ -14241,9 +14241,9 @@ id: "u3095"
 title: "U+3095 Hiragana letter small ka"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3095, Hiragana letter small ka. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3095, Hiragana letter small ka. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small ka
 
@@ -14262,9 +14262,9 @@ id: "u3096"
 title: "U+3096 Hiragana letter small ke"
 parent: "block-hiragana"
 tags: ["letter"]
+description: "U+3096, Hiragana letter small ke. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+3096, Hiragana letter small ke. Letter of the Hiragana block: its bytes, its HTML and its relatives."
 -->
 # Hiragana letter small ke
 
@@ -14298,9 +14298,9 @@ id: "u30a1"
 title: "U+30A1 Katakana letter small a"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A1, Katakana letter small a. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A1, Katakana letter small a. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small a
 
@@ -14319,9 +14319,9 @@ id: "u30a2"
 title: "U+30A2 Katakana letter a"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A2, Katakana letter a. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A2, Katakana letter a. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter a
 
@@ -14340,9 +14340,9 @@ id: "u30a3"
 title: "U+30A3 Katakana letter small i"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A3, Katakana letter small i. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A3, Katakana letter small i. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small i
 
@@ -14361,9 +14361,9 @@ id: "u30a4"
 title: "U+30A4 Katakana letter i"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A4, Katakana letter i. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A4, Katakana letter i. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter i
 
@@ -14382,9 +14382,9 @@ id: "u30a5"
 title: "U+30A5 Katakana letter small u"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A5, Katakana letter small u. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A5, Katakana letter small u. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small u
 
@@ -14403,9 +14403,9 @@ id: "u30a6"
 title: "U+30A6 Katakana letter u"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A6, Katakana letter u. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A6, Katakana letter u. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter u
 
@@ -14424,9 +14424,9 @@ id: "u30a7"
 title: "U+30A7 Katakana letter small e"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A7, Katakana letter small e. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A7, Katakana letter small e. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small e
 
@@ -14445,9 +14445,9 @@ id: "u30a8"
 title: "U+30A8 Katakana letter e"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A8, Katakana letter e. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A8, Katakana letter e. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter e
 
@@ -14466,9 +14466,9 @@ id: "u30a9"
 title: "U+30A9 Katakana letter small o"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30A9, Katakana letter small o. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30A9, Katakana letter small o. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small o
 
@@ -14487,9 +14487,9 @@ id: "u30aa"
 title: "U+30AA Katakana letter o"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AA, Katakana letter o. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AA, Katakana letter o. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter o
 
@@ -14508,9 +14508,9 @@ id: "u30ab"
 title: "U+30AB Katakana letter ka"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AB, Katakana letter ka. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AB, Katakana letter ka. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ka
 
@@ -14529,9 +14529,9 @@ id: "u30ac"
 title: "U+30AC Katakana letter ga"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AC, Katakana letter ga. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AC, Katakana letter ga. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ga
 
@@ -14551,9 +14551,9 @@ id: "u30ad"
 title: "U+30AD Katakana letter ki"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AD, Katakana letter ki. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AD, Katakana letter ki. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ki
 
@@ -14572,9 +14572,9 @@ id: "u30ae"
 title: "U+30AE Katakana letter gi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AE, Katakana letter gi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AE, Katakana letter gi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter gi
 
@@ -14594,9 +14594,9 @@ id: "u30af"
 title: "U+30AF Katakana letter ku"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30AF, Katakana letter ku. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30AF, Katakana letter ku. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ku
 
@@ -14615,9 +14615,9 @@ id: "u30b0"
 title: "U+30B0 Katakana letter gu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B0, Katakana letter gu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B0, Katakana letter gu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter gu
 
@@ -14637,9 +14637,9 @@ id: "u30b1"
 title: "U+30B1 Katakana letter ke"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B1, Katakana letter ke. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B1, Katakana letter ke. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ke
 
@@ -14658,9 +14658,9 @@ id: "u30b2"
 title: "U+30B2 Katakana letter ge"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B2, Katakana letter ge. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B2, Katakana letter ge. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ge
 
@@ -14680,9 +14680,9 @@ id: "u30b3"
 title: "U+30B3 Katakana letter ko"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B3, Katakana letter ko. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B3, Katakana letter ko. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ko
 
@@ -14701,9 +14701,9 @@ id: "u30b4"
 title: "U+30B4 Katakana letter go"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B4, Katakana letter go. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B4, Katakana letter go. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter go
 
@@ -14723,9 +14723,9 @@ id: "u30b5"
 title: "U+30B5 Katakana letter sa"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B5, Katakana letter sa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B5, Katakana letter sa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter sa
 
@@ -14744,9 +14744,9 @@ id: "u30b6"
 title: "U+30B6 Katakana letter za"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B6, Katakana letter za. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B6, Katakana letter za. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter za
 
@@ -14766,9 +14766,9 @@ id: "u30b7"
 title: "U+30B7 Katakana letter si"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B7, Katakana letter si. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B7, Katakana letter si. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter si
 
@@ -14787,9 +14787,9 @@ id: "u30b8"
 title: "U+30B8 Katakana letter zi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B8, Katakana letter zi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B8, Katakana letter zi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter zi
 
@@ -14809,9 +14809,9 @@ id: "u30b9"
 title: "U+30B9 Katakana letter su"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30B9, Katakana letter su. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30B9, Katakana letter su. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter su
 
@@ -14830,9 +14830,9 @@ id: "u30ba"
 title: "U+30BA Katakana letter zu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BA, Katakana letter zu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BA, Katakana letter zu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter zu
 
@@ -14852,9 +14852,9 @@ id: "u30bb"
 title: "U+30BB Katakana letter se"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BB, Katakana letter se. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BB, Katakana letter se. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter se
 
@@ -14873,9 +14873,9 @@ id: "u30bc"
 title: "U+30BC Katakana letter ze"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BC, Katakana letter ze. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BC, Katakana letter ze. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ze
 
@@ -14895,9 +14895,9 @@ id: "u30bd"
 title: "U+30BD Katakana letter so"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BD, Katakana letter so. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BD, Katakana letter so. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter so
 
@@ -14916,9 +14916,9 @@ id: "u30be"
 title: "U+30BE Katakana letter zo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BE, Katakana letter zo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BE, Katakana letter zo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter zo
 
@@ -14938,9 +14938,9 @@ id: "u30bf"
 title: "U+30BF Katakana letter ta"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30BF, Katakana letter ta. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30BF, Katakana letter ta. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ta
 
@@ -14959,9 +14959,9 @@ id: "u30c0"
 title: "U+30C0 Katakana letter da"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C0, Katakana letter da. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C0, Katakana letter da. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter da
 
@@ -14981,9 +14981,9 @@ id: "u30c1"
 title: "U+30C1 Katakana letter ti"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C1, Katakana letter ti. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C1, Katakana letter ti. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ti
 
@@ -15002,9 +15002,9 @@ id: "u30c2"
 title: "U+30C2 Katakana letter di"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C2, Katakana letter di. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C2, Katakana letter di. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter di
 
@@ -15024,9 +15024,9 @@ id: "u30c3"
 title: "U+30C3 Katakana letter small tu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C3, Katakana letter small tu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C3, Katakana letter small tu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small tu
 
@@ -15045,9 +15045,9 @@ id: "u30c4"
 title: "U+30C4 Katakana letter tu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C4, Katakana letter tu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C4, Katakana letter tu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter tu
 
@@ -15066,9 +15066,9 @@ id: "u30c5"
 title: "U+30C5 Katakana letter du"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C5, Katakana letter du. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C5, Katakana letter du. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter du
 
@@ -15088,9 +15088,9 @@ id: "u30c6"
 title: "U+30C6 Katakana letter te"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C6, Katakana letter te. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C6, Katakana letter te. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter te
 
@@ -15109,9 +15109,9 @@ id: "u30c7"
 title: "U+30C7 Katakana letter de"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C7, Katakana letter de. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C7, Katakana letter de. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter de
 
@@ -15131,9 +15131,9 @@ id: "u30c8"
 title: "U+30C8 Katakana letter to"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C8, Katakana letter to. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C8, Katakana letter to. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter to
 
@@ -15152,9 +15152,9 @@ id: "u30c9"
 title: "U+30C9 Katakana letter do"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30C9, Katakana letter do. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30C9, Katakana letter do. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter do
 
@@ -15174,9 +15174,9 @@ id: "u30ca"
 title: "U+30CA Katakana letter na"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CA, Katakana letter na. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CA, Katakana letter na. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter na
 
@@ -15195,9 +15195,9 @@ id: "u30cb"
 title: "U+30CB Katakana letter ni"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CB, Katakana letter ni. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CB, Katakana letter ni. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ni
 
@@ -15216,9 +15216,9 @@ id: "u30cc"
 title: "U+30CC Katakana letter nu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CC, Katakana letter nu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CC, Katakana letter nu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter nu
 
@@ -15237,9 +15237,9 @@ id: "u30cd"
 title: "U+30CD Katakana letter ne"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CD, Katakana letter ne. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CD, Katakana letter ne. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ne
 
@@ -15258,9 +15258,9 @@ id: "u30ce"
 title: "U+30CE Katakana letter no"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CE, Katakana letter no. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CE, Katakana letter no. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter no
 
@@ -15279,9 +15279,9 @@ id: "u30cf"
 title: "U+30CF Katakana letter ha"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30CF, Katakana letter ha. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30CF, Katakana letter ha. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ha
 
@@ -15300,9 +15300,9 @@ id: "u30d0"
 title: "U+30D0 Katakana letter ba"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D0, Katakana letter ba. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D0, Katakana letter ba. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ba
 
@@ -15322,9 +15322,9 @@ id: "u30d1"
 title: "U+30D1 Katakana letter pa"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D1, Katakana letter pa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D1, Katakana letter pa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter pa
 
@@ -15344,9 +15344,9 @@ id: "u30d2"
 title: "U+30D2 Katakana letter hi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D2, Katakana letter hi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D2, Katakana letter hi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter hi
 
@@ -15365,9 +15365,9 @@ id: "u30d3"
 title: "U+30D3 Katakana letter bi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D3, Katakana letter bi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D3, Katakana letter bi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter bi
 
@@ -15387,9 +15387,9 @@ id: "u30d4"
 title: "U+30D4 Katakana letter pi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D4, Katakana letter pi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D4, Katakana letter pi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter pi
 
@@ -15409,9 +15409,9 @@ id: "u30d5"
 title: "U+30D5 Katakana letter hu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D5, Katakana letter hu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D5, Katakana letter hu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter hu
 
@@ -15430,9 +15430,9 @@ id: "u30d6"
 title: "U+30D6 Katakana letter bu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D6, Katakana letter bu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D6, Katakana letter bu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter bu
 
@@ -15452,9 +15452,9 @@ id: "u30d7"
 title: "U+30D7 Katakana letter pu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D7, Katakana letter pu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D7, Katakana letter pu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter pu
 
@@ -15474,9 +15474,9 @@ id: "u30d8"
 title: "U+30D8 Katakana letter he"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D8, Katakana letter he. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D8, Katakana letter he. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter he
 
@@ -15495,9 +15495,9 @@ id: "u30d9"
 title: "U+30D9 Katakana letter be"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30D9, Katakana letter be. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30D9, Katakana letter be. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter be
 
@@ -15517,9 +15517,9 @@ id: "u30da"
 title: "U+30DA Katakana letter pe"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DA, Katakana letter pe. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DA, Katakana letter pe. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter pe
 
@@ -15539,9 +15539,9 @@ id: "u30db"
 title: "U+30DB Katakana letter ho"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DB, Katakana letter ho. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DB, Katakana letter ho. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ho
 
@@ -15560,9 +15560,9 @@ id: "u30dc"
 title: "U+30DC Katakana letter bo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DC, Katakana letter bo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DC, Katakana letter bo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter bo
 
@@ -15582,9 +15582,9 @@ id: "u30dd"
 title: "U+30DD Katakana letter po"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DD, Katakana letter po. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DD, Katakana letter po. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter po
 
@@ -15604,9 +15604,9 @@ id: "u30de"
 title: "U+30DE Katakana letter ma"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DE, Katakana letter ma. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DE, Katakana letter ma. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ma
 
@@ -15625,9 +15625,9 @@ id: "u30df"
 title: "U+30DF Katakana letter mi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30DF, Katakana letter mi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30DF, Katakana letter mi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter mi
 
@@ -15646,9 +15646,9 @@ id: "u30e0"
 title: "U+30E0 Katakana letter mu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E0, Katakana letter mu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E0, Katakana letter mu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter mu
 
@@ -15667,9 +15667,9 @@ id: "u30e1"
 title: "U+30E1 Katakana letter me"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E1, Katakana letter me. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E1, Katakana letter me. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter me
 
@@ -15688,9 +15688,9 @@ id: "u30e2"
 title: "U+30E2 Katakana letter mo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E2, Katakana letter mo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E2, Katakana letter mo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter mo
 
@@ -15709,9 +15709,9 @@ id: "u30e3"
 title: "U+30E3 Katakana letter small ya"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E3, Katakana letter small ya. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E3, Katakana letter small ya. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small ya
 
@@ -15730,9 +15730,9 @@ id: "u30e4"
 title: "U+30E4 Katakana letter ya"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E4, Katakana letter ya. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E4, Katakana letter ya. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ya
 
@@ -15751,9 +15751,9 @@ id: "u30e5"
 title: "U+30E5 Katakana letter small yu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E5, Katakana letter small yu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E5, Katakana letter small yu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small yu
 
@@ -15772,9 +15772,9 @@ id: "u30e6"
 title: "U+30E6 Katakana letter yu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E6, Katakana letter yu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E6, Katakana letter yu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter yu
 
@@ -15793,9 +15793,9 @@ id: "u30e7"
 title: "U+30E7 Katakana letter small yo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E7, Katakana letter small yo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E7, Katakana letter small yo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small yo
 
@@ -15814,9 +15814,9 @@ id: "u30e8"
 title: "U+30E8 Katakana letter yo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E8, Katakana letter yo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E8, Katakana letter yo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter yo
 
@@ -15835,9 +15835,9 @@ id: "u30e9"
 title: "U+30E9 Katakana letter ra"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30E9, Katakana letter ra. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30E9, Katakana letter ra. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ra
 
@@ -15856,9 +15856,9 @@ id: "u30ea"
 title: "U+30EA Katakana letter ri"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30EA, Katakana letter ri. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30EA, Katakana letter ri. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ri
 
@@ -15877,9 +15877,9 @@ id: "u30eb"
 title: "U+30EB Katakana letter ru"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30EB, Katakana letter ru. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30EB, Katakana letter ru. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ru
 
@@ -15898,9 +15898,9 @@ id: "u30ec"
 title: "U+30EC Katakana letter re"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30EC, Katakana letter re. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30EC, Katakana letter re. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter re
 
@@ -15919,9 +15919,9 @@ id: "u30ed"
 title: "U+30ED Katakana letter ro"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30ED, Katakana letter ro. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30ED, Katakana letter ro. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ro
 
@@ -15940,9 +15940,9 @@ id: "u30ee"
 title: "U+30EE Katakana letter small wa"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30EE, Katakana letter small wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30EE, Katakana letter small wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small wa
 
@@ -15961,9 +15961,9 @@ id: "u30ef"
 title: "U+30EF Katakana letter wa"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30EF, Katakana letter wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30EF, Katakana letter wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter wa
 
@@ -15982,9 +15982,9 @@ id: "u30f0"
 title: "U+30F0 Katakana letter wi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F0, Katakana letter wi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F0, Katakana letter wi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter wi
 
@@ -16003,9 +16003,9 @@ id: "u30f1"
 title: "U+30F1 Katakana letter we"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F1, Katakana letter we. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F1, Katakana letter we. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter we
 
@@ -16024,9 +16024,9 @@ id: "u30f2"
 title: "U+30F2 Katakana letter wo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F2, Katakana letter wo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F2, Katakana letter wo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter wo
 
@@ -16045,9 +16045,9 @@ id: "u30f3"
 title: "U+30F3 Katakana letter n"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F3, Katakana letter n. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F3, Katakana letter n. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter n
 
@@ -16066,9 +16066,9 @@ id: "u30f4"
 title: "U+30F4 Katakana letter vu"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F4, Katakana letter vu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F4, Katakana letter vu. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter vu
 
@@ -16088,9 +16088,9 @@ id: "u30f5"
 title: "U+30F5 Katakana letter small ka"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F5, Katakana letter small ka. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F5, Katakana letter small ka. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small ka
 
@@ -16109,9 +16109,9 @@ id: "u30f6"
 title: "U+30F6 Katakana letter small ke"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F6, Katakana letter small ke. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F6, Katakana letter small ke. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter small ke
 
@@ -16130,9 +16130,9 @@ id: "u30f7"
 title: "U+30F7 Katakana letter va"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F7, Katakana letter va. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F7, Katakana letter va. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter va
 
@@ -16152,9 +16152,9 @@ id: "u30f8"
 title: "U+30F8 Katakana letter vi"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F8, Katakana letter vi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F8, Katakana letter vi. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter vi
 
@@ -16174,9 +16174,9 @@ id: "u30f9"
 title: "U+30F9 Katakana letter ve"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30F9, Katakana letter ve. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30F9, Katakana letter ve. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter ve
 
@@ -16196,9 +16196,9 @@ id: "u30fa"
 title: "U+30FA Katakana letter vo"
 parent: "block-katakana"
 tags: ["letter"]
+description: "U+30FA, Katakana letter vo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+30FA, Katakana letter vo. Letter of the Katakana block: its bytes, its HTML and its relatives."
 -->
 # Katakana letter vo
 
@@ -16246,9 +16246,9 @@ id: "u2010"
 title: "U+2010 Hyphen"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2010, Hyphen. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2010, Hyphen. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Hyphen
 
@@ -16267,9 +16267,9 @@ id: "u2011"
 title: "U+2011 Non-breaking hyphen"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2011, Non-breaking hyphen. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2011, Non-breaking hyphen. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Non-breaking hyphen
 
@@ -16289,9 +16289,9 @@ id: "u2012"
 title: "U+2012 Figure dash"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2012, Figure dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2012, Figure dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Figure dash
 
@@ -16310,9 +16310,9 @@ id: "u2013"
 title: "U+2013 En dash"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2013, En dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2013, En dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # En dash
 
@@ -16331,9 +16331,9 @@ id: "u2014"
 title: "U+2014 Em dash"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2014, Em dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2014, Em dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Em dash
 
@@ -16352,9 +16352,9 @@ id: "u2015"
 title: "U+2015 Horizontal bar"
 parent: "block-punctuation"
 tags: ["dash"]
+description: "U+2015, Horizontal bar. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2015, Horizontal bar. Dash of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Horizontal bar
 
@@ -16373,9 +16373,9 @@ id: "u2016"
 title: "U+2016 Double vertical line"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2016, Double vertical line. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2016, Double vertical line. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Double vertical line
 
@@ -16394,9 +16394,9 @@ id: "u2017"
 title: "U+2017 Double low line"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2017, Double low line. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2017, Double low line. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Double low line
 
@@ -16415,9 +16415,9 @@ id: "u2018"
 title: "U+2018 Left single quotation mark"
 parent: "block-punctuation"
 tags: ["opening-quote"]
+description: "U+2018, Left single quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2018, Left single quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Left single quotation mark
 
@@ -16436,9 +16436,9 @@ id: "u2019"
 title: "U+2019 Right single quotation mark"
 parent: "block-punctuation"
 tags: ["closing-quote"]
+description: "U+2019, Right single quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2019, Right single quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Right single quotation mark
 
@@ -16457,9 +16457,9 @@ id: "u201a"
 title: "U+201A Single low-9 quotation mark"
 parent: "block-punctuation"
 tags: ["opening"]
+description: "U+201A, Single low-9 quotation mark. Opening of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201A, Single low-9 quotation mark. Opening of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Single low-9 quotation mark
 
@@ -16478,9 +16478,9 @@ id: "u201b"
 title: "U+201B Single high-reversed-9 quotation mark"
 parent: "block-punctuation"
 tags: ["opening-quote"]
+description: "U+201B, Single high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201B, Single high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Single high-reversed-9 quotation mark
 
@@ -16499,9 +16499,9 @@ id: "u201c"
 title: "U+201C Left double quotation mark"
 parent: "block-punctuation"
 tags: ["opening-quote"]
+description: "U+201C, Left double quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201C, Left double quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Left double quotation mark
 
@@ -16520,9 +16520,9 @@ id: "u201d"
 title: "U+201D Right double quotation mark"
 parent: "block-punctuation"
 tags: ["closing-quote"]
+description: "U+201D, Right double quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201D, Right double quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Right double quotation mark
 
@@ -16541,9 +16541,9 @@ id: "u201e"
 title: "U+201E Double low-9 quotation mark"
 parent: "block-punctuation"
 tags: ["opening"]
+description: "U+201E, Double low-9 quotation mark. Opening of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201E, Double low-9 quotation mark. Opening of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Double low-9 quotation mark
 
@@ -16562,9 +16562,9 @@ id: "u201f"
 title: "U+201F Double high-reversed-9 quotation mark"
 parent: "block-punctuation"
 tags: ["opening-quote"]
+description: "U+201F, Double high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+201F, Double high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Double high-reversed-9 quotation mark
 
@@ -16583,9 +16583,9 @@ id: "u2020"
 title: "U+2020 Dagger"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2020, Dagger. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2020, Dagger. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Dagger
 
@@ -16604,9 +16604,9 @@ id: "u2021"
 title: "U+2021 Double dagger"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2021, Double dagger. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2021, Double dagger. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Double dagger
 
@@ -16625,9 +16625,9 @@ id: "u2022"
 title: "U+2022 Bullet"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2022, Bullet. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2022, Bullet. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Bullet
 
@@ -16646,9 +16646,9 @@ id: "u2023"
 title: "U+2023 Triangular bullet"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2023, Triangular bullet. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2023, Triangular bullet. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Triangular bullet
 
@@ -16667,9 +16667,9 @@ id: "u2024"
 title: "U+2024 One dot leader"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2024, One dot leader. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2024, One dot leader. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # One dot leader
 
@@ -16689,9 +16689,9 @@ id: "u2025"
 title: "U+2025 Two dot leader"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2025, Two dot leader. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2025, Two dot leader. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Two dot leader
 
@@ -16712,9 +16712,9 @@ id: "u2026"
 title: "U+2026 Horizontal ellipsis"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2026, Horizontal ellipsis. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2026, Horizontal ellipsis. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Horizontal ellipsis
 
@@ -16736,9 +16736,9 @@ id: "u2027"
 title: "U+2027 Hyphenation point"
 parent: "block-punctuation"
 tags: ["punctuation"]
+description: "U+2027, Hyphenation point. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2027, Hyphenation point. Punctuation of the Punctuation block: its bytes, its HTML and its relatives."
 -->
 # Hyphenation point
 
@@ -16772,9 +16772,9 @@ id: "u20a0"
 title: "U+20A0 Euro-currency sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A0, Euro-currency sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A0, Euro-currency sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Euro-currency sign
 
@@ -16793,9 +16793,9 @@ id: "u20a1"
 title: "U+20A1 Colon sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A1, Colon sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A1, Colon sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Colon sign
 
@@ -16814,9 +16814,9 @@ id: "u20a2"
 title: "U+20A2 Cruzeiro sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A2, Cruzeiro sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A2, Cruzeiro sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Cruzeiro sign
 
@@ -16835,9 +16835,9 @@ id: "u20a3"
 title: "U+20A3 French franc sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A3, French franc sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A3, French franc sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # French franc sign
 
@@ -16856,9 +16856,9 @@ id: "u20a4"
 title: "U+20A4 Lira sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A4, Lira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A4, Lira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Lira sign
 
@@ -16877,9 +16877,9 @@ id: "u20a5"
 title: "U+20A5 Mill sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A5, Mill sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A5, Mill sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Mill sign
 
@@ -16898,9 +16898,9 @@ id: "u20a6"
 title: "U+20A6 Naira sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A6, Naira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A6, Naira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Naira sign
 
@@ -16919,9 +16919,9 @@ id: "u20a7"
 title: "U+20A7 Peseta sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A7, Peseta sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A7, Peseta sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Peseta sign
 
@@ -16940,9 +16940,9 @@ id: "u20a8"
 title: "U+20A8 Rupee sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A8, Rupee sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A8, Rupee sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Rupee sign
 
@@ -16963,9 +16963,9 @@ id: "u20a9"
 title: "U+20A9 Won sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20A9, Won sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20A9, Won sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Won sign
 
@@ -16984,9 +16984,9 @@ id: "u20aa"
 title: "U+20AA New sheqel sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AA, New sheqel sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AA, New sheqel sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # New sheqel sign
 
@@ -17005,9 +17005,9 @@ id: "u20ab"
 title: "U+20AB Dong sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AB, Dong sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AB, Dong sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Dong sign
 
@@ -17026,9 +17026,9 @@ id: "u20ac"
 title: "U+20AC Euro sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AC, Euro sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AC, Euro sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Euro sign
 
@@ -17047,9 +17047,9 @@ id: "u20ad"
 title: "U+20AD Kip sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AD, Kip sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AD, Kip sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Kip sign
 
@@ -17068,9 +17068,9 @@ id: "u20ae"
 title: "U+20AE Tugrik sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AE, Tugrik sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AE, Tugrik sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Tugrik sign
 
@@ -17089,9 +17089,9 @@ id: "u20af"
 title: "U+20AF Drachma sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20AF, Drachma sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20AF, Drachma sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Drachma sign
 
@@ -17110,9 +17110,9 @@ id: "u20b0"
 title: "U+20B0 German penny sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B0, German penny sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B0, German penny sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # German penny sign
 
@@ -17131,9 +17131,9 @@ id: "u20b1"
 title: "U+20B1 Peso sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B1, Peso sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B1, Peso sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Peso sign
 
@@ -17152,9 +17152,9 @@ id: "u20b2"
 title: "U+20B2 Guarani sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B2, Guarani sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B2, Guarani sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Guarani sign
 
@@ -17173,9 +17173,9 @@ id: "u20b3"
 title: "U+20B3 Austral sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B3, Austral sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B3, Austral sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Austral sign
 
@@ -17194,9 +17194,9 @@ id: "u20b4"
 title: "U+20B4 Hryvnia sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B4, Hryvnia sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B4, Hryvnia sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Hryvnia sign
 
@@ -17215,9 +17215,9 @@ id: "u20b5"
 title: "U+20B5 Cedi sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B5, Cedi sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B5, Cedi sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Cedi sign
 
@@ -17236,9 +17236,9 @@ id: "u20b6"
 title: "U+20B6 Livre tournois sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B6, Livre tournois sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B6, Livre tournois sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Livre tournois sign
 
@@ -17257,9 +17257,9 @@ id: "u20b7"
 title: "U+20B7 Spesmilo sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B7, Spesmilo sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B7, Spesmilo sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Spesmilo sign
 
@@ -17278,9 +17278,9 @@ id: "u20b8"
 title: "U+20B8 Tenge sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B8, Tenge sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B8, Tenge sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Tenge sign
 
@@ -17299,9 +17299,9 @@ id: "u20b9"
 title: "U+20B9 Indian rupee sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20B9, Indian rupee sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20B9, Indian rupee sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Indian rupee sign
 
@@ -17320,9 +17320,9 @@ id: "u20ba"
 title: "U+20BA Turkish lira sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BA, Turkish lira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BA, Turkish lira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Turkish lira sign
 
@@ -17341,9 +17341,9 @@ id: "u20bb"
 title: "U+20BB Nordic mark sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BB, Nordic mark sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BB, Nordic mark sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Nordic mark sign
 
@@ -17362,9 +17362,9 @@ id: "u20bc"
 title: "U+20BC Manat sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BC, Manat sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BC, Manat sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Manat sign
 
@@ -17383,9 +17383,9 @@ id: "u20bd"
 title: "U+20BD Ruble sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BD, Ruble sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BD, Ruble sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Ruble sign
 
@@ -17404,9 +17404,9 @@ id: "u20be"
 title: "U+20BE Lari sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BE, Lari sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BE, Lari sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Lari sign
 
@@ -17425,9 +17425,9 @@ id: "u20bf"
 title: "U+20BF Bitcoin sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20BF, Bitcoin sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20BF, Bitcoin sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Bitcoin sign
 
@@ -17446,9 +17446,9 @@ id: "u20c0"
 title: "U+20C0 Som sign"
 parent: "block-currency"
 tags: ["currency"]
+description: "U+20C0, Som sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+20C0, Som sign. Currency of the Currency block: its bytes, its HTML and its relatives."
 -->
 # Som sign
 
@@ -17482,9 +17482,9 @@ id: "u2150"
 title: "U+2150 Vulgar fraction one seventh"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2150, Vulgar fraction one seventh. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2150, Vulgar fraction one seventh. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one seventh
 
@@ -17506,9 +17506,9 @@ id: "u2151"
 title: "U+2151 Vulgar fraction one ninth"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2151, Vulgar fraction one ninth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2151, Vulgar fraction one ninth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one ninth
 
@@ -17530,9 +17530,9 @@ id: "u2152"
 title: "U+2152 Vulgar fraction one tenth"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2152, Vulgar fraction one tenth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2152, Vulgar fraction one tenth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one tenth
 
@@ -17555,9 +17555,9 @@ id: "u2153"
 title: "U+2153 Vulgar fraction one third"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2153, Vulgar fraction one third. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2153, Vulgar fraction one third. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one third
 
@@ -17579,9 +17579,9 @@ id: "u2154"
 title: "U+2154 Vulgar fraction two thirds"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2154, Vulgar fraction two thirds. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2154, Vulgar fraction two thirds. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction two thirds
 
@@ -17603,9 +17603,9 @@ id: "u2155"
 title: "U+2155 Vulgar fraction one fifth"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2155, Vulgar fraction one fifth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2155, Vulgar fraction one fifth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one fifth
 
@@ -17627,9 +17627,9 @@ id: "u2156"
 title: "U+2156 Vulgar fraction two fifths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2156, Vulgar fraction two fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2156, Vulgar fraction two fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction two fifths
 
@@ -17651,9 +17651,9 @@ id: "u2157"
 title: "U+2157 Vulgar fraction three fifths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2157, Vulgar fraction three fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2157, Vulgar fraction three fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction three fifths
 
@@ -17675,9 +17675,9 @@ id: "u2158"
 title: "U+2158 Vulgar fraction four fifths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2158, Vulgar fraction four fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2158, Vulgar fraction four fifths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction four fifths
 
@@ -17699,9 +17699,9 @@ id: "u2159"
 title: "U+2159 Vulgar fraction one sixth"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2159, Vulgar fraction one sixth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2159, Vulgar fraction one sixth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one sixth
 
@@ -17723,9 +17723,9 @@ id: "u215a"
 title: "U+215A Vulgar fraction five sixths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215A, Vulgar fraction five sixths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215A, Vulgar fraction five sixths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction five sixths
 
@@ -17747,9 +17747,9 @@ id: "u215b"
 title: "U+215B Vulgar fraction one eighth"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215B, Vulgar fraction one eighth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215B, Vulgar fraction one eighth. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction one eighth
 
@@ -17771,9 +17771,9 @@ id: "u215c"
 title: "U+215C Vulgar fraction three eighths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215C, Vulgar fraction three eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215C, Vulgar fraction three eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction three eighths
 
@@ -17795,9 +17795,9 @@ id: "u215d"
 title: "U+215D Vulgar fraction five eighths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215D, Vulgar fraction five eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215D, Vulgar fraction five eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction five eighths
 
@@ -17819,9 +17819,9 @@ id: "u215e"
 title: "U+215E Vulgar fraction seven eighths"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215E, Vulgar fraction seven eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215E, Vulgar fraction seven eighths. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction seven eighths
 
@@ -17843,9 +17843,9 @@ id: "u215f"
 title: "U+215F Fraction numerator one"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+215F, Fraction numerator one. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+215F, Fraction numerator one. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Fraction numerator one
 
@@ -17866,9 +17866,9 @@ id: "u2160"
 title: "U+2160 Roman numeral one"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2160, Roman numeral one. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2160, Roman numeral one. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral one
 
@@ -17890,9 +17890,9 @@ id: "u2161"
 title: "U+2161 Roman numeral two"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2161, Roman numeral two. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2161, Roman numeral two. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral two
 
@@ -17915,9 +17915,9 @@ id: "u2162"
 title: "U+2162 Roman numeral three"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2162, Roman numeral three. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2162, Roman numeral three. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral three
 
@@ -17941,9 +17941,9 @@ id: "u2163"
 title: "U+2163 Roman numeral four"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2163, Roman numeral four. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2163, Roman numeral four. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral four
 
@@ -17966,9 +17966,9 @@ id: "u2164"
 title: "U+2164 Roman numeral five"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2164, Roman numeral five. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2164, Roman numeral five. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral five
 
@@ -17990,9 +17990,9 @@ id: "u2165"
 title: "U+2165 Roman numeral six"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2165, Roman numeral six. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2165, Roman numeral six. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral six
 
@@ -18015,9 +18015,9 @@ id: "u2166"
 title: "U+2166 Roman numeral seven"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2166, Roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2166, Roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral seven
 
@@ -18041,9 +18041,9 @@ id: "u2167"
 title: "U+2167 Roman numeral eight"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2167, Roman numeral eight. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2167, Roman numeral eight. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral eight
 
@@ -18068,9 +18068,9 @@ id: "u2168"
 title: "U+2168 Roman numeral nine"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2168, Roman numeral nine. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2168, Roman numeral nine. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral nine
 
@@ -18093,9 +18093,9 @@ id: "u2169"
 title: "U+2169 Roman numeral ten"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2169, Roman numeral ten. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2169, Roman numeral ten. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral ten
 
@@ -18117,9 +18117,9 @@ id: "u216a"
 title: "U+216A Roman numeral eleven"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216A, Roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216A, Roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral eleven
 
@@ -18142,9 +18142,9 @@ id: "u216b"
 title: "U+216B Roman numeral twelve"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216B, Roman numeral twelve. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216B, Roman numeral twelve. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral twelve
 
@@ -18168,9 +18168,9 @@ id: "u216c"
 title: "U+216C Roman numeral fifty"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216C, Roman numeral fifty. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216C, Roman numeral fifty. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral fifty
 
@@ -18192,9 +18192,9 @@ id: "u216d"
 title: "U+216D Roman numeral one hundred"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216D, Roman numeral one hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216D, Roman numeral one hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral one hundred
 
@@ -18216,9 +18216,9 @@ id: "u216e"
 title: "U+216E Roman numeral five hundred"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216E, Roman numeral five hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216E, Roman numeral five hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral five hundred
 
@@ -18240,9 +18240,9 @@ id: "u216f"
 title: "U+216F Roman numeral one thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+216F, Roman numeral one thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+216F, Roman numeral one thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral one thousand
 
@@ -18264,9 +18264,9 @@ id: "u2170"
 title: "U+2170 Small roman numeral one"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2170, Small roman numeral one. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2170, Small roman numeral one. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral one
 
@@ -18288,9 +18288,9 @@ id: "u2171"
 title: "U+2171 Small roman numeral two"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2171, Small roman numeral two. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2171, Small roman numeral two. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral two
 
@@ -18313,9 +18313,9 @@ id: "u2172"
 title: "U+2172 Small roman numeral three"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2172, Small roman numeral three. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2172, Small roman numeral three. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral three
 
@@ -18339,9 +18339,9 @@ id: "u2173"
 title: "U+2173 Small roman numeral four"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2173, Small roman numeral four. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2173, Small roman numeral four. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral four
 
@@ -18364,9 +18364,9 @@ id: "u2174"
 title: "U+2174 Small roman numeral five"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2174, Small roman numeral five. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2174, Small roman numeral five. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral five
 
@@ -18388,9 +18388,9 @@ id: "u2175"
 title: "U+2175 Small roman numeral six"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2175, Small roman numeral six. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2175, Small roman numeral six. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral six
 
@@ -18413,9 +18413,9 @@ id: "u2176"
 title: "U+2176 Small roman numeral seven"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2176, Small roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2176, Small roman numeral seven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral seven
 
@@ -18439,9 +18439,9 @@ id: "u2177"
 title: "U+2177 Small roman numeral eight"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2177, Small roman numeral eight. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2177, Small roman numeral eight. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral eight
 
@@ -18466,9 +18466,9 @@ id: "u2178"
 title: "U+2178 Small roman numeral nine"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2178, Small roman numeral nine. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2178, Small roman numeral nine. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral nine
 
@@ -18491,9 +18491,9 @@ id: "u2179"
 title: "U+2179 Small roman numeral ten"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2179, Small roman numeral ten. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2179, Small roman numeral ten. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral ten
 
@@ -18515,9 +18515,9 @@ id: "u217a"
 title: "U+217A Small roman numeral eleven"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217A, Small roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217A, Small roman numeral eleven. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral eleven
 
@@ -18540,9 +18540,9 @@ id: "u217b"
 title: "U+217B Small roman numeral twelve"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217B, Small roman numeral twelve. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217B, Small roman numeral twelve. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral twelve
 
@@ -18566,9 +18566,9 @@ id: "u217c"
 title: "U+217C Small roman numeral fifty"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217C, Small roman numeral fifty. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217C, Small roman numeral fifty. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral fifty
 
@@ -18590,9 +18590,9 @@ id: "u217d"
 title: "U+217D Small roman numeral one hundred"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217D, Small roman numeral one hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217D, Small roman numeral one hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral one hundred
 
@@ -18614,9 +18614,9 @@ id: "u217e"
 title: "U+217E Small roman numeral five hundred"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217E, Small roman numeral five hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217E, Small roman numeral five hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral five hundred
 
@@ -18638,9 +18638,9 @@ id: "u217f"
 title: "U+217F Small roman numeral one thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+217F, Small roman numeral one thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+217F, Small roman numeral one thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Small roman numeral one thousand
 
@@ -18662,9 +18662,9 @@ id: "u2180"
 title: "U+2180 Roman numeral one thousand c d"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2180, Roman numeral one thousand c d. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2180, Roman numeral one thousand c d. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral one thousand c d
 
@@ -18684,9 +18684,9 @@ id: "u2181"
 title: "U+2181 Roman numeral five thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2181, Roman numeral five thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2181, Roman numeral five thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral five thousand
 
@@ -18706,9 +18706,9 @@ id: "u2182"
 title: "U+2182 Roman numeral ten thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2182, Roman numeral ten thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2182, Roman numeral ten thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral ten thousand
 
@@ -18728,9 +18728,9 @@ id: "u2183"
 title: "U+2183 Roman numeral reversed one hundred"
 parent: "block-number-forms"
 tags: ["uppercase-letter"]
+description: "U+2183, Roman numeral reversed one hundred. Uppercase letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2183, Roman numeral reversed one hundred. Uppercase letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral reversed one hundred
 
@@ -18750,9 +18750,9 @@ id: "u2184"
 title: "U+2184 Latin small letter reversed c"
 parent: "block-number-forms"
 tags: ["lowercase-letter"]
+description: "U+2184, Latin small letter reversed c. Lowercase letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2184, Latin small letter reversed c. Lowercase letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Latin small letter reversed c
 
@@ -18772,9 +18772,9 @@ id: "u2185"
 title: "U+2185 Roman numeral six late form"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2185, Roman numeral six late form. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2185, Roman numeral six late form. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral six late form
 
@@ -18794,9 +18794,9 @@ id: "u2186"
 title: "U+2186 Roman numeral fifty early form"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2186, Roman numeral fifty early form. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2186, Roman numeral fifty early form. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral fifty early form
 
@@ -18816,9 +18816,9 @@ id: "u2187"
 title: "U+2187 Roman numeral fifty thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2187, Roman numeral fifty thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2187, Roman numeral fifty thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral fifty thousand
 
@@ -18838,9 +18838,9 @@ id: "u2188"
 title: "U+2188 Roman numeral one hundred thousand"
 parent: "block-number-forms"
 tags: ["number-letter"]
+description: "U+2188, Roman numeral one hundred thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2188, Roman numeral one hundred thousand. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Roman numeral one hundred thousand
 
@@ -18860,9 +18860,9 @@ id: "u2189"
 title: "U+2189 Vulgar fraction zero thirds"
 parent: "block-number-forms"
 tags: ["number"]
+description: "U+2189, Vulgar fraction zero thirds. Number of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2189, Vulgar fraction zero thirds. Number of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Vulgar fraction zero thirds
 
@@ -18884,9 +18884,9 @@ id: "u218a"
 title: "U+218A Turned digit two"
 parent: "block-number-forms"
 tags: ["symbol"]
+description: "U+218A, Turned digit two. Symbol of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+218A, Turned digit two. Symbol of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Turned digit two
 
@@ -18905,9 +18905,9 @@ id: "u218b"
 title: "U+218B Turned digit three"
 parent: "block-number-forms"
 tags: ["symbol"]
+description: "U+218B, Turned digit three. Symbol of the Number Forms block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+218B, Turned digit three. Symbol of the Number Forms block: its bytes, its HTML and its relatives."
 -->
 # Turned digit three
 
@@ -18954,9 +18954,9 @@ id: "u2190"
 title: "U+2190 Leftwards arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+2190, Leftwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2190, Leftwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow
 
@@ -18975,9 +18975,9 @@ id: "u2191"
 title: "U+2191 Upwards arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+2191, Upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2191, Upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow
 
@@ -18996,9 +18996,9 @@ id: "u2192"
 title: "U+2192 Rightwards arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+2192, Rightwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2192, Rightwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow
 
@@ -19017,9 +19017,9 @@ id: "u2193"
 title: "U+2193 Downwards arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+2193, Downwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2193, Downwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow
 
@@ -19038,9 +19038,9 @@ id: "u2194"
 title: "U+2194 Left right arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+2194, Left right arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2194, Left right arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right arrow
 
@@ -19059,9 +19059,9 @@ id: "u2195"
 title: "U+2195 Up down arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+2195, Up down arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2195, Up down arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Up down arrow
 
@@ -19080,9 +19080,9 @@ id: "u2196"
 title: "U+2196 North west arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+2196, North west arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2196, North west arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North west arrow
 
@@ -19101,9 +19101,9 @@ id: "u2197"
 title: "U+2197 North east arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+2197, North east arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2197, North east arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North east arrow
 
@@ -19122,9 +19122,9 @@ id: "u2198"
 title: "U+2198 South east arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+2198, South east arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2198, South east arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # South east arrow
 
@@ -19143,9 +19143,9 @@ id: "u2199"
 title: "U+2199 South west arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+2199, South west arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2199, South west arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # South west arrow
 
@@ -19164,9 +19164,9 @@ id: "u219a"
 title: "U+219A Leftwards arrow with stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+219A, Leftwards arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219A, Leftwards arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with stroke
 
@@ -19186,9 +19186,9 @@ id: "u219b"
 title: "U+219B Rightwards arrow with stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+219B, Rightwards arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219B, Rightwards arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with stroke
 
@@ -19208,9 +19208,9 @@ id: "u219c"
 title: "U+219C Leftwards wave arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+219C, Leftwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219C, Leftwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards wave arrow
 
@@ -19229,9 +19229,9 @@ id: "u219d"
 title: "U+219D Rightwards wave arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+219D, Rightwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219D, Rightwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards wave arrow
 
@@ -19250,9 +19250,9 @@ id: "u219e"
 title: "U+219E Leftwards two headed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+219E, Leftwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219E, Leftwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards two headed arrow
 
@@ -19271,9 +19271,9 @@ id: "u219f"
 title: "U+219F Upwards two headed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+219F, Upwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+219F, Upwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards two headed arrow
 
@@ -19292,9 +19292,9 @@ id: "u21a0"
 title: "U+21A0 Rightwards two headed arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21A0, Rightwards two headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A0, Rightwards two headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards two headed arrow
 
@@ -19313,9 +19313,9 @@ id: "u21a1"
 title: "U+21A1 Downwards two headed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A1, Downwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A1, Downwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards two headed arrow
 
@@ -19334,9 +19334,9 @@ id: "u21a2"
 title: "U+21A2 Leftwards arrow with tail"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A2, Leftwards arrow with tail. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A2, Leftwards arrow with tail. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with tail
 
@@ -19355,9 +19355,9 @@ id: "u21a3"
 title: "U+21A3 Rightwards arrow with tail"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21A3, Rightwards arrow with tail. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A3, Rightwards arrow with tail. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with tail
 
@@ -19376,9 +19376,9 @@ id: "u21a4"
 title: "U+21A4 Leftwards arrow from bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A4, Leftwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A4, Leftwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow from bar
 
@@ -19397,9 +19397,9 @@ id: "u21a5"
 title: "U+21A5 Upwards arrow from bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A5, Upwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A5, Upwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow from bar
 
@@ -19418,9 +19418,9 @@ id: "u21a6"
 title: "U+21A6 Rightwards arrow from bar"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21A6, Rightwards arrow from bar. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A6, Rightwards arrow from bar. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow from bar
 
@@ -19439,9 +19439,9 @@ id: "u21a7"
 title: "U+21A7 Downwards arrow from bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A7, Downwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A7, Downwards arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow from bar
 
@@ -19460,9 +19460,9 @@ id: "u21a8"
 title: "U+21A8 Up down arrow with base"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A8, Up down arrow with base. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A8, Up down arrow with base. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Up down arrow with base
 
@@ -19481,9 +19481,9 @@ id: "u21a9"
 title: "U+21A9 Leftwards arrow with hook"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21A9, Leftwards arrow with hook. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21A9, Leftwards arrow with hook. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with hook
 
@@ -19502,9 +19502,9 @@ id: "u21aa"
 title: "U+21AA Rightwards arrow with hook"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21AA, Rightwards arrow with hook. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AA, Rightwards arrow with hook. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with hook
 
@@ -19523,9 +19523,9 @@ id: "u21ab"
 title: "U+21AB Leftwards arrow with loop"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21AB, Leftwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AB, Leftwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with loop
 
@@ -19544,9 +19544,9 @@ id: "u21ac"
 title: "U+21AC Rightwards arrow with loop"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21AC, Rightwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AC, Rightwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with loop
 
@@ -19565,9 +19565,9 @@ id: "u21ad"
 title: "U+21AD Left right wave arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21AD, Left right wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AD, Left right wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right wave arrow
 
@@ -19586,9 +19586,9 @@ id: "u21ae"
 title: "U+21AE Left right arrow with stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21AE, Left right arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AE, Left right arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right arrow with stroke
 
@@ -19608,9 +19608,9 @@ id: "u21af"
 title: "U+21AF Downwards zigzag arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21AF, Downwards zigzag arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21AF, Downwards zigzag arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards zigzag arrow
 
@@ -19629,9 +19629,9 @@ id: "u21b0"
 title: "U+21B0 Upwards arrow with tip leftwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B0, Upwards arrow with tip leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B0, Upwards arrow with tip leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow with tip leftwards
 
@@ -19650,9 +19650,9 @@ id: "u21b1"
 title: "U+21B1 Upwards arrow with tip rightwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B1, Upwards arrow with tip rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B1, Upwards arrow with tip rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow with tip rightwards
 
@@ -19671,9 +19671,9 @@ id: "u21b2"
 title: "U+21B2 Downwards arrow with tip leftwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B2, Downwards arrow with tip leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B2, Downwards arrow with tip leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow with tip leftwards
 
@@ -19692,9 +19692,9 @@ id: "u21b3"
 title: "U+21B3 Downwards arrow with tip rightwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B3, Downwards arrow with tip rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B3, Downwards arrow with tip rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow with tip rightwards
 
@@ -19713,9 +19713,9 @@ id: "u21b4"
 title: "U+21B4 Rightwards arrow with corner downwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B4, Rightwards arrow with corner downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B4, Rightwards arrow with corner downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with corner downwards
 
@@ -19734,9 +19734,9 @@ id: "u21b5"
 title: "U+21B5 Downwards arrow with corner leftwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B5, Downwards arrow with corner leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B5, Downwards arrow with corner leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow with corner leftwards
 
@@ -19755,9 +19755,9 @@ id: "u21b6"
 title: "U+21B6 Anticlockwise top semicircle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B6, Anticlockwise top semicircle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B6, Anticlockwise top semicircle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Anticlockwise top semicircle arrow
 
@@ -19776,9 +19776,9 @@ id: "u21b7"
 title: "U+21B7 Clockwise top semicircle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B7, Clockwise top semicircle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B7, Clockwise top semicircle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Clockwise top semicircle arrow
 
@@ -19797,9 +19797,9 @@ id: "u21b8"
 title: "U+21B8 North west arrow to long bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B8, North west arrow to long bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B8, North west arrow to long bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North west arrow to long bar
 
@@ -19818,9 +19818,9 @@ id: "u21b9"
 title: "U+21B9 Leftwards arrow to bar over rightwards arrow to bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21B9, Leftwards arrow to bar over rightwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21B9, Leftwards arrow to bar over rightwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow to bar over rightwards arrow to bar
 
@@ -19839,9 +19839,9 @@ id: "u21ba"
 title: "U+21BA Anticlockwise open circle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BA, Anticlockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BA, Anticlockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Anticlockwise open circle arrow
 
@@ -19860,9 +19860,9 @@ id: "u21bb"
 title: "U+21BB Clockwise open circle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BB, Clockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BB, Clockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Clockwise open circle arrow
 
@@ -19881,9 +19881,9 @@ id: "u21bc"
 title: "U+21BC Leftwards harpoon with barb upwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BC, Leftwards harpoon with barb upwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BC, Leftwards harpoon with barb upwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards harpoon with barb upwards
 
@@ -19902,9 +19902,9 @@ id: "u21bd"
 title: "U+21BD Leftwards harpoon with barb downwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BD, Leftwards harpoon with barb downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BD, Leftwards harpoon with barb downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards harpoon with barb downwards
 
@@ -19923,9 +19923,9 @@ id: "u21be"
 title: "U+21BE Upwards harpoon with barb rightwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BE, Upwards harpoon with barb rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BE, Upwards harpoon with barb rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards harpoon with barb rightwards
 
@@ -19944,9 +19944,9 @@ id: "u21bf"
 title: "U+21BF Upwards harpoon with barb leftwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21BF, Upwards harpoon with barb leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21BF, Upwards harpoon with barb leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards harpoon with barb leftwards
 
@@ -19965,9 +19965,9 @@ id: "u21c0"
 title: "U+21C0 Rightwards harpoon with barb upwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C0, Rightwards harpoon with barb upwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C0, Rightwards harpoon with barb upwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards harpoon with barb upwards
 
@@ -19986,9 +19986,9 @@ id: "u21c1"
 title: "U+21C1 Rightwards harpoon with barb downwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C1, Rightwards harpoon with barb downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C1, Rightwards harpoon with barb downwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards harpoon with barb downwards
 
@@ -20007,9 +20007,9 @@ id: "u21c2"
 title: "U+21C2 Downwards harpoon with barb rightwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C2, Downwards harpoon with barb rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C2, Downwards harpoon with barb rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards harpoon with barb rightwards
 
@@ -20028,9 +20028,9 @@ id: "u21c3"
 title: "U+21C3 Downwards harpoon with barb leftwards"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C3, Downwards harpoon with barb leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C3, Downwards harpoon with barb leftwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards harpoon with barb leftwards
 
@@ -20049,9 +20049,9 @@ id: "u21c4"
 title: "U+21C4 Rightwards arrow over leftwards arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C4, Rightwards arrow over leftwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C4, Rightwards arrow over leftwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow over leftwards arrow
 
@@ -20070,9 +20070,9 @@ id: "u21c5"
 title: "U+21C5 Upwards arrow leftwards of downwards arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C5, Upwards arrow leftwards of downwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C5, Upwards arrow leftwards of downwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow leftwards of downwards arrow
 
@@ -20091,9 +20091,9 @@ id: "u21c6"
 title: "U+21C6 Leftwards arrow over rightwards arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C6, Leftwards arrow over rightwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C6, Leftwards arrow over rightwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow over rightwards arrow
 
@@ -20112,9 +20112,9 @@ id: "u21c7"
 title: "U+21C7 Leftwards paired arrows"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C7, Leftwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C7, Leftwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards paired arrows
 
@@ -20133,9 +20133,9 @@ id: "u21c8"
 title: "U+21C8 Upwards paired arrows"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C8, Upwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C8, Upwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards paired arrows
 
@@ -20154,9 +20154,9 @@ id: "u21c9"
 title: "U+21C9 Rightwards paired arrows"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21C9, Rightwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21C9, Rightwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards paired arrows
 
@@ -20175,9 +20175,9 @@ id: "u21ca"
 title: "U+21CA Downwards paired arrows"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21CA, Downwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CA, Downwards paired arrows. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards paired arrows
 
@@ -20196,9 +20196,9 @@ id: "u21cb"
 title: "U+21CB Leftwards harpoon over rightwards harpoon"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21CB, Leftwards harpoon over rightwards harpoon. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CB, Leftwards harpoon over rightwards harpoon. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards harpoon over rightwards harpoon
 
@@ -20217,9 +20217,9 @@ id: "u21cc"
 title: "U+21CC Rightwards harpoon over leftwards harpoon"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21CC, Rightwards harpoon over leftwards harpoon. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CC, Rightwards harpoon over leftwards harpoon. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards harpoon over leftwards harpoon
 
@@ -20238,9 +20238,9 @@ id: "u21cd"
 title: "U+21CD Leftwards double arrow with stroke"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21CD, Leftwards double arrow with stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CD, Leftwards double arrow with stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards double arrow with stroke
 
@@ -20260,9 +20260,9 @@ id: "u21ce"
 title: "U+21CE Left right double arrow with stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21CE, Left right double arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CE, Left right double arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right double arrow with stroke
 
@@ -20282,9 +20282,9 @@ id: "u21cf"
 title: "U+21CF Rightwards double arrow with stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21CF, Rightwards double arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21CF, Rightwards double arrow with stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards double arrow with stroke
 
@@ -20304,9 +20304,9 @@ id: "u21d0"
 title: "U+21D0 Leftwards double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D0, Leftwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D0, Leftwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards double arrow
 
@@ -20325,9 +20325,9 @@ id: "u21d1"
 title: "U+21D1 Upwards double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D1, Upwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D1, Upwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards double arrow
 
@@ -20346,9 +20346,9 @@ id: "u21d2"
 title: "U+21D2 Rightwards double arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21D2, Rightwards double arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D2, Rightwards double arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards double arrow
 
@@ -20367,9 +20367,9 @@ id: "u21d3"
 title: "U+21D3 Downwards double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D3, Downwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D3, Downwards double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards double arrow
 
@@ -20388,9 +20388,9 @@ id: "u21d4"
 title: "U+21D4 Left right double arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21D4, Left right double arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D4, Left right double arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right double arrow
 
@@ -20409,9 +20409,9 @@ id: "u21d5"
 title: "U+21D5 Up down double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D5, Up down double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D5, Up down double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Up down double arrow
 
@@ -20430,9 +20430,9 @@ id: "u21d6"
 title: "U+21D6 North west double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D6, North west double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D6, North west double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North west double arrow
 
@@ -20451,9 +20451,9 @@ id: "u21d7"
 title: "U+21D7 North east double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D7, North east double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D7, North east double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North east double arrow
 
@@ -20472,9 +20472,9 @@ id: "u21d8"
 title: "U+21D8 South east double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D8, South east double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D8, South east double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # South east double arrow
 
@@ -20493,9 +20493,9 @@ id: "u21d9"
 title: "U+21D9 South west double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21D9, South west double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21D9, South west double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # South west double arrow
 
@@ -20514,9 +20514,9 @@ id: "u21da"
 title: "U+21DA Leftwards triple arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DA, Leftwards triple arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DA, Leftwards triple arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards triple arrow
 
@@ -20535,9 +20535,9 @@ id: "u21db"
 title: "U+21DB Rightwards triple arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DB, Rightwards triple arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DB, Rightwards triple arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards triple arrow
 
@@ -20556,9 +20556,9 @@ id: "u21dc"
 title: "U+21DC Leftwards squiggle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DC, Leftwards squiggle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DC, Leftwards squiggle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards squiggle arrow
 
@@ -20577,9 +20577,9 @@ id: "u21dd"
 title: "U+21DD Rightwards squiggle arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DD, Rightwards squiggle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DD, Rightwards squiggle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards squiggle arrow
 
@@ -20598,9 +20598,9 @@ id: "u21de"
 title: "U+21DE Upwards arrow with double stroke"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DE, Upwards arrow with double stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DE, Upwards arrow with double stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards arrow with double stroke
 
@@ -20619,9 +20619,9 @@ id: "u21df"
 title: "U+21DF Downwards arrow with double stroke"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21DF, Downwards arrow with double stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21DF, Downwards arrow with double stroke. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow with double stroke
 
@@ -20640,9 +20640,9 @@ id: "u21e0"
 title: "U+21E0 Leftwards dashed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E0, Leftwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E0, Leftwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards dashed arrow
 
@@ -20661,9 +20661,9 @@ id: "u21e1"
 title: "U+21E1 Upwards dashed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E1, Upwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E1, Upwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards dashed arrow
 
@@ -20682,9 +20682,9 @@ id: "u21e2"
 title: "U+21E2 Rightwards dashed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E2, Rightwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E2, Rightwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards dashed arrow
 
@@ -20703,9 +20703,9 @@ id: "u21e3"
 title: "U+21E3 Downwards dashed arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E3, Downwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E3, Downwards dashed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards dashed arrow
 
@@ -20724,9 +20724,9 @@ id: "u21e4"
 title: "U+21E4 Leftwards arrow to bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E4, Leftwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E4, Leftwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow to bar
 
@@ -20745,9 +20745,9 @@ id: "u21e5"
 title: "U+21E5 Rightwards arrow to bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E5, Rightwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E5, Rightwards arrow to bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow to bar
 
@@ -20766,9 +20766,9 @@ id: "u21e6"
 title: "U+21E6 Leftwards white arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E6, Leftwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E6, Leftwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards white arrow
 
@@ -20787,9 +20787,9 @@ id: "u21e7"
 title: "U+21E7 Upwards white arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E7, Upwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E7, Upwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white arrow
 
@@ -20808,9 +20808,9 @@ id: "u21e8"
 title: "U+21E8 Rightwards white arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E8, Rightwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E8, Rightwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards white arrow
 
@@ -20829,9 +20829,9 @@ id: "u21e9"
 title: "U+21E9 Downwards white arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21E9, Downwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21E9, Downwards white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards white arrow
 
@@ -20850,9 +20850,9 @@ id: "u21ea"
 title: "U+21EA Upwards white arrow from bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21EA, Upwards white arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21EA, Upwards white arrow from bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white arrow from bar
 
@@ -20871,9 +20871,9 @@ id: "u21eb"
 title: "U+21EB Upwards white arrow on pedestal"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21EB, Upwards white arrow on pedestal. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21EB, Upwards white arrow on pedestal. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white arrow on pedestal
 
@@ -20892,9 +20892,9 @@ id: "u21ec"
 title: "U+21EC Upwards white arrow on pedestal with horizontal bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21EC, Upwards white arrow on pedestal with horizontal bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21EC, Upwards white arrow on pedestal with horizontal bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white arrow on pedestal with horizontal bar
 
@@ -20913,9 +20913,9 @@ id: "u21ed"
 title: "U+21ED Upwards white arrow on pedestal with vertical bar"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21ED, Upwards white arrow on pedestal with vertical bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21ED, Upwards white arrow on pedestal with vertical bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white arrow on pedestal with vertical bar
 
@@ -20934,9 +20934,9 @@ id: "u21ee"
 title: "U+21EE Upwards white double arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21EE, Upwards white double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21EE, Upwards white double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white double arrow
 
@@ -20955,9 +20955,9 @@ id: "u21ef"
 title: "U+21EF Upwards white double arrow on pedestal"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21EF, Upwards white double arrow on pedestal. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21EF, Upwards white double arrow on pedestal. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Upwards white double arrow on pedestal
 
@@ -20976,9 +20976,9 @@ id: "u21f0"
 title: "U+21F0 Rightwards white arrow from wall"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21F0, Rightwards white arrow from wall. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F0, Rightwards white arrow from wall. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards white arrow from wall
 
@@ -20997,9 +20997,9 @@ id: "u21f1"
 title: "U+21F1 North west arrow to corner"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21F1, North west arrow to corner. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F1, North west arrow to corner. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # North west arrow to corner
 
@@ -21018,9 +21018,9 @@ id: "u21f2"
 title: "U+21F2 South east arrow to corner"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21F2, South east arrow to corner. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F2, South east arrow to corner. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # South east arrow to corner
 
@@ -21039,9 +21039,9 @@ id: "u21f3"
 title: "U+21F3 Up down white arrow"
 parent: "block-arrows"
 tags: ["symbol"]
+description: "U+21F3, Up down white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F3, Up down white arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Up down white arrow
 
@@ -21060,9 +21060,9 @@ id: "u21f4"
 title: "U+21F4 Right arrow with small circle"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F4, Right arrow with small circle. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F4, Right arrow with small circle. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Right arrow with small circle
 
@@ -21081,9 +21081,9 @@ id: "u21f5"
 title: "U+21F5 Downwards arrow leftwards of upwards arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F5, Downwards arrow leftwards of upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F5, Downwards arrow leftwards of upwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Downwards arrow leftwards of upwards arrow
 
@@ -21102,9 +21102,9 @@ id: "u21f6"
 title: "U+21F6 Three rightwards arrows"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F6, Three rightwards arrows. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F6, Three rightwards arrows. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Three rightwards arrows
 
@@ -21123,9 +21123,9 @@ id: "u21f7"
 title: "U+21F7 Leftwards arrow with vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F7, Leftwards arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F7, Leftwards arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with vertical stroke
 
@@ -21144,9 +21144,9 @@ id: "u21f8"
 title: "U+21F8 Rightwards arrow with vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F8, Rightwards arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F8, Rightwards arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with vertical stroke
 
@@ -21165,9 +21165,9 @@ id: "u21f9"
 title: "U+21F9 Left right arrow with vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21F9, Left right arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21F9, Left right arrow with vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right arrow with vertical stroke
 
@@ -21186,9 +21186,9 @@ id: "u21fa"
 title: "U+21FA Leftwards arrow with double vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FA, Leftwards arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FA, Leftwards arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards arrow with double vertical stroke
 
@@ -21207,9 +21207,9 @@ id: "u21fb"
 title: "U+21FB Rightwards arrow with double vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FB, Rightwards arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FB, Rightwards arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards arrow with double vertical stroke
 
@@ -21228,9 +21228,9 @@ id: "u21fc"
 title: "U+21FC Left right arrow with double vertical stroke"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FC, Left right arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FC, Left right arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right arrow with double vertical stroke
 
@@ -21249,9 +21249,9 @@ id: "u21fd"
 title: "U+21FD Leftwards open-headed arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FD, Leftwards open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FD, Leftwards open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Leftwards open-headed arrow
 
@@ -21270,9 +21270,9 @@ id: "u21fe"
 title: "U+21FE Rightwards open-headed arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FE, Rightwards open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FE, Rightwards open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Rightwards open-headed arrow
 
@@ -21291,9 +21291,9 @@ id: "u21ff"
 title: "U+21FF Left right open-headed arrow"
 parent: "block-arrows"
 tags: ["math"]
+description: "U+21FF, Left right open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+21FF, Left right open-headed arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
 -->
 # Left right open-headed arrow
 
@@ -21327,9 +21327,9 @@ id: "u2200"
 title: "U+2200 For all"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2200, For all. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2200, For all. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # For all
 
@@ -21348,9 +21348,9 @@ id: "u2201"
 title: "U+2201 Complement"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2201, Complement. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2201, Complement. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Complement
 
@@ -21369,9 +21369,9 @@ id: "u2202"
 title: "U+2202 Partial differential"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2202, Partial differential. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2202, Partial differential. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Partial differential
 
@@ -21390,9 +21390,9 @@ id: "u2203"
 title: "U+2203 There exists"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2203, There exists. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2203, There exists. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # There exists
 
@@ -21411,9 +21411,9 @@ id: "u2204"
 title: "U+2204 There does not exist"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2204, There does not exist. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2204, There does not exist. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # There does not exist
 
@@ -21433,9 +21433,9 @@ id: "u2205"
 title: "U+2205 Empty set"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2205, Empty set. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2205, Empty set. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Empty set
 
@@ -21454,9 +21454,9 @@ id: "u2206"
 title: "U+2206 Increment"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2206, Increment. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2206, Increment. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Increment
 
@@ -21475,9 +21475,9 @@ id: "u2207"
 title: "U+2207 Nabla"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2207, Nabla. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2207, Nabla. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Nabla
 
@@ -21496,9 +21496,9 @@ id: "u2208"
 title: "U+2208 Element of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2208, Element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2208, Element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of
 
@@ -21517,9 +21517,9 @@ id: "u2209"
 title: "U+2209 Not an element of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2209, Not an element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2209, Not an element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not an element of
 
@@ -21539,9 +21539,9 @@ id: "u220a"
 title: "U+220A Small element of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220A, Small element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220A, Small element of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small element of
 
@@ -21560,9 +21560,9 @@ id: "u220b"
 title: "U+220B Contains as member"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220B, Contains as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220B, Contains as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains as member
 
@@ -21581,9 +21581,9 @@ id: "u220c"
 title: "U+220C Does not contain as member"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220C, Does not contain as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220C, Does not contain as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not contain as member
 
@@ -21603,9 +21603,9 @@ id: "u220d"
 title: "U+220D Small contains as member"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220D, Small contains as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220D, Small contains as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small contains as member
 
@@ -21624,9 +21624,9 @@ id: "u220e"
 title: "U+220E End of proof"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220E, End of proof. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220E, End of proof. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # End of proof
 
@@ -21645,9 +21645,9 @@ id: "u220f"
 title: "U+220F N-ary product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+220F, N-ary product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+220F, N-ary product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary product
 
@@ -21666,9 +21666,9 @@ id: "u2210"
 title: "U+2210 N-ary coproduct"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2210, N-ary coproduct. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2210, N-ary coproduct. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary coproduct
 
@@ -21687,9 +21687,9 @@ id: "u2211"
 title: "U+2211 N-ary summation"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2211, N-ary summation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2211, N-ary summation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary summation
 
@@ -21708,9 +21708,9 @@ id: "u2212"
 title: "U+2212 Minus sign"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2212, Minus sign. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2212, Minus sign. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Minus sign
 
@@ -21729,9 +21729,9 @@ id: "u2213"
 title: "U+2213 Minus-or-plus sign"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2213, Minus-or-plus sign. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2213, Minus-or-plus sign. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Minus-or-plus sign
 
@@ -21750,9 +21750,9 @@ id: "u2214"
 title: "U+2214 Dot plus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2214, Dot plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2214, Dot plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Dot plus
 
@@ -21771,9 +21771,9 @@ id: "u2215"
 title: "U+2215 Division slash"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2215, Division slash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2215, Division slash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Division slash
 
@@ -21792,9 +21792,9 @@ id: "u2216"
 title: "U+2216 Set minus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2216, Set minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2216, Set minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Set minus
 
@@ -21813,9 +21813,9 @@ id: "u2217"
 title: "U+2217 Asterisk operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2217, Asterisk operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2217, Asterisk operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Asterisk operator
 
@@ -21834,9 +21834,9 @@ id: "u2218"
 title: "U+2218 Ring operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2218, Ring operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2218, Ring operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Ring operator
 
@@ -21855,9 +21855,9 @@ id: "u2219"
 title: "U+2219 Bullet operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2219, Bullet operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2219, Bullet operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Bullet operator
 
@@ -21876,9 +21876,9 @@ id: "u221a"
 title: "U+221A Square root"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221A, Square root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221A, Square root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square root
 
@@ -21897,9 +21897,9 @@ id: "u221b"
 title: "U+221B Cube root"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221B, Cube root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221B, Cube root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Cube root
 
@@ -21918,9 +21918,9 @@ id: "u221c"
 title: "U+221C Fourth root"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221C, Fourth root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221C, Fourth root. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Fourth root
 
@@ -21939,9 +21939,9 @@ id: "u221d"
 title: "U+221D Proportional to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221D, Proportional to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221D, Proportional to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Proportional to
 
@@ -21960,9 +21960,9 @@ id: "u221e"
 title: "U+221E Infinity"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221E, Infinity. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221E, Infinity. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Infinity
 
@@ -21981,9 +21981,9 @@ id: "u221f"
 title: "U+221F Right angle"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+221F, Right angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+221F, Right angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right angle
 
@@ -22002,9 +22002,9 @@ id: "u2220"
 title: "U+2220 Angle"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2220, Angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2220, Angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Angle
 
@@ -22023,9 +22023,9 @@ id: "u2221"
 title: "U+2221 Measured angle"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2221, Measured angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2221, Measured angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Measured angle
 
@@ -22044,9 +22044,9 @@ id: "u2222"
 title: "U+2222 Spherical angle"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2222, Spherical angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2222, Spherical angle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Spherical angle
 
@@ -22065,9 +22065,9 @@ id: "u2223"
 title: "U+2223 Divides"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2223, Divides. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2223, Divides. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Divides
 
@@ -22086,9 +22086,9 @@ id: "u2224"
 title: "U+2224 Does not divide"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2224, Does not divide. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2224, Does not divide. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not divide
 
@@ -22108,9 +22108,9 @@ id: "u2225"
 title: "U+2225 Parallel to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2225, Parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2225, Parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Parallel to
 
@@ -22129,9 +22129,9 @@ id: "u2226"
 title: "U+2226 Not parallel to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2226, Not parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2226, Not parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not parallel to
 
@@ -22151,9 +22151,9 @@ id: "u2227"
 title: "U+2227 Logical and"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2227, Logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2227, Logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Logical and
 
@@ -22172,9 +22172,9 @@ id: "u2228"
 title: "U+2228 Logical or"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2228, Logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2228, Logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Logical or
 
@@ -22193,9 +22193,9 @@ id: "u2229"
 title: "U+2229 Intersection"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2229, Intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2229, Intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Intersection
 
@@ -22214,9 +22214,9 @@ id: "u222a"
 title: "U+222A Union"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222A, Union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222A, Union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Union
 
@@ -22235,9 +22235,9 @@ id: "u222b"
 title: "U+222B Integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222B, Integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222B, Integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Integral
 
@@ -22256,9 +22256,9 @@ id: "u222c"
 title: "U+222C Double integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222C, Double integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222C, Double integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double integral
 
@@ -22279,9 +22279,9 @@ id: "u222d"
 title: "U+222D Triple integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222D, Triple integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222D, Triple integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Triple integral
 
@@ -22303,9 +22303,9 @@ id: "u222e"
 title: "U+222E Contour integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222E, Contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222E, Contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contour integral
 
@@ -22324,9 +22324,9 @@ id: "u222f"
 title: "U+222F Surface integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+222F, Surface integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+222F, Surface integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Surface integral
 
@@ -22347,9 +22347,9 @@ id: "u2230"
 title: "U+2230 Volume integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2230, Volume integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2230, Volume integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Volume integral
 
@@ -22371,9 +22371,9 @@ id: "u2231"
 title: "U+2231 Clockwise integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2231, Clockwise integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2231, Clockwise integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Clockwise integral
 
@@ -22392,9 +22392,9 @@ id: "u2232"
 title: "U+2232 Clockwise contour integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2232, Clockwise contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2232, Clockwise contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Clockwise contour integral
 
@@ -22413,9 +22413,9 @@ id: "u2233"
 title: "U+2233 Anticlockwise contour integral"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2233, Anticlockwise contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2233, Anticlockwise contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Anticlockwise contour integral
 
@@ -22434,9 +22434,9 @@ id: "u2234"
 title: "U+2234 Therefore"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2234, Therefore. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2234, Therefore. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Therefore
 
@@ -22455,9 +22455,9 @@ id: "u2235"
 title: "U+2235 Because"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2235, Because. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2235, Because. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Because
 
@@ -22476,9 +22476,9 @@ id: "u2236"
 title: "U+2236 Ratio"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2236, Ratio. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2236, Ratio. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Ratio
 
@@ -22497,9 +22497,9 @@ id: "u2237"
 title: "U+2237 Proportion"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2237, Proportion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2237, Proportion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Proportion
 
@@ -22518,9 +22518,9 @@ id: "u2238"
 title: "U+2238 Dot minus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2238, Dot minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2238, Dot minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Dot minus
 
@@ -22539,9 +22539,9 @@ id: "u2239"
 title: "U+2239 Excess"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2239, Excess. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2239, Excess. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Excess
 
@@ -22560,9 +22560,9 @@ id: "u223a"
 title: "U+223A Geometric proportion"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223A, Geometric proportion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223A, Geometric proportion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Geometric proportion
 
@@ -22581,9 +22581,9 @@ id: "u223b"
 title: "U+223B Homothetic"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223B, Homothetic. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223B, Homothetic. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Homothetic
 
@@ -22602,9 +22602,9 @@ id: "u223c"
 title: "U+223C Tilde operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223C, Tilde operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223C, Tilde operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Tilde operator
 
@@ -22623,9 +22623,9 @@ id: "u223d"
 title: "U+223D Reversed tilde"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223D, Reversed tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223D, Reversed tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Reversed tilde
 
@@ -22644,9 +22644,9 @@ id: "u223e"
 title: "U+223E Inverted lazy s"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223E, Inverted lazy s. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223E, Inverted lazy s. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Inverted lazy s
 
@@ -22665,9 +22665,9 @@ id: "u223f"
 title: "U+223F Sine wave"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+223F, Sine wave. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+223F, Sine wave. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Sine wave
 
@@ -22686,9 +22686,9 @@ id: "u2240"
 title: "U+2240 Wreath product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2240, Wreath product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2240, Wreath product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Wreath product
 
@@ -22707,9 +22707,9 @@ id: "u2241"
 title: "U+2241 Not tilde"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2241, Not tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2241, Not tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not tilde
 
@@ -22729,9 +22729,9 @@ id: "u2242"
 title: "U+2242 Minus tilde"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2242, Minus tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2242, Minus tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Minus tilde
 
@@ -22750,9 +22750,9 @@ id: "u2243"
 title: "U+2243 Asymptotically equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2243, Asymptotically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2243, Asymptotically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Asymptotically equal to
 
@@ -22771,9 +22771,9 @@ id: "u2244"
 title: "U+2244 Not asymptotically equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2244, Not asymptotically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2244, Not asymptotically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not asymptotically equal to
 
@@ -22793,9 +22793,9 @@ id: "u2245"
 title: "U+2245 Approximately equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2245, Approximately equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2245, Approximately equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Approximately equal to
 
@@ -22814,9 +22814,9 @@ id: "u2246"
 title: "U+2246 Approximately but not actually equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2246, Approximately but not actually equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2246, Approximately but not actually equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Approximately but not actually equal to
 
@@ -22835,9 +22835,9 @@ id: "u2247"
 title: "U+2247 Neither approximately nor actually equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2247, Neither approximately nor actually equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2247, Neither approximately nor actually equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither approximately nor actually equal to
 
@@ -22857,9 +22857,9 @@ id: "u2248"
 title: "U+2248 Almost equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2248, Almost equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2248, Almost equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Almost equal to
 
@@ -22878,9 +22878,9 @@ id: "u2249"
 title: "U+2249 Not almost equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2249, Not almost equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2249, Not almost equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not almost equal to
 
@@ -22900,9 +22900,9 @@ id: "u224a"
 title: "U+224A Almost equal or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224A, Almost equal or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224A, Almost equal or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Almost equal or equal to
 
@@ -22921,9 +22921,9 @@ id: "u224b"
 title: "U+224B Triple tilde"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224B, Triple tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224B, Triple tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Triple tilde
 
@@ -22942,9 +22942,9 @@ id: "u224c"
 title: "U+224C All equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224C, All equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224C, All equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # All equal to
 
@@ -22963,9 +22963,9 @@ id: "u224d"
 title: "U+224D Equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224D, Equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224D, Equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equivalent to
 
@@ -22984,9 +22984,9 @@ id: "u224e"
 title: "U+224E Geometrically equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224E, Geometrically equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224E, Geometrically equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Geometrically equivalent to
 
@@ -23005,9 +23005,9 @@ id: "u224f"
 title: "U+224F Difference between"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+224F, Difference between. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+224F, Difference between. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Difference between
 
@@ -23026,9 +23026,9 @@ id: "u2250"
 title: "U+2250 Approaches the limit"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2250, Approaches the limit. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2250, Approaches the limit. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Approaches the limit
 
@@ -23047,9 +23047,9 @@ id: "u2251"
 title: "U+2251 Geometrically equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2251, Geometrically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2251, Geometrically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Geometrically equal to
 
@@ -23068,9 +23068,9 @@ id: "u2252"
 title: "U+2252 Approximately equal to or the image of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2252, Approximately equal to or the image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2252, Approximately equal to or the image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Approximately equal to or the image of
 
@@ -23089,9 +23089,9 @@ id: "u2253"
 title: "U+2253 Image of or approximately equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2253, Image of or approximately equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2253, Image of or approximately equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Image of or approximately equal to
 
@@ -23110,9 +23110,9 @@ id: "u2254"
 title: "U+2254 Colon equals"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2254, Colon equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2254, Colon equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Colon equals
 
@@ -23131,9 +23131,9 @@ id: "u2255"
 title: "U+2255 Equals colon"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2255, Equals colon. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2255, Equals colon. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equals colon
 
@@ -23152,9 +23152,9 @@ id: "u2256"
 title: "U+2256 Ring in equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2256, Ring in equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2256, Ring in equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Ring in equal to
 
@@ -23173,9 +23173,9 @@ id: "u2257"
 title: "U+2257 Ring equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2257, Ring equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2257, Ring equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Ring equal to
 
@@ -23194,9 +23194,9 @@ id: "u2258"
 title: "U+2258 Corresponds to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2258, Corresponds to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2258, Corresponds to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Corresponds to
 
@@ -23215,9 +23215,9 @@ id: "u2259"
 title: "U+2259 Estimates"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2259, Estimates. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2259, Estimates. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Estimates
 
@@ -23236,9 +23236,9 @@ id: "u225a"
 title: "U+225A Equiangular to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225A, Equiangular to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225A, Equiangular to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equiangular to
 
@@ -23257,9 +23257,9 @@ id: "u225b"
 title: "U+225B Star equals"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225B, Star equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225B, Star equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Star equals
 
@@ -23278,9 +23278,9 @@ id: "u225c"
 title: "U+225C Delta equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225C, Delta equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225C, Delta equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Delta equal to
 
@@ -23299,9 +23299,9 @@ id: "u225d"
 title: "U+225D Equal to by definition"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225D, Equal to by definition. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225D, Equal to by definition. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal to by definition
 
@@ -23320,9 +23320,9 @@ id: "u225e"
 title: "U+225E Measured by"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225E, Measured by. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225E, Measured by. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Measured by
 
@@ -23341,9 +23341,9 @@ id: "u225f"
 title: "U+225F Questioned equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+225F, Questioned equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+225F, Questioned equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Questioned equal to
 
@@ -23362,9 +23362,9 @@ id: "u2260"
 title: "U+2260 Not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2260, Not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2260, Not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not equal to
 
@@ -23384,9 +23384,9 @@ id: "u2261"
 title: "U+2261 Identical to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2261, Identical to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2261, Identical to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Identical to
 
@@ -23405,9 +23405,9 @@ id: "u2262"
 title: "U+2262 Not identical to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2262, Not identical to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2262, Not identical to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not identical to
 
@@ -23427,9 +23427,9 @@ id: "u2263"
 title: "U+2263 Strictly equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2263, Strictly equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2263, Strictly equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Strictly equivalent to
 
@@ -23448,9 +23448,9 @@ id: "u2264"
 title: "U+2264 Less-than or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2264, Less-than or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2264, Less-than or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than or equal to
 
@@ -23469,9 +23469,9 @@ id: "u2265"
 title: "U+2265 Greater-than or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2265, Greater-than or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2265, Greater-than or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than or equal to
 
@@ -23490,9 +23490,9 @@ id: "u2266"
 title: "U+2266 Less-than over equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2266, Less-than over equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2266, Less-than over equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than over equal to
 
@@ -23511,9 +23511,9 @@ id: "u2267"
 title: "U+2267 Greater-than over equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2267, Greater-than over equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2267, Greater-than over equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than over equal to
 
@@ -23532,9 +23532,9 @@ id: "u2268"
 title: "U+2268 Less-than but not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2268, Less-than but not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2268, Less-than but not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than but not equal to
 
@@ -23553,9 +23553,9 @@ id: "u2269"
 title: "U+2269 Greater-than but not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2269, Greater-than but not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2269, Greater-than but not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than but not equal to
 
@@ -23574,9 +23574,9 @@ id: "u226a"
 title: "U+226A Much less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226A, Much less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226A, Much less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Much less-than
 
@@ -23595,9 +23595,9 @@ id: "u226b"
 title: "U+226B Much greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226B, Much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226B, Much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Much greater-than
 
@@ -23616,9 +23616,9 @@ id: "u226c"
 title: "U+226C Between"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226C, Between. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226C, Between. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Between
 
@@ -23637,9 +23637,9 @@ id: "u226d"
 title: "U+226D Not equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226D, Not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226D, Not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not equivalent to
 
@@ -23659,9 +23659,9 @@ id: "u226e"
 title: "U+226E Not less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226E, Not less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226E, Not less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not less-than
 
@@ -23681,9 +23681,9 @@ id: "u226f"
 title: "U+226F Not greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+226F, Not greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+226F, Not greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not greater-than
 
@@ -23703,9 +23703,9 @@ id: "u2270"
 title: "U+2270 Neither less-than nor equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2270, Neither less-than nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2270, Neither less-than nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither less-than nor equal to
 
@@ -23725,9 +23725,9 @@ id: "u2271"
 title: "U+2271 Neither greater-than nor equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2271, Neither greater-than nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2271, Neither greater-than nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither greater-than nor equal to
 
@@ -23747,9 +23747,9 @@ id: "u2272"
 title: "U+2272 Less-than or equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2272, Less-than or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2272, Less-than or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than or equivalent to
 
@@ -23768,9 +23768,9 @@ id: "u2273"
 title: "U+2273 Greater-than or equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2273, Greater-than or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2273, Greater-than or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than or equivalent to
 
@@ -23789,9 +23789,9 @@ id: "u2274"
 title: "U+2274 Neither less-than nor equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2274, Neither less-than nor equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2274, Neither less-than nor equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither less-than nor equivalent to
 
@@ -23811,9 +23811,9 @@ id: "u2275"
 title: "U+2275 Neither greater-than nor equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2275, Neither greater-than nor equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2275, Neither greater-than nor equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither greater-than nor equivalent to
 
@@ -23833,9 +23833,9 @@ id: "u2276"
 title: "U+2276 Less-than or greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2276, Less-than or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2276, Less-than or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than or greater-than
 
@@ -23854,9 +23854,9 @@ id: "u2277"
 title: "U+2277 Greater-than or less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2277, Greater-than or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2277, Greater-than or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than or less-than
 
@@ -23875,9 +23875,9 @@ id: "u2278"
 title: "U+2278 Neither less-than nor greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2278, Neither less-than nor greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2278, Neither less-than nor greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither less-than nor greater-than
 
@@ -23897,9 +23897,9 @@ id: "u2279"
 title: "U+2279 Neither greater-than nor less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2279, Neither greater-than nor less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2279, Neither greater-than nor less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither greater-than nor less-than
 
@@ -23919,9 +23919,9 @@ id: "u227a"
 title: "U+227A Precedes"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227A, Precedes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227A, Precedes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Precedes
 
@@ -23940,9 +23940,9 @@ id: "u227b"
 title: "U+227B Succeeds"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227B, Succeeds. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227B, Succeeds. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Succeeds
 
@@ -23961,9 +23961,9 @@ id: "u227c"
 title: "U+227C Precedes or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227C, Precedes or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227C, Precedes or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Precedes or equal to
 
@@ -23982,9 +23982,9 @@ id: "u227d"
 title: "U+227D Succeeds or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227D, Succeeds or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227D, Succeeds or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Succeeds or equal to
 
@@ -24003,9 +24003,9 @@ id: "u227e"
 title: "U+227E Precedes or equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227E, Precedes or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227E, Precedes or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Precedes or equivalent to
 
@@ -24024,9 +24024,9 @@ id: "u227f"
 title: "U+227F Succeeds or equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+227F, Succeeds or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+227F, Succeeds or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Succeeds or equivalent to
 
@@ -24045,9 +24045,9 @@ id: "u2280"
 title: "U+2280 Does not precede"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2280, Does not precede. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2280, Does not precede. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not precede
 
@@ -24067,9 +24067,9 @@ id: "u2281"
 title: "U+2281 Does not succeed"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2281, Does not succeed. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2281, Does not succeed. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not succeed
 
@@ -24089,9 +24089,9 @@ id: "u2282"
 title: "U+2282 Subset of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2282, Subset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2282, Subset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Subset of
 
@@ -24110,9 +24110,9 @@ id: "u2283"
 title: "U+2283 Superset of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2283, Superset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2283, Superset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Superset of
 
@@ -24131,9 +24131,9 @@ id: "u2284"
 title: "U+2284 Not a subset of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2284, Not a subset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2284, Not a subset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not a subset of
 
@@ -24153,9 +24153,9 @@ id: "u2285"
 title: "U+2285 Not a superset of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2285, Not a superset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2285, Not a superset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not a superset of
 
@@ -24175,9 +24175,9 @@ id: "u2286"
 title: "U+2286 Subset of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2286, Subset of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2286, Subset of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Subset of or equal to
 
@@ -24196,9 +24196,9 @@ id: "u2287"
 title: "U+2287 Superset of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2287, Superset of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2287, Superset of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Superset of or equal to
 
@@ -24217,9 +24217,9 @@ id: "u2288"
 title: "U+2288 Neither a subset of nor equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2288, Neither a subset of nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2288, Neither a subset of nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither a subset of nor equal to
 
@@ -24239,9 +24239,9 @@ id: "u2289"
 title: "U+2289 Neither a superset of nor equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2289, Neither a superset of nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2289, Neither a superset of nor equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Neither a superset of nor equal to
 
@@ -24261,9 +24261,9 @@ id: "u228a"
 title: "U+228A Subset of with not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228A, Subset of with not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228A, Subset of with not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Subset of with not equal to
 
@@ -24282,9 +24282,9 @@ id: "u228b"
 title: "U+228B Superset of with not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228B, Superset of with not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228B, Superset of with not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Superset of with not equal to
 
@@ -24303,9 +24303,9 @@ id: "u228c"
 title: "U+228C Multiset"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228C, Multiset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228C, Multiset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Multiset
 
@@ -24324,9 +24324,9 @@ id: "u228d"
 title: "U+228D Multiset multiplication"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228D, Multiset multiplication. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228D, Multiset multiplication. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Multiset multiplication
 
@@ -24345,9 +24345,9 @@ id: "u228e"
 title: "U+228E Multiset union"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228E, Multiset union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228E, Multiset union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Multiset union
 
@@ -24366,9 +24366,9 @@ id: "u228f"
 title: "U+228F Square image of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+228F, Square image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+228F, Square image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square image of
 
@@ -24387,9 +24387,9 @@ id: "u2290"
 title: "U+2290 Square original of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2290, Square original of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2290, Square original of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square original of
 
@@ -24408,9 +24408,9 @@ id: "u2291"
 title: "U+2291 Square image of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2291, Square image of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2291, Square image of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square image of or equal to
 
@@ -24429,9 +24429,9 @@ id: "u2292"
 title: "U+2292 Square original of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2292, Square original of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2292, Square original of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square original of or equal to
 
@@ -24450,9 +24450,9 @@ id: "u2293"
 title: "U+2293 Square cap"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2293, Square cap. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2293, Square cap. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square cap
 
@@ -24471,9 +24471,9 @@ id: "u2294"
 title: "U+2294 Square cup"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2294, Square cup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2294, Square cup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square cup
 
@@ -24492,9 +24492,9 @@ id: "u2295"
 title: "U+2295 Circled plus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2295, Circled plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2295, Circled plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled plus
 
@@ -24513,9 +24513,9 @@ id: "u2296"
 title: "U+2296 Circled minus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2296, Circled minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2296, Circled minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled minus
 
@@ -24534,9 +24534,9 @@ id: "u2297"
 title: "U+2297 Circled times"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2297, Circled times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2297, Circled times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled times
 
@@ -24555,9 +24555,9 @@ id: "u2298"
 title: "U+2298 Circled division slash"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2298, Circled division slash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2298, Circled division slash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled division slash
 
@@ -24576,9 +24576,9 @@ id: "u2299"
 title: "U+2299 Circled dot operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+2299, Circled dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2299, Circled dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled dot operator
 
@@ -24597,9 +24597,9 @@ id: "u229a"
 title: "U+229A Circled ring operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229A, Circled ring operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229A, Circled ring operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled ring operator
 
@@ -24618,9 +24618,9 @@ id: "u229b"
 title: "U+229B Circled asterisk operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229B, Circled asterisk operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229B, Circled asterisk operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled asterisk operator
 
@@ -24639,9 +24639,9 @@ id: "u229c"
 title: "U+229C Circled equals"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229C, Circled equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229C, Circled equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled equals
 
@@ -24660,9 +24660,9 @@ id: "u229d"
 title: "U+229D Circled dash"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229D, Circled dash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229D, Circled dash. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Circled dash
 
@@ -24681,9 +24681,9 @@ id: "u229e"
 title: "U+229E Squared plus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229E, Squared plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229E, Squared plus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Squared plus
 
@@ -24702,9 +24702,9 @@ id: "u229f"
 title: "U+229F Squared minus"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+229F, Squared minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+229F, Squared minus. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Squared minus
 
@@ -24723,9 +24723,9 @@ id: "u22a0"
 title: "U+22A0 Squared times"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A0, Squared times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A0, Squared times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Squared times
 
@@ -24744,9 +24744,9 @@ id: "u22a1"
 title: "U+22A1 Squared dot operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A1, Squared dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A1, Squared dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Squared dot operator
 
@@ -24765,9 +24765,9 @@ id: "u22a2"
 title: "U+22A2 Right tack"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A2, Right tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A2, Right tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right tack
 
@@ -24786,9 +24786,9 @@ id: "u22a3"
 title: "U+22A3 Left tack"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A3, Left tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A3, Left tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Left tack
 
@@ -24807,9 +24807,9 @@ id: "u22a4"
 title: "U+22A4 Down tack"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A4, Down tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A4, Down tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Down tack
 
@@ -24828,9 +24828,9 @@ id: "u22a5"
 title: "U+22A5 Up tack"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A5, Up tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A5, Up tack. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Up tack
 
@@ -24849,9 +24849,9 @@ id: "u22a6"
 title: "U+22A6 Assertion"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A6, Assertion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A6, Assertion. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Assertion
 
@@ -24870,9 +24870,9 @@ id: "u22a7"
 title: "U+22A7 Models"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A7, Models. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A7, Models. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Models
 
@@ -24891,9 +24891,9 @@ id: "u22a8"
 title: "U+22A8 True"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A8, True. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A8, True. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # True
 
@@ -24912,9 +24912,9 @@ id: "u22a9"
 title: "U+22A9 Forces"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22A9, Forces. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22A9, Forces. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Forces
 
@@ -24933,9 +24933,9 @@ id: "u22aa"
 title: "U+22AA Triple vertical bar right turnstile"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AA, Triple vertical bar right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AA, Triple vertical bar right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Triple vertical bar right turnstile
 
@@ -24954,9 +24954,9 @@ id: "u22ab"
 title: "U+22AB Double vertical bar double right turnstile"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AB, Double vertical bar double right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AB, Double vertical bar double right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double vertical bar double right turnstile
 
@@ -24975,9 +24975,9 @@ id: "u22ac"
 title: "U+22AC Does not prove"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AC, Does not prove. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AC, Does not prove. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not prove
 
@@ -24997,9 +24997,9 @@ id: "u22ad"
 title: "U+22AD Not true"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AD, Not true. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AD, Not true. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not true
 
@@ -25019,9 +25019,9 @@ id: "u22ae"
 title: "U+22AE Does not force"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AE, Does not force. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AE, Does not force. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not force
 
@@ -25041,9 +25041,9 @@ id: "u22af"
 title: "U+22AF Negated double vertical bar double right turnstile"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22AF, Negated double vertical bar double right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22AF, Negated double vertical bar double right turnstile. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Negated double vertical bar double right turnstile
 
@@ -25063,9 +25063,9 @@ id: "u22b0"
 title: "U+22B0 Precedes under relation"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B0, Precedes under relation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B0, Precedes under relation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Precedes under relation
 
@@ -25084,9 +25084,9 @@ id: "u22b1"
 title: "U+22B1 Succeeds under relation"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B1, Succeeds under relation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B1, Succeeds under relation. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Succeeds under relation
 
@@ -25105,9 +25105,9 @@ id: "u22b2"
 title: "U+22B2 Normal subgroup of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B2, Normal subgroup of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B2, Normal subgroup of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Normal subgroup of
 
@@ -25126,9 +25126,9 @@ id: "u22b3"
 title: "U+22B3 Contains as normal subgroup"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B3, Contains as normal subgroup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B3, Contains as normal subgroup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains as normal subgroup
 
@@ -25147,9 +25147,9 @@ id: "u22b4"
 title: "U+22B4 Normal subgroup of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B4, Normal subgroup of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B4, Normal subgroup of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Normal subgroup of or equal to
 
@@ -25168,9 +25168,9 @@ id: "u22b5"
 title: "U+22B5 Contains as normal subgroup or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B5, Contains as normal subgroup or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B5, Contains as normal subgroup or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains as normal subgroup or equal to
 
@@ -25189,9 +25189,9 @@ id: "u22b6"
 title: "U+22B6 Original of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B6, Original of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B6, Original of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Original of
 
@@ -25210,9 +25210,9 @@ id: "u22b7"
 title: "U+22B7 Image of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B7, Image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B7, Image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Image of
 
@@ -25231,9 +25231,9 @@ id: "u22b8"
 title: "U+22B8 Multimap"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B8, Multimap. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B8, Multimap. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Multimap
 
@@ -25252,9 +25252,9 @@ id: "u22b9"
 title: "U+22B9 Hermitian conjugate matrix"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22B9, Hermitian conjugate matrix. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22B9, Hermitian conjugate matrix. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Hermitian conjugate matrix
 
@@ -25273,9 +25273,9 @@ id: "u22ba"
 title: "U+22BA Intercalate"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BA, Intercalate. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BA, Intercalate. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Intercalate
 
@@ -25294,9 +25294,9 @@ id: "u22bb"
 title: "U+22BB Xor"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BB, Xor. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BB, Xor. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Xor
 
@@ -25315,9 +25315,9 @@ id: "u22bc"
 title: "U+22BC Nand"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BC, Nand. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BC, Nand. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Nand
 
@@ -25336,9 +25336,9 @@ id: "u22bd"
 title: "U+22BD Nor"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BD, Nor. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BD, Nor. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Nor
 
@@ -25357,9 +25357,9 @@ id: "u22be"
 title: "U+22BE Right angle with arc"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BE, Right angle with arc. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BE, Right angle with arc. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right angle with arc
 
@@ -25378,9 +25378,9 @@ id: "u22bf"
 title: "U+22BF Right triangle"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22BF, Right triangle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22BF, Right triangle. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right triangle
 
@@ -25399,9 +25399,9 @@ id: "u22c0"
 title: "U+22C0 N-ary logical and"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C0, N-ary logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C0, N-ary logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary logical and
 
@@ -25420,9 +25420,9 @@ id: "u22c1"
 title: "U+22C1 N-ary logical or"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C1, N-ary logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C1, N-ary logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary logical or
 
@@ -25441,9 +25441,9 @@ id: "u22c2"
 title: "U+22C2 N-ary intersection"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C2, N-ary intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C2, N-ary intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary intersection
 
@@ -25462,9 +25462,9 @@ id: "u22c3"
 title: "U+22C3 N-ary union"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C3, N-ary union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C3, N-ary union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # N-ary union
 
@@ -25483,9 +25483,9 @@ id: "u22c4"
 title: "U+22C4 Diamond operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C4, Diamond operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C4, Diamond operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Diamond operator
 
@@ -25504,9 +25504,9 @@ id: "u22c5"
 title: "U+22C5 Dot operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C5, Dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C5, Dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Dot operator
 
@@ -25525,9 +25525,9 @@ id: "u22c6"
 title: "U+22C6 Star operator"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C6, Star operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C6, Star operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Star operator
 
@@ -25546,9 +25546,9 @@ id: "u22c7"
 title: "U+22C7 Division times"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C7, Division times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C7, Division times. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Division times
 
@@ -25567,9 +25567,9 @@ id: "u22c8"
 title: "U+22C8 Bowtie"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C8, Bowtie. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C8, Bowtie. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Bowtie
 
@@ -25588,9 +25588,9 @@ id: "u22c9"
 title: "U+22C9 Left normal factor semidirect product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22C9, Left normal factor semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22C9, Left normal factor semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Left normal factor semidirect product
 
@@ -25609,9 +25609,9 @@ id: "u22ca"
 title: "U+22CA Right normal factor semidirect product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CA, Right normal factor semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CA, Right normal factor semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right normal factor semidirect product
 
@@ -25630,9 +25630,9 @@ id: "u22cb"
 title: "U+22CB Left semidirect product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CB, Left semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CB, Left semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Left semidirect product
 
@@ -25651,9 +25651,9 @@ id: "u22cc"
 title: "U+22CC Right semidirect product"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CC, Right semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CC, Right semidirect product. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Right semidirect product
 
@@ -25672,9 +25672,9 @@ id: "u22cd"
 title: "U+22CD Reversed tilde equals"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CD, Reversed tilde equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CD, Reversed tilde equals. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Reversed tilde equals
 
@@ -25693,9 +25693,9 @@ id: "u22ce"
 title: "U+22CE Curly logical or"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CE, Curly logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CE, Curly logical or. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Curly logical or
 
@@ -25714,9 +25714,9 @@ id: "u22cf"
 title: "U+22CF Curly logical and"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22CF, Curly logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22CF, Curly logical and. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Curly logical and
 
@@ -25735,9 +25735,9 @@ id: "u22d0"
 title: "U+22D0 Double subset"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D0, Double subset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D0, Double subset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double subset
 
@@ -25756,9 +25756,9 @@ id: "u22d1"
 title: "U+22D1 Double superset"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D1, Double superset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D1, Double superset. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double superset
 
@@ -25777,9 +25777,9 @@ id: "u22d2"
 title: "U+22D2 Double intersection"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D2, Double intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D2, Double intersection. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double intersection
 
@@ -25798,9 +25798,9 @@ id: "u22d3"
 title: "U+22D3 Double union"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D3, Double union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D3, Double union. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Double union
 
@@ -25819,9 +25819,9 @@ id: "u22d4"
 title: "U+22D4 Pitchfork"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D4, Pitchfork. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D4, Pitchfork. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Pitchfork
 
@@ -25840,9 +25840,9 @@ id: "u22d5"
 title: "U+22D5 Equal and parallel to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D5, Equal and parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D5, Equal and parallel to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal and parallel to
 
@@ -25861,9 +25861,9 @@ id: "u22d6"
 title: "U+22D6 Less-than with dot"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D6, Less-than with dot. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D6, Less-than with dot. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than with dot
 
@@ -25882,9 +25882,9 @@ id: "u22d7"
 title: "U+22D7 Greater-than with dot"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D7, Greater-than with dot. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D7, Greater-than with dot. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than with dot
 
@@ -25903,9 +25903,9 @@ id: "u22d8"
 title: "U+22D8 Very much less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D8, Very much less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D8, Very much less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Very much less-than
 
@@ -25924,9 +25924,9 @@ id: "u22d9"
 title: "U+22D9 Very much greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22D9, Very much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22D9, Very much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Very much greater-than
 
@@ -25945,9 +25945,9 @@ id: "u22da"
 title: "U+22DA Less-than equal to or greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DA, Less-than equal to or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DA, Less-than equal to or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than equal to or greater-than
 
@@ -25966,9 +25966,9 @@ id: "u22db"
 title: "U+22DB Greater-than equal to or less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DB, Greater-than equal to or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DB, Greater-than equal to or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than equal to or less-than
 
@@ -25987,9 +25987,9 @@ id: "u22dc"
 title: "U+22DC Equal to or less-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DC, Equal to or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DC, Equal to or less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal to or less-than
 
@@ -26008,9 +26008,9 @@ id: "u22dd"
 title: "U+22DD Equal to or greater-than"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DD, Equal to or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DD, Equal to or greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal to or greater-than
 
@@ -26029,9 +26029,9 @@ id: "u22de"
 title: "U+22DE Equal to or precedes"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DE, Equal to or precedes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DE, Equal to or precedes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal to or precedes
 
@@ -26050,9 +26050,9 @@ id: "u22df"
 title: "U+22DF Equal to or succeeds"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22DF, Equal to or succeeds. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22DF, Equal to or succeeds. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Equal to or succeeds
 
@@ -26071,9 +26071,9 @@ id: "u22e0"
 title: "U+22E0 Does not precede or equal"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E0, Does not precede or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E0, Does not precede or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not precede or equal
 
@@ -26093,9 +26093,9 @@ id: "u22e1"
 title: "U+22E1 Does not succeed or equal"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E1, Does not succeed or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E1, Does not succeed or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not succeed or equal
 
@@ -26115,9 +26115,9 @@ id: "u22e2"
 title: "U+22E2 Not square image of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E2, Not square image of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E2, Not square image of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not square image of or equal to
 
@@ -26137,9 +26137,9 @@ id: "u22e3"
 title: "U+22E3 Not square original of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E3, Not square original of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E3, Not square original of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not square original of or equal to
 
@@ -26159,9 +26159,9 @@ id: "u22e4"
 title: "U+22E4 Square image of or not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E4, Square image of or not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E4, Square image of or not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square image of or not equal to
 
@@ -26180,9 +26180,9 @@ id: "u22e5"
 title: "U+22E5 Square original of or not equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E5, Square original of or not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E5, Square original of or not equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Square original of or not equal to
 
@@ -26201,9 +26201,9 @@ id: "u22e6"
 title: "U+22E6 Less-than but not equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E6, Less-than but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E6, Less-than but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Less-than but not equivalent to
 
@@ -26222,9 +26222,9 @@ id: "u22e7"
 title: "U+22E7 Greater-than but not equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E7, Greater-than but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E7, Greater-than but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Greater-than but not equivalent to
 
@@ -26243,9 +26243,9 @@ id: "u22e8"
 title: "U+22E8 Precedes but not equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E8, Precedes but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E8, Precedes but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Precedes but not equivalent to
 
@@ -26264,9 +26264,9 @@ id: "u22e9"
 title: "U+22E9 Succeeds but not equivalent to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22E9, Succeeds but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22E9, Succeeds but not equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Succeeds but not equivalent to
 
@@ -26285,9 +26285,9 @@ id: "u22ea"
 title: "U+22EA Not normal subgroup of"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22EA, Not normal subgroup of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22EA, Not normal subgroup of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not normal subgroup of
 
@@ -26307,9 +26307,9 @@ id: "u22eb"
 title: "U+22EB Does not contain as normal subgroup"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22EB, Does not contain as normal subgroup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22EB, Does not contain as normal subgroup. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not contain as normal subgroup
 
@@ -26329,9 +26329,9 @@ id: "u22ec"
 title: "U+22EC Not normal subgroup of or equal to"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22EC, Not normal subgroup of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22EC, Not normal subgroup of or equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Not normal subgroup of or equal to
 
@@ -26351,9 +26351,9 @@ id: "u22ed"
 title: "U+22ED Does not contain as normal subgroup or equal"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22ED, Does not contain as normal subgroup or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22ED, Does not contain as normal subgroup or equal. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Does not contain as normal subgroup or equal
 
@@ -26373,9 +26373,9 @@ id: "u22ee"
 title: "U+22EE Vertical ellipsis"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22EE, Vertical ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22EE, Vertical ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Vertical ellipsis
 
@@ -26394,9 +26394,9 @@ id: "u22ef"
 title: "U+22EF Midline horizontal ellipsis"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22EF, Midline horizontal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22EF, Midline horizontal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Midline horizontal ellipsis
 
@@ -26415,9 +26415,9 @@ id: "u22f0"
 title: "U+22F0 Up right diagonal ellipsis"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F0, Up right diagonal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F0, Up right diagonal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Up right diagonal ellipsis
 
@@ -26436,9 +26436,9 @@ id: "u22f1"
 title: "U+22F1 Down right diagonal ellipsis"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F1, Down right diagonal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F1, Down right diagonal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Down right diagonal ellipsis
 
@@ -26457,9 +26457,9 @@ id: "u22f2"
 title: "U+22F2 Element of with long horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F2, Element of with long horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F2, Element of with long horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with long horizontal stroke
 
@@ -26478,9 +26478,9 @@ id: "u22f3"
 title: "U+22F3 Element of with vertical bar at end of horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F3, Element of with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F3, Element of with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with vertical bar at end of horizontal stroke
 
@@ -26499,9 +26499,9 @@ id: "u22f4"
 title: "U+22F4 Small element of with vertical bar at end of horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F4, Small element of with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F4, Small element of with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small element of with vertical bar at end of horizontal stroke
 
@@ -26520,9 +26520,9 @@ id: "u22f5"
 title: "U+22F5 Element of with dot above"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F5, Element of with dot above. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F5, Element of with dot above. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with dot above
 
@@ -26541,9 +26541,9 @@ id: "u22f6"
 title: "U+22F6 Element of with overbar"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F6, Element of with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F6, Element of with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with overbar
 
@@ -26562,9 +26562,9 @@ id: "u22f7"
 title: "U+22F7 Small element of with overbar"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F7, Small element of with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F7, Small element of with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small element of with overbar
 
@@ -26583,9 +26583,9 @@ id: "u22f8"
 title: "U+22F8 Element of with underbar"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F8, Element of with underbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F8, Element of with underbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with underbar
 
@@ -26604,9 +26604,9 @@ id: "u22f9"
 title: "U+22F9 Element of with two horizontal strokes"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22F9, Element of with two horizontal strokes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22F9, Element of with two horizontal strokes. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Element of with two horizontal strokes
 
@@ -26625,9 +26625,9 @@ id: "u22fa"
 title: "U+22FA Contains with long horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FA, Contains with long horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FA, Contains with long horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains with long horizontal stroke
 
@@ -26646,9 +26646,9 @@ id: "u22fb"
 title: "U+22FB Contains with vertical bar at end of horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FB, Contains with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FB, Contains with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains with vertical bar at end of horizontal stroke
 
@@ -26667,9 +26667,9 @@ id: "u22fc"
 title: "U+22FC Small contains with vertical bar at end of horizontal stroke"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FC, Small contains with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FC, Small contains with vertical bar at end of horizontal stroke. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small contains with vertical bar at end of horizontal stroke
 
@@ -26688,9 +26688,9 @@ id: "u22fd"
 title: "U+22FD Contains with overbar"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FD, Contains with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FD, Contains with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Contains with overbar
 
@@ -26709,9 +26709,9 @@ id: "u22fe"
 title: "U+22FE Small contains with overbar"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FE, Small contains with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FE, Small contains with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Small contains with overbar
 
@@ -26730,9 +26730,9 @@ id: "u22ff"
 title: "U+22FF Z notation bag membership"
 parent: "block-mathematical-operators"
 tags: ["math"]
+description: "U+22FF, Z notation bag membership. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+22FF, Z notation bag membership. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
 -->
 # Z notation bag membership
 
@@ -26766,9 +26766,9 @@ id: "u2500"
 title: "U+2500 Box drawings light horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2500, Box drawings light horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2500, Box drawings light horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light horizontal
 
@@ -26787,9 +26787,9 @@ id: "u2501"
 title: "U+2501 Box drawings heavy horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2501, Box drawings heavy horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2501, Box drawings heavy horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy horizontal
 
@@ -26808,9 +26808,9 @@ id: "u2502"
 title: "U+2502 Box drawings light vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2502, Box drawings light vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2502, Box drawings light vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light vertical
 
@@ -26829,9 +26829,9 @@ id: "u2503"
 title: "U+2503 Box drawings heavy vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2503, Box drawings heavy vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2503, Box drawings heavy vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy vertical
 
@@ -26850,9 +26850,9 @@ id: "u2504"
 title: "U+2504 Box drawings light triple dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2504, Box drawings light triple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2504, Box drawings light triple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light triple dash horizontal
 
@@ -26871,9 +26871,9 @@ id: "u2505"
 title: "U+2505 Box drawings heavy triple dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2505, Box drawings heavy triple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2505, Box drawings heavy triple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy triple dash horizontal
 
@@ -26892,9 +26892,9 @@ id: "u2506"
 title: "U+2506 Box drawings light triple dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2506, Box drawings light triple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2506, Box drawings light triple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light triple dash vertical
 
@@ -26913,9 +26913,9 @@ id: "u2507"
 title: "U+2507 Box drawings heavy triple dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2507, Box drawings heavy triple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2507, Box drawings heavy triple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy triple dash vertical
 
@@ -26934,9 +26934,9 @@ id: "u2508"
 title: "U+2508 Box drawings light quadruple dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2508, Box drawings light quadruple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2508, Box drawings light quadruple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light quadruple dash horizontal
 
@@ -26955,9 +26955,9 @@ id: "u2509"
 title: "U+2509 Box drawings heavy quadruple dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2509, Box drawings heavy quadruple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2509, Box drawings heavy quadruple dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy quadruple dash horizontal
 
@@ -26976,9 +26976,9 @@ id: "u250a"
 title: "U+250A Box drawings light quadruple dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250A, Box drawings light quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250A, Box drawings light quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light quadruple dash vertical
 
@@ -26997,9 +26997,9 @@ id: "u250b"
 title: "U+250B Box drawings heavy quadruple dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250B, Box drawings heavy quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250B, Box drawings heavy quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy quadruple dash vertical
 
@@ -27018,9 +27018,9 @@ id: "u250c"
 title: "U+250C Box drawings light down and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250C, Box drawings light down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250C, Box drawings light down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light down and right
 
@@ -27039,9 +27039,9 @@ id: "u250d"
 title: "U+250D Box drawings down light and right heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250D, Box drawings down light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250D, Box drawings down light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and right heavy
 
@@ -27060,9 +27060,9 @@ id: "u250e"
 title: "U+250E Box drawings down heavy and right light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250E, Box drawings down heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250E, Box drawings down heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and right light
 
@@ -27081,9 +27081,9 @@ id: "u250f"
 title: "U+250F Box drawings heavy down and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+250F, Box drawings heavy down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+250F, Box drawings heavy down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy down and right
 
@@ -27102,9 +27102,9 @@ id: "u2510"
 title: "U+2510 Box drawings light down and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2510, Box drawings light down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2510, Box drawings light down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light down and left
 
@@ -27123,9 +27123,9 @@ id: "u2511"
 title: "U+2511 Box drawings down light and left heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2511, Box drawings down light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2511, Box drawings down light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and left heavy
 
@@ -27144,9 +27144,9 @@ id: "u2512"
 title: "U+2512 Box drawings down heavy and left light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2512, Box drawings down heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2512, Box drawings down heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and left light
 
@@ -27165,9 +27165,9 @@ id: "u2513"
 title: "U+2513 Box drawings heavy down and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2513, Box drawings heavy down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2513, Box drawings heavy down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy down and left
 
@@ -27186,9 +27186,9 @@ id: "u2514"
 title: "U+2514 Box drawings light up and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2514, Box drawings light up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2514, Box drawings light up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light up and right
 
@@ -27207,9 +27207,9 @@ id: "u2515"
 title: "U+2515 Box drawings up light and right heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2515, Box drawings up light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2515, Box drawings up light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and right heavy
 
@@ -27228,9 +27228,9 @@ id: "u2516"
 title: "U+2516 Box drawings up heavy and right light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2516, Box drawings up heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2516, Box drawings up heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and right light
 
@@ -27249,9 +27249,9 @@ id: "u2517"
 title: "U+2517 Box drawings heavy up and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2517, Box drawings heavy up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2517, Box drawings heavy up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy up and right
 
@@ -27270,9 +27270,9 @@ id: "u2518"
 title: "U+2518 Box drawings light up and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2518, Box drawings light up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2518, Box drawings light up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light up and left
 
@@ -27291,9 +27291,9 @@ id: "u2519"
 title: "U+2519 Box drawings up light and left heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2519, Box drawings up light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2519, Box drawings up light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and left heavy
 
@@ -27312,9 +27312,9 @@ id: "u251a"
 title: "U+251A Box drawings up heavy and left light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251A, Box drawings up heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251A, Box drawings up heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and left light
 
@@ -27333,9 +27333,9 @@ id: "u251b"
 title: "U+251B Box drawings heavy up and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251B, Box drawings heavy up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251B, Box drawings heavy up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy up and left
 
@@ -27354,9 +27354,9 @@ id: "u251c"
 title: "U+251C Box drawings light vertical and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251C, Box drawings light vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251C, Box drawings light vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light vertical and right
 
@@ -27375,9 +27375,9 @@ id: "u251d"
 title: "U+251D Box drawings vertical light and right heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251D, Box drawings vertical light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251D, Box drawings vertical light and right heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical light and right heavy
 
@@ -27396,9 +27396,9 @@ id: "u251e"
 title: "U+251E Box drawings up heavy and right down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251E, Box drawings up heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251E, Box drawings up heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and right down light
 
@@ -27417,9 +27417,9 @@ id: "u251f"
 title: "U+251F Box drawings down heavy and right up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+251F, Box drawings down heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+251F, Box drawings down heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and right up light
 
@@ -27438,9 +27438,9 @@ id: "u2520"
 title: "U+2520 Box drawings vertical heavy and right light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2520, Box drawings vertical heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2520, Box drawings vertical heavy and right light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical heavy and right light
 
@@ -27459,9 +27459,9 @@ id: "u2521"
 title: "U+2521 Box drawings down light and right up heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2521, Box drawings down light and right up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2521, Box drawings down light and right up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and right up heavy
 
@@ -27480,9 +27480,9 @@ id: "u2522"
 title: "U+2522 Box drawings up light and right down heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2522, Box drawings up light and right down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2522, Box drawings up light and right down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and right down heavy
 
@@ -27501,9 +27501,9 @@ id: "u2523"
 title: "U+2523 Box drawings heavy vertical and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2523, Box drawings heavy vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2523, Box drawings heavy vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy vertical and right
 
@@ -27522,9 +27522,9 @@ id: "u2524"
 title: "U+2524 Box drawings light vertical and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2524, Box drawings light vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2524, Box drawings light vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light vertical and left
 
@@ -27543,9 +27543,9 @@ id: "u2525"
 title: "U+2525 Box drawings vertical light and left heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2525, Box drawings vertical light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2525, Box drawings vertical light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical light and left heavy
 
@@ -27564,9 +27564,9 @@ id: "u2526"
 title: "U+2526 Box drawings up heavy and left down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2526, Box drawings up heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2526, Box drawings up heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and left down light
 
@@ -27585,9 +27585,9 @@ id: "u2527"
 title: "U+2527 Box drawings down heavy and left up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2527, Box drawings down heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2527, Box drawings down heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and left up light
 
@@ -27606,9 +27606,9 @@ id: "u2528"
 title: "U+2528 Box drawings vertical heavy and left light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2528, Box drawings vertical heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2528, Box drawings vertical heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical heavy and left light
 
@@ -27627,9 +27627,9 @@ id: "u2529"
 title: "U+2529 Box drawings down light and left up heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2529, Box drawings down light and left up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2529, Box drawings down light and left up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and left up heavy
 
@@ -27648,9 +27648,9 @@ id: "u252a"
 title: "U+252A Box drawings up light and left down heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252A, Box drawings up light and left down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252A, Box drawings up light and left down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and left down heavy
 
@@ -27669,9 +27669,9 @@ id: "u252b"
 title: "U+252B Box drawings heavy vertical and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252B, Box drawings heavy vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252B, Box drawings heavy vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy vertical and left
 
@@ -27690,9 +27690,9 @@ id: "u252c"
 title: "U+252C Box drawings light down and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252C, Box drawings light down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252C, Box drawings light down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light down and horizontal
 
@@ -27711,9 +27711,9 @@ id: "u252d"
 title: "U+252D Box drawings left heavy and right down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252D, Box drawings left heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252D, Box drawings left heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left heavy and right down light
 
@@ -27732,9 +27732,9 @@ id: "u252e"
 title: "U+252E Box drawings right heavy and left down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252E, Box drawings right heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252E, Box drawings right heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right heavy and left down light
 
@@ -27753,9 +27753,9 @@ id: "u252f"
 title: "U+252F Box drawings down light and horizontal heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+252F, Box drawings down light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+252F, Box drawings down light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and horizontal heavy
 
@@ -27774,9 +27774,9 @@ id: "u2530"
 title: "U+2530 Box drawings down heavy and horizontal light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2530, Box drawings down heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2530, Box drawings down heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and horizontal light
 
@@ -27795,9 +27795,9 @@ id: "u2531"
 title: "U+2531 Box drawings right light and left down heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2531, Box drawings right light and left down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2531, Box drawings right light and left down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right light and left down heavy
 
@@ -27816,9 +27816,9 @@ id: "u2532"
 title: "U+2532 Box drawings left light and right down heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2532, Box drawings left light and right down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2532, Box drawings left light and right down heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left light and right down heavy
 
@@ -27837,9 +27837,9 @@ id: "u2533"
 title: "U+2533 Box drawings heavy down and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2533, Box drawings heavy down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2533, Box drawings heavy down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy down and horizontal
 
@@ -27858,9 +27858,9 @@ id: "u2534"
 title: "U+2534 Box drawings light up and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2534, Box drawings light up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2534, Box drawings light up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light up and horizontal
 
@@ -27879,9 +27879,9 @@ id: "u2535"
 title: "U+2535 Box drawings left heavy and right up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2535, Box drawings left heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2535, Box drawings left heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left heavy and right up light
 
@@ -27900,9 +27900,9 @@ id: "u2536"
 title: "U+2536 Box drawings right heavy and left up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2536, Box drawings right heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2536, Box drawings right heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right heavy and left up light
 
@@ -27921,9 +27921,9 @@ id: "u2537"
 title: "U+2537 Box drawings up light and horizontal heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2537, Box drawings up light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2537, Box drawings up light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and horizontal heavy
 
@@ -27942,9 +27942,9 @@ id: "u2538"
 title: "U+2538 Box drawings up heavy and horizontal light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2538, Box drawings up heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2538, Box drawings up heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and horizontal light
 
@@ -27963,9 +27963,9 @@ id: "u2539"
 title: "U+2539 Box drawings right light and left up heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2539, Box drawings right light and left up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2539, Box drawings right light and left up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right light and left up heavy
 
@@ -27984,9 +27984,9 @@ id: "u253a"
 title: "U+253A Box drawings left light and right up heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253A, Box drawings left light and right up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253A, Box drawings left light and right up heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left light and right up heavy
 
@@ -28005,9 +28005,9 @@ id: "u253b"
 title: "U+253B Box drawings heavy up and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253B, Box drawings heavy up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253B, Box drawings heavy up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy up and horizontal
 
@@ -28026,9 +28026,9 @@ id: "u253c"
 title: "U+253C Box drawings light vertical and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253C, Box drawings light vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253C, Box drawings light vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light vertical and horizontal
 
@@ -28047,9 +28047,9 @@ id: "u253d"
 title: "U+253D Box drawings left heavy and right vertical light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253D, Box drawings left heavy and right vertical light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253D, Box drawings left heavy and right vertical light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left heavy and right vertical light
 
@@ -28068,9 +28068,9 @@ id: "u253e"
 title: "U+253E Box drawings right heavy and left vertical light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253E, Box drawings right heavy and left vertical light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253E, Box drawings right heavy and left vertical light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right heavy and left vertical light
 
@@ -28089,9 +28089,9 @@ id: "u253f"
 title: "U+253F Box drawings vertical light and horizontal heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+253F, Box drawings vertical light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+253F, Box drawings vertical light and horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical light and horizontal heavy
 
@@ -28110,9 +28110,9 @@ id: "u2540"
 title: "U+2540 Box drawings up heavy and down horizontal light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2540, Box drawings up heavy and down horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2540, Box drawings up heavy and down horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up heavy and down horizontal light
 
@@ -28131,9 +28131,9 @@ id: "u2541"
 title: "U+2541 Box drawings down heavy and up horizontal light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2541, Box drawings down heavy and up horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2541, Box drawings down heavy and up horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down heavy and up horizontal light
 
@@ -28152,9 +28152,9 @@ id: "u2542"
 title: "U+2542 Box drawings vertical heavy and horizontal light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2542, Box drawings vertical heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2542, Box drawings vertical heavy and horizontal light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical heavy and horizontal light
 
@@ -28173,9 +28173,9 @@ id: "u2543"
 title: "U+2543 Box drawings left up heavy and right down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2543, Box drawings left up heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2543, Box drawings left up heavy and right down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left up heavy and right down light
 
@@ -28194,9 +28194,9 @@ id: "u2544"
 title: "U+2544 Box drawings right up heavy and left down light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2544, Box drawings right up heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2544, Box drawings right up heavy and left down light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right up heavy and left down light
 
@@ -28215,9 +28215,9 @@ id: "u2545"
 title: "U+2545 Box drawings left down heavy and right up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2545, Box drawings left down heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2545, Box drawings left down heavy and right up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left down heavy and right up light
 
@@ -28236,9 +28236,9 @@ id: "u2546"
 title: "U+2546 Box drawings right down heavy and left up light"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2546, Box drawings right down heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2546, Box drawings right down heavy and left up light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right down heavy and left up light
 
@@ -28257,9 +28257,9 @@ id: "u2547"
 title: "U+2547 Box drawings down light and up horizontal heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2547, Box drawings down light and up horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2547, Box drawings down light and up horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down light and up horizontal heavy
 
@@ -28278,9 +28278,9 @@ id: "u2548"
 title: "U+2548 Box drawings up light and down horizontal heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2548, Box drawings up light and down horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2548, Box drawings up light and down horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up light and down horizontal heavy
 
@@ -28299,9 +28299,9 @@ id: "u2549"
 title: "U+2549 Box drawings right light and left vertical heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2549, Box drawings right light and left vertical heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2549, Box drawings right light and left vertical heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings right light and left vertical heavy
 
@@ -28320,9 +28320,9 @@ id: "u254a"
 title: "U+254A Box drawings left light and right vertical heavy"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254A, Box drawings left light and right vertical heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254A, Box drawings left light and right vertical heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings left light and right vertical heavy
 
@@ -28341,9 +28341,9 @@ id: "u254b"
 title: "U+254B Box drawings heavy vertical and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254B, Box drawings heavy vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254B, Box drawings heavy vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy vertical and horizontal
 
@@ -28362,9 +28362,9 @@ id: "u254c"
 title: "U+254C Box drawings light double dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254C, Box drawings light double dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254C, Box drawings light double dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light double dash horizontal
 
@@ -28383,9 +28383,9 @@ id: "u254d"
 title: "U+254D Box drawings heavy double dash horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254D, Box drawings heavy double dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254D, Box drawings heavy double dash horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy double dash horizontal
 
@@ -28404,9 +28404,9 @@ id: "u254e"
 title: "U+254E Box drawings light double dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254E, Box drawings light double dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254E, Box drawings light double dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light double dash vertical
 
@@ -28425,9 +28425,9 @@ id: "u254f"
 title: "U+254F Box drawings heavy double dash vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+254F, Box drawings heavy double dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+254F, Box drawings heavy double dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy double dash vertical
 
@@ -28446,9 +28446,9 @@ id: "u2550"
 title: "U+2550 Box drawings double horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2550, Box drawings double horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2550, Box drawings double horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double horizontal
 
@@ -28467,9 +28467,9 @@ id: "u2551"
 title: "U+2551 Box drawings double vertical"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2551, Box drawings double vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2551, Box drawings double vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double vertical
 
@@ -28488,9 +28488,9 @@ id: "u2552"
 title: "U+2552 Box drawings down single and right double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2552, Box drawings down single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2552, Box drawings down single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down single and right double
 
@@ -28509,9 +28509,9 @@ id: "u2553"
 title: "U+2553 Box drawings down double and right single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2553, Box drawings down double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2553, Box drawings down double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down double and right single
 
@@ -28530,9 +28530,9 @@ id: "u2554"
 title: "U+2554 Box drawings double down and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2554, Box drawings double down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2554, Box drawings double down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double down and right
 
@@ -28551,9 +28551,9 @@ id: "u2555"
 title: "U+2555 Box drawings down single and left double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2555, Box drawings down single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2555, Box drawings down single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down single and left double
 
@@ -28572,9 +28572,9 @@ id: "u2556"
 title: "U+2556 Box drawings down double and left single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2556, Box drawings down double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2556, Box drawings down double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down double and left single
 
@@ -28593,9 +28593,9 @@ id: "u2557"
 title: "U+2557 Box drawings double down and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2557, Box drawings double down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2557, Box drawings double down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double down and left
 
@@ -28614,9 +28614,9 @@ id: "u2558"
 title: "U+2558 Box drawings up single and right double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2558, Box drawings up single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2558, Box drawings up single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up single and right double
 
@@ -28635,9 +28635,9 @@ id: "u2559"
 title: "U+2559 Box drawings up double and right single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2559, Box drawings up double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2559, Box drawings up double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up double and right single
 
@@ -28656,9 +28656,9 @@ id: "u255a"
 title: "U+255A Box drawings double up and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255A, Box drawings double up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255A, Box drawings double up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double up and right
 
@@ -28677,9 +28677,9 @@ id: "u255b"
 title: "U+255B Box drawings up single and left double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255B, Box drawings up single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255B, Box drawings up single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up single and left double
 
@@ -28698,9 +28698,9 @@ id: "u255c"
 title: "U+255C Box drawings up double and left single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255C, Box drawings up double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255C, Box drawings up double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up double and left single
 
@@ -28719,9 +28719,9 @@ id: "u255d"
 title: "U+255D Box drawings double up and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255D, Box drawings double up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255D, Box drawings double up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double up and left
 
@@ -28740,9 +28740,9 @@ id: "u255e"
 title: "U+255E Box drawings vertical single and right double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255E, Box drawings vertical single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255E, Box drawings vertical single and right double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical single and right double
 
@@ -28761,9 +28761,9 @@ id: "u255f"
 title: "U+255F Box drawings vertical double and right single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+255F, Box drawings vertical double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+255F, Box drawings vertical double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical double and right single
 
@@ -28782,9 +28782,9 @@ id: "u2560"
 title: "U+2560 Box drawings double vertical and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2560, Box drawings double vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2560, Box drawings double vertical and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double vertical and right
 
@@ -28803,9 +28803,9 @@ id: "u2561"
 title: "U+2561 Box drawings vertical single and left double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2561, Box drawings vertical single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2561, Box drawings vertical single and left double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical single and left double
 
@@ -28824,9 +28824,9 @@ id: "u2562"
 title: "U+2562 Box drawings vertical double and left single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2562, Box drawings vertical double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2562, Box drawings vertical double and left single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical double and left single
 
@@ -28845,9 +28845,9 @@ id: "u2563"
 title: "U+2563 Box drawings double vertical and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2563, Box drawings double vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2563, Box drawings double vertical and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double vertical and left
 
@@ -28866,9 +28866,9 @@ id: "u2564"
 title: "U+2564 Box drawings down single and horizontal double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2564, Box drawings down single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2564, Box drawings down single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down single and horizontal double
 
@@ -28887,9 +28887,9 @@ id: "u2565"
 title: "U+2565 Box drawings down double and horizontal single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2565, Box drawings down double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2565, Box drawings down double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings down double and horizontal single
 
@@ -28908,9 +28908,9 @@ id: "u2566"
 title: "U+2566 Box drawings double down and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2566, Box drawings double down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2566, Box drawings double down and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double down and horizontal
 
@@ -28929,9 +28929,9 @@ id: "u2567"
 title: "U+2567 Box drawings up single and horizontal double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2567, Box drawings up single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2567, Box drawings up single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up single and horizontal double
 
@@ -28950,9 +28950,9 @@ id: "u2568"
 title: "U+2568 Box drawings up double and horizontal single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2568, Box drawings up double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2568, Box drawings up double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings up double and horizontal single
 
@@ -28971,9 +28971,9 @@ id: "u2569"
 title: "U+2569 Box drawings double up and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2569, Box drawings double up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2569, Box drawings double up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double up and horizontal
 
@@ -28992,9 +28992,9 @@ id: "u256a"
 title: "U+256A Box drawings vertical single and horizontal double"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256A, Box drawings vertical single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256A, Box drawings vertical single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical single and horizontal double
 
@@ -29013,9 +29013,9 @@ id: "u256b"
 title: "U+256B Box drawings vertical double and horizontal single"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256B, Box drawings vertical double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256B, Box drawings vertical double and horizontal single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings vertical double and horizontal single
 
@@ -29034,9 +29034,9 @@ id: "u256c"
 title: "U+256C Box drawings double vertical and horizontal"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256C, Box drawings double vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256C, Box drawings double vertical and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings double vertical and horizontal
 
@@ -29055,9 +29055,9 @@ id: "u256d"
 title: "U+256D Box drawings light arc down and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256D, Box drawings light arc down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256D, Box drawings light arc down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light arc down and right
 
@@ -29076,9 +29076,9 @@ id: "u256e"
 title: "U+256E Box drawings light arc down and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256E, Box drawings light arc down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256E, Box drawings light arc down and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light arc down and left
 
@@ -29097,9 +29097,9 @@ id: "u256f"
 title: "U+256F Box drawings light arc up and left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+256F, Box drawings light arc up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+256F, Box drawings light arc up and left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light arc up and left
 
@@ -29118,9 +29118,9 @@ id: "u2570"
 title: "U+2570 Box drawings light arc up and right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2570, Box drawings light arc up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2570, Box drawings light arc up and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light arc up and right
 
@@ -29139,9 +29139,9 @@ id: "u2571"
 title: "U+2571 Box drawings light diagonal upper right to lower left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2571, Box drawings light diagonal upper right to lower left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2571, Box drawings light diagonal upper right to lower left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light diagonal upper right to lower left
 
@@ -29160,9 +29160,9 @@ id: "u2572"
 title: "U+2572 Box drawings light diagonal upper left to lower right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2572, Box drawings light diagonal upper left to lower right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2572, Box drawings light diagonal upper left to lower right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light diagonal upper left to lower right
 
@@ -29181,9 +29181,9 @@ id: "u2573"
 title: "U+2573 Box drawings light diagonal cross"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2573, Box drawings light diagonal cross. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2573, Box drawings light diagonal cross. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light diagonal cross
 
@@ -29202,9 +29202,9 @@ id: "u2574"
 title: "U+2574 Box drawings light left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2574, Box drawings light left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2574, Box drawings light left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light left
 
@@ -29223,9 +29223,9 @@ id: "u2575"
 title: "U+2575 Box drawings light up"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2575, Box drawings light up. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2575, Box drawings light up. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light up
 
@@ -29244,9 +29244,9 @@ id: "u2576"
 title: "U+2576 Box drawings light right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2576, Box drawings light right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2576, Box drawings light right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light right
 
@@ -29265,9 +29265,9 @@ id: "u2577"
 title: "U+2577 Box drawings light down"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2577, Box drawings light down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2577, Box drawings light down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light down
 
@@ -29286,9 +29286,9 @@ id: "u2578"
 title: "U+2578 Box drawings heavy left"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2578, Box drawings heavy left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2578, Box drawings heavy left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy left
 
@@ -29307,9 +29307,9 @@ id: "u2579"
 title: "U+2579 Box drawings heavy up"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+2579, Box drawings heavy up. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2579, Box drawings heavy up. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy up
 
@@ -29328,9 +29328,9 @@ id: "u257a"
 title: "U+257A Box drawings heavy right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257A, Box drawings heavy right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257A, Box drawings heavy right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy right
 
@@ -29349,9 +29349,9 @@ id: "u257b"
 title: "U+257B Box drawings heavy down"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257B, Box drawings heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257B, Box drawings heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy down
 
@@ -29370,9 +29370,9 @@ id: "u257c"
 title: "U+257C Box drawings light left and heavy right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257C, Box drawings light left and heavy right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257C, Box drawings light left and heavy right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light left and heavy right
 
@@ -29391,9 +29391,9 @@ id: "u257d"
 title: "U+257D Box drawings light up and heavy down"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257D, Box drawings light up and heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257D, Box drawings light up and heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings light up and heavy down
 
@@ -29412,9 +29412,9 @@ id: "u257e"
 title: "U+257E Box drawings heavy left and light right"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257E, Box drawings heavy left and light right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257E, Box drawings heavy left and light right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy left and light right
 
@@ -29433,9 +29433,9 @@ id: "u257f"
 title: "U+257F Box drawings heavy up and light down"
 parent: "block-box-drawing"
 tags: ["symbol"]
+description: "U+257F, Box drawings heavy up and light down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+257F, Box drawings heavy up and light down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
 -->
 # Box drawings heavy up and light down
 
@@ -29469,9 +29469,9 @@ id: "u25a0"
 title: "U+25A0 Black square"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A0, Black square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A0, Black square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black square
 
@@ -29490,9 +29490,9 @@ id: "u25a1"
 title: "U+25A1 White square"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A1, White square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A1, White square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square
 
@@ -29511,9 +29511,9 @@ id: "u25a2"
 title: "U+25A2 White square with rounded corners"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A2, White square with rounded corners. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A2, White square with rounded corners. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with rounded corners
 
@@ -29532,9 +29532,9 @@ id: "u25a3"
 title: "U+25A3 White square containing black small square"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A3, White square containing black small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A3, White square containing black small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square containing black small square
 
@@ -29553,9 +29553,9 @@ id: "u25a4"
 title: "U+25A4 Square with horizontal fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A4, Square with horizontal fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A4, Square with horizontal fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with horizontal fill
 
@@ -29574,9 +29574,9 @@ id: "u25a5"
 title: "U+25A5 Square with vertical fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A5, Square with vertical fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A5, Square with vertical fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with vertical fill
 
@@ -29595,9 +29595,9 @@ id: "u25a6"
 title: "U+25A6 Square with orthogonal crosshatch fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A6, Square with orthogonal crosshatch fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A6, Square with orthogonal crosshatch fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with orthogonal crosshatch fill
 
@@ -29616,9 +29616,9 @@ id: "u25a7"
 title: "U+25A7 Square with upper left to lower right fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A7, Square with upper left to lower right fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A7, Square with upper left to lower right fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with upper left to lower right fill
 
@@ -29637,9 +29637,9 @@ id: "u25a8"
 title: "U+25A8 Square with upper right to lower left fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A8, Square with upper right to lower left fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A8, Square with upper right to lower left fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with upper right to lower left fill
 
@@ -29658,9 +29658,9 @@ id: "u25a9"
 title: "U+25A9 Square with diagonal crosshatch fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25A9, Square with diagonal crosshatch fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25A9, Square with diagonal crosshatch fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with diagonal crosshatch fill
 
@@ -29679,9 +29679,9 @@ id: "u25aa"
 title: "U+25AA Black small square"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AA, Black small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AA, Black small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black small square
 
@@ -29700,9 +29700,9 @@ id: "u25ab"
 title: "U+25AB White small square"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AB, White small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AB, White small square. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White small square
 
@@ -29721,9 +29721,9 @@ id: "u25ac"
 title: "U+25AC Black rectangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AC, Black rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AC, Black rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black rectangle
 
@@ -29742,9 +29742,9 @@ id: "u25ad"
 title: "U+25AD White rectangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AD, White rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AD, White rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White rectangle
 
@@ -29763,9 +29763,9 @@ id: "u25ae"
 title: "U+25AE Black vertical rectangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AE, Black vertical rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AE, Black vertical rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black vertical rectangle
 
@@ -29784,9 +29784,9 @@ id: "u25af"
 title: "U+25AF White vertical rectangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25AF, White vertical rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25AF, White vertical rectangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White vertical rectangle
 
@@ -29805,9 +29805,9 @@ id: "u25b0"
 title: "U+25B0 Black parallelogram"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B0, Black parallelogram. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B0, Black parallelogram. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black parallelogram
 
@@ -29826,9 +29826,9 @@ id: "u25b1"
 title: "U+25B1 White parallelogram"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B1, White parallelogram. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B1, White parallelogram. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White parallelogram
 
@@ -29847,9 +29847,9 @@ id: "u25b2"
 title: "U+25B2 Black up-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B2, Black up-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B2, Black up-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black up-pointing triangle
 
@@ -29868,9 +29868,9 @@ id: "u25b3"
 title: "U+25B3 White up-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B3, White up-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B3, White up-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White up-pointing triangle
 
@@ -29889,9 +29889,9 @@ id: "u25b4"
 title: "U+25B4 Black up-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B4, Black up-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B4, Black up-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black up-pointing small triangle
 
@@ -29910,9 +29910,9 @@ id: "u25b5"
 title: "U+25B5 White up-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B5, White up-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B5, White up-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White up-pointing small triangle
 
@@ -29931,9 +29931,9 @@ id: "u25b6"
 title: "U+25B6 Black right-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B6, Black right-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B6, Black right-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black right-pointing triangle
 
@@ -29952,9 +29952,9 @@ id: "u25b7"
 title: "U+25B7 White right-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25B7, White right-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B7, White right-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White right-pointing triangle
 
@@ -29973,9 +29973,9 @@ id: "u25b8"
 title: "U+25B8 Black right-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B8, Black right-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B8, Black right-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black right-pointing small triangle
 
@@ -29994,9 +29994,9 @@ id: "u25b9"
 title: "U+25B9 White right-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25B9, White right-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25B9, White right-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White right-pointing small triangle
 
@@ -30015,9 +30015,9 @@ id: "u25ba"
 title: "U+25BA Black right-pointing pointer"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BA, Black right-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BA, Black right-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black right-pointing pointer
 
@@ -30036,9 +30036,9 @@ id: "u25bb"
 title: "U+25BB White right-pointing pointer"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BB, White right-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BB, White right-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White right-pointing pointer
 
@@ -30057,9 +30057,9 @@ id: "u25bc"
 title: "U+25BC Black down-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BC, Black down-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BC, Black down-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black down-pointing triangle
 
@@ -30078,9 +30078,9 @@ id: "u25bd"
 title: "U+25BD White down-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BD, White down-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BD, White down-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White down-pointing triangle
 
@@ -30099,9 +30099,9 @@ id: "u25be"
 title: "U+25BE Black down-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BE, Black down-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BE, Black down-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black down-pointing small triangle
 
@@ -30120,9 +30120,9 @@ id: "u25bf"
 title: "U+25BF White down-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25BF, White down-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25BF, White down-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White down-pointing small triangle
 
@@ -30141,9 +30141,9 @@ id: "u25c0"
 title: "U+25C0 Black left-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C0, Black left-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C0, Black left-pointing triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black left-pointing triangle
 
@@ -30162,9 +30162,9 @@ id: "u25c1"
 title: "U+25C1 White left-pointing triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25C1, White left-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C1, White left-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White left-pointing triangle
 
@@ -30183,9 +30183,9 @@ id: "u25c2"
 title: "U+25C2 Black left-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C2, Black left-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C2, Black left-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black left-pointing small triangle
 
@@ -30204,9 +30204,9 @@ id: "u25c3"
 title: "U+25C3 White left-pointing small triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C3, White left-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C3, White left-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White left-pointing small triangle
 
@@ -30225,9 +30225,9 @@ id: "u25c4"
 title: "U+25C4 Black left-pointing pointer"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C4, Black left-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C4, Black left-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black left-pointing pointer
 
@@ -30246,9 +30246,9 @@ id: "u25c5"
 title: "U+25C5 White left-pointing pointer"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C5, White left-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C5, White left-pointing pointer. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White left-pointing pointer
 
@@ -30267,9 +30267,9 @@ id: "u25c6"
 title: "U+25C6 Black diamond"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C6, Black diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C6, Black diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black diamond
 
@@ -30288,9 +30288,9 @@ id: "u25c7"
 title: "U+25C7 White diamond"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C7, White diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C7, White diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White diamond
 
@@ -30309,9 +30309,9 @@ id: "u25c8"
 title: "U+25C8 White diamond containing black small diamond"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C8, White diamond containing black small diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C8, White diamond containing black small diamond. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White diamond containing black small diamond
 
@@ -30330,9 +30330,9 @@ id: "u25c9"
 title: "U+25C9 Fisheye"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25C9, Fisheye. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25C9, Fisheye. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Fisheye
 
@@ -30351,9 +30351,9 @@ id: "u25ca"
 title: "U+25CA Lozenge"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CA, Lozenge. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CA, Lozenge. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lozenge
 
@@ -30372,9 +30372,9 @@ id: "u25cb"
 title: "U+25CB White circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CB, White circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CB, White circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White circle
 
@@ -30393,9 +30393,9 @@ id: "u25cc"
 title: "U+25CC Dotted circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CC, Dotted circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CC, Dotted circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Dotted circle
 
@@ -30414,9 +30414,9 @@ id: "u25cd"
 title: "U+25CD Circle with vertical fill"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CD, Circle with vertical fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CD, Circle with vertical fill. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with vertical fill
 
@@ -30435,9 +30435,9 @@ id: "u25ce"
 title: "U+25CE Bullseye"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CE, Bullseye. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CE, Bullseye. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Bullseye
 
@@ -30456,9 +30456,9 @@ id: "u25cf"
 title: "U+25CF Black circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25CF, Black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25CF, Black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black circle
 
@@ -30477,9 +30477,9 @@ id: "u25d0"
 title: "U+25D0 Circle with left half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D0, Circle with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D0, Circle with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with left half black
 
@@ -30498,9 +30498,9 @@ id: "u25d1"
 title: "U+25D1 Circle with right half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D1, Circle with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D1, Circle with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with right half black
 
@@ -30519,9 +30519,9 @@ id: "u25d2"
 title: "U+25D2 Circle with lower half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D2, Circle with lower half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D2, Circle with lower half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with lower half black
 
@@ -30540,9 +30540,9 @@ id: "u25d3"
 title: "U+25D3 Circle with upper half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D3, Circle with upper half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D3, Circle with upper half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with upper half black
 
@@ -30561,9 +30561,9 @@ id: "u25d4"
 title: "U+25D4 Circle with upper right quadrant black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D4, Circle with upper right quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D4, Circle with upper right quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with upper right quadrant black
 
@@ -30582,9 +30582,9 @@ id: "u25d5"
 title: "U+25D5 Circle with all but upper left quadrant black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D5, Circle with all but upper left quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D5, Circle with all but upper left quadrant black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Circle with all but upper left quadrant black
 
@@ -30603,9 +30603,9 @@ id: "u25d6"
 title: "U+25D6 Left half black circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D6, Left half black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D6, Left half black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Left half black circle
 
@@ -30624,9 +30624,9 @@ id: "u25d7"
 title: "U+25D7 Right half black circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D7, Right half black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D7, Right half black circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Right half black circle
 
@@ -30645,9 +30645,9 @@ id: "u25d8"
 title: "U+25D8 Inverse bullet"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D8, Inverse bullet. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D8, Inverse bullet. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Inverse bullet
 
@@ -30666,9 +30666,9 @@ id: "u25d9"
 title: "U+25D9 Inverse white circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25D9, Inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25D9, Inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Inverse white circle
 
@@ -30687,9 +30687,9 @@ id: "u25da"
 title: "U+25DA Upper half inverse white circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DA, Upper half inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DA, Upper half inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper half inverse white circle
 
@@ -30708,9 +30708,9 @@ id: "u25db"
 title: "U+25DB Lower half inverse white circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DB, Lower half inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DB, Lower half inverse white circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower half inverse white circle
 
@@ -30729,9 +30729,9 @@ id: "u25dc"
 title: "U+25DC Upper left quadrant circular arc"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DC, Upper left quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DC, Upper left quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper left quadrant circular arc
 
@@ -30750,9 +30750,9 @@ id: "u25dd"
 title: "U+25DD Upper right quadrant circular arc"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DD, Upper right quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DD, Upper right quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper right quadrant circular arc
 
@@ -30771,9 +30771,9 @@ id: "u25de"
 title: "U+25DE Lower right quadrant circular arc"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DE, Lower right quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DE, Lower right quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower right quadrant circular arc
 
@@ -30792,9 +30792,9 @@ id: "u25df"
 title: "U+25DF Lower left quadrant circular arc"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25DF, Lower left quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25DF, Lower left quadrant circular arc. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower left quadrant circular arc
 
@@ -30813,9 +30813,9 @@ id: "u25e0"
 title: "U+25E0 Upper half circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E0, Upper half circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E0, Upper half circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper half circle
 
@@ -30834,9 +30834,9 @@ id: "u25e1"
 title: "U+25E1 Lower half circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E1, Lower half circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E1, Lower half circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower half circle
 
@@ -30855,9 +30855,9 @@ id: "u25e2"
 title: "U+25E2 Black lower right triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E2, Black lower right triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E2, Black lower right triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black lower right triangle
 
@@ -30876,9 +30876,9 @@ id: "u25e3"
 title: "U+25E3 Black lower left triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E3, Black lower left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E3, Black lower left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black lower left triangle
 
@@ -30897,9 +30897,9 @@ id: "u25e4"
 title: "U+25E4 Black upper left triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E4, Black upper left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E4, Black upper left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black upper left triangle
 
@@ -30918,9 +30918,9 @@ id: "u25e5"
 title: "U+25E5 Black upper right triangle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E5, Black upper right triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E5, Black upper right triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black upper right triangle
 
@@ -30939,9 +30939,9 @@ id: "u25e6"
 title: "U+25E6 White bullet"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E6, White bullet. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E6, White bullet. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White bullet
 
@@ -30960,9 +30960,9 @@ id: "u25e7"
 title: "U+25E7 Square with left half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E7, Square with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E7, Square with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with left half black
 
@@ -30981,9 +30981,9 @@ id: "u25e8"
 title: "U+25E8 Square with right half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E8, Square with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E8, Square with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with right half black
 
@@ -31002,9 +31002,9 @@ id: "u25e9"
 title: "U+25E9 Square with upper left diagonal half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25E9, Square with upper left diagonal half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25E9, Square with upper left diagonal half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with upper left diagonal half black
 
@@ -31023,9 +31023,9 @@ id: "u25ea"
 title: "U+25EA Square with lower right diagonal half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25EA, Square with lower right diagonal half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25EA, Square with lower right diagonal half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Square with lower right diagonal half black
 
@@ -31044,9 +31044,9 @@ id: "u25eb"
 title: "U+25EB White square with vertical bisecting line"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25EB, White square with vertical bisecting line. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25EB, White square with vertical bisecting line. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with vertical bisecting line
 
@@ -31065,9 +31065,9 @@ id: "u25ec"
 title: "U+25EC White up-pointing triangle with dot"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25EC, White up-pointing triangle with dot. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25EC, White up-pointing triangle with dot. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White up-pointing triangle with dot
 
@@ -31086,9 +31086,9 @@ id: "u25ed"
 title: "U+25ED Up-pointing triangle with left half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25ED, Up-pointing triangle with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25ED, Up-pointing triangle with left half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Up-pointing triangle with left half black
 
@@ -31107,9 +31107,9 @@ id: "u25ee"
 title: "U+25EE Up-pointing triangle with right half black"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25EE, Up-pointing triangle with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25EE, Up-pointing triangle with right half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Up-pointing triangle with right half black
 
@@ -31128,9 +31128,9 @@ id: "u25ef"
 title: "U+25EF Large circle"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25EF, Large circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25EF, Large circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Large circle
 
@@ -31149,9 +31149,9 @@ id: "u25f0"
 title: "U+25F0 White square with upper left quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F0, White square with upper left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F0, White square with upper left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with upper left quadrant
 
@@ -31170,9 +31170,9 @@ id: "u25f1"
 title: "U+25F1 White square with lower left quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F1, White square with lower left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F1, White square with lower left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with lower left quadrant
 
@@ -31191,9 +31191,9 @@ id: "u25f2"
 title: "U+25F2 White square with lower right quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F2, White square with lower right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F2, White square with lower right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with lower right quadrant
 
@@ -31212,9 +31212,9 @@ id: "u25f3"
 title: "U+25F3 White square with upper right quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F3, White square with upper right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F3, White square with upper right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White square with upper right quadrant
 
@@ -31233,9 +31233,9 @@ id: "u25f4"
 title: "U+25F4 White circle with upper left quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F4, White circle with upper left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F4, White circle with upper left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White circle with upper left quadrant
 
@@ -31254,9 +31254,9 @@ id: "u25f5"
 title: "U+25F5 White circle with lower left quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F5, White circle with lower left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F5, White circle with lower left quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White circle with lower left quadrant
 
@@ -31275,9 +31275,9 @@ id: "u25f6"
 title: "U+25F6 White circle with lower right quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F6, White circle with lower right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F6, White circle with lower right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White circle with lower right quadrant
 
@@ -31296,9 +31296,9 @@ id: "u25f7"
 title: "U+25F7 White circle with upper right quadrant"
 parent: "block-geometric-shapes"
 tags: ["symbol"]
+description: "U+25F7, White circle with upper right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F7, White circle with upper right quadrant. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White circle with upper right quadrant
 
@@ -31317,9 +31317,9 @@ id: "u25f8"
 title: "U+25F8 Upper left triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25F8, Upper left triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F8, Upper left triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper left triangle
 
@@ -31338,9 +31338,9 @@ id: "u25f9"
 title: "U+25F9 Upper right triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25F9, Upper right triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25F9, Upper right triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Upper right triangle
 
@@ -31359,9 +31359,9 @@ id: "u25fa"
 title: "U+25FA Lower left triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FA, Lower left triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FA, Lower left triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower left triangle
 
@@ -31380,9 +31380,9 @@ id: "u25fb"
 title: "U+25FB White medium square"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FB, White medium square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FB, White medium square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White medium square
 
@@ -31401,9 +31401,9 @@ id: "u25fc"
 title: "U+25FC Black medium square"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FC, Black medium square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FC, Black medium square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black medium square
 
@@ -31422,9 +31422,9 @@ id: "u25fd"
 title: "U+25FD White medium small square"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FD, White medium small square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FD, White medium small square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # White medium small square
 
@@ -31443,9 +31443,9 @@ id: "u25fe"
 title: "U+25FE Black medium small square"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FE, Black medium small square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FE, Black medium small square. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Black medium small square
 
@@ -31464,9 +31464,9 @@ id: "u25ff"
 title: "U+25FF Lower right triangle"
 parent: "block-geometric-shapes"
 tags: ["math"]
+description: "U+25FF, Lower right triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+25FF, Lower right triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
 -->
 # Lower right triangle
 
@@ -31500,9 +31500,9 @@ id: "u2600"
 title: "U+2600 Black sun with rays"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2600, Black sun with rays. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2600, Black sun with rays. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black sun with rays
 
@@ -31521,9 +31521,9 @@ id: "u2601"
 title: "U+2601 Cloud"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2601, Cloud. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2601, Cloud. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Cloud
 
@@ -31542,9 +31542,9 @@ id: "u2602"
 title: "U+2602 Umbrella"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2602, Umbrella. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2602, Umbrella. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Umbrella
 
@@ -31563,9 +31563,9 @@ id: "u2603"
 title: "U+2603 Snowman"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2603, Snowman. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2603, Snowman. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Snowman
 
@@ -31584,9 +31584,9 @@ id: "u2604"
 title: "U+2604 Comet"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2604, Comet. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2604, Comet. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Comet
 
@@ -31605,9 +31605,9 @@ id: "u2605"
 title: "U+2605 Black star"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2605, Black star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2605, Black star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black star
 
@@ -31626,9 +31626,9 @@ id: "u2606"
 title: "U+2606 White star"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2606, White star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2606, White star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White star
 
@@ -31647,9 +31647,9 @@ id: "u2607"
 title: "U+2607 Lightning"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2607, Lightning. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2607, Lightning. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Lightning
 
@@ -31668,9 +31668,9 @@ id: "u2608"
 title: "U+2608 Thunderstorm"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2608, Thunderstorm. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2608, Thunderstorm. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Thunderstorm
 
@@ -31689,9 +31689,9 @@ id: "u2609"
 title: "U+2609 Sun"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2609, Sun. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2609, Sun. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sun
 
@@ -31710,9 +31710,9 @@ id: "u260a"
 title: "U+260A Ascending node"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260A, Ascending node. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260A, Ascending node. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ascending node
 
@@ -31731,9 +31731,9 @@ id: "u260b"
 title: "U+260B Descending node"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260B, Descending node. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260B, Descending node. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Descending node
 
@@ -31752,9 +31752,9 @@ id: "u260c"
 title: "U+260C Conjunction"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260C, Conjunction. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260C, Conjunction. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Conjunction
 
@@ -31773,9 +31773,9 @@ id: "u260d"
 title: "U+260D Opposition"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260D, Opposition. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260D, Opposition. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Opposition
 
@@ -31794,9 +31794,9 @@ id: "u260e"
 title: "U+260E Black telephone"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260E, Black telephone. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260E, Black telephone. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black telephone
 
@@ -31815,9 +31815,9 @@ id: "u260f"
 title: "U+260F White telephone"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+260F, White telephone. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+260F, White telephone. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White telephone
 
@@ -31836,9 +31836,9 @@ id: "u2610"
 title: "U+2610 Ballot box"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2610, Ballot box. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2610, Ballot box. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ballot box
 
@@ -31857,9 +31857,9 @@ id: "u2611"
 title: "U+2611 Ballot box with check"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2611, Ballot box with check. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2611, Ballot box with check. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ballot box with check
 
@@ -31878,9 +31878,9 @@ id: "u2612"
 title: "U+2612 Ballot box with x"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2612, Ballot box with x. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2612, Ballot box with x. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ballot box with x
 
@@ -31899,9 +31899,9 @@ id: "u2613"
 title: "U+2613 Saltire"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2613, Saltire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2613, Saltire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Saltire
 
@@ -31920,9 +31920,9 @@ id: "u2614"
 title: "U+2614 Umbrella with rain drops"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2614, Umbrella with rain drops. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2614, Umbrella with rain drops. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Umbrella with rain drops
 
@@ -31941,9 +31941,9 @@ id: "u2615"
 title: "U+2615 Hot beverage"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2615, Hot beverage. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2615, Hot beverage. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Hot beverage
 
@@ -31962,9 +31962,9 @@ id: "u2616"
 title: "U+2616 White shogi piece"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2616, White shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2616, White shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White shogi piece
 
@@ -31983,9 +31983,9 @@ id: "u2617"
 title: "U+2617 Black shogi piece"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2617, Black shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2617, Black shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black shogi piece
 
@@ -32004,9 +32004,9 @@ id: "u2618"
 title: "U+2618 Shamrock"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2618, Shamrock. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2618, Shamrock. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Shamrock
 
@@ -32025,9 +32025,9 @@ id: "u2619"
 title: "U+2619 Reversed rotated floral heart bullet"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2619, Reversed rotated floral heart bullet. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2619, Reversed rotated floral heart bullet. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Reversed rotated floral heart bullet
 
@@ -32046,9 +32046,9 @@ id: "u261a"
 title: "U+261A Black left pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261A, Black left pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261A, Black left pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black left pointing index
 
@@ -32067,9 +32067,9 @@ id: "u261b"
 title: "U+261B Black right pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261B, Black right pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261B, Black right pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black right pointing index
 
@@ -32088,9 +32088,9 @@ id: "u261c"
 title: "U+261C White left pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261C, White left pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261C, White left pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White left pointing index
 
@@ -32109,9 +32109,9 @@ id: "u261d"
 title: "U+261D White up pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261D, White up pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261D, White up pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White up pointing index
 
@@ -32130,9 +32130,9 @@ id: "u261e"
 title: "U+261E White right pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261E, White right pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261E, White right pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White right pointing index
 
@@ -32151,9 +32151,9 @@ id: "u261f"
 title: "U+261F White down pointing index"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+261F, White down pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+261F, White down pointing index. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White down pointing index
 
@@ -32172,9 +32172,9 @@ id: "u2620"
 title: "U+2620 Skull and crossbones"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2620, Skull and crossbones. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2620, Skull and crossbones. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Skull and crossbones
 
@@ -32193,9 +32193,9 @@ id: "u2621"
 title: "U+2621 Caution sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2621, Caution sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2621, Caution sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Caution sign
 
@@ -32214,9 +32214,9 @@ id: "u2622"
 title: "U+2622 Radioactive sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2622, Radioactive sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2622, Radioactive sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Radioactive sign
 
@@ -32235,9 +32235,9 @@ id: "u2623"
 title: "U+2623 Biohazard sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2623, Biohazard sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2623, Biohazard sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Biohazard sign
 
@@ -32256,9 +32256,9 @@ id: "u2624"
 title: "U+2624 Caduceus"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2624, Caduceus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2624, Caduceus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Caduceus
 
@@ -32277,9 +32277,9 @@ id: "u2625"
 title: "U+2625 Ankh"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2625, Ankh. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2625, Ankh. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ankh
 
@@ -32298,9 +32298,9 @@ id: "u2626"
 title: "U+2626 Orthodox cross"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2626, Orthodox cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2626, Orthodox cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Orthodox cross
 
@@ -32319,9 +32319,9 @@ id: "u2627"
 title: "U+2627 Chi rho"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2627, Chi rho. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2627, Chi rho. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Chi rho
 
@@ -32340,9 +32340,9 @@ id: "u2628"
 title: "U+2628 Cross of lorraine"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2628, Cross of lorraine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2628, Cross of lorraine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Cross of lorraine
 
@@ -32361,9 +32361,9 @@ id: "u2629"
 title: "U+2629 Cross of jerusalem"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2629, Cross of jerusalem. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2629, Cross of jerusalem. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Cross of jerusalem
 
@@ -32382,9 +32382,9 @@ id: "u262a"
 title: "U+262A Star and crescent"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262A, Star and crescent. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262A, Star and crescent. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Star and crescent
 
@@ -32403,9 +32403,9 @@ id: "u262b"
 title: "U+262B Farsi symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262B, Farsi symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262B, Farsi symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Farsi symbol
 
@@ -32424,9 +32424,9 @@ id: "u262c"
 title: "U+262C Adi shakti"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262C, Adi shakti. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262C, Adi shakti. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Adi shakti
 
@@ -32445,9 +32445,9 @@ id: "u262d"
 title: "U+262D Hammer and sickle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262D, Hammer and sickle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262D, Hammer and sickle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Hammer and sickle
 
@@ -32466,9 +32466,9 @@ id: "u262e"
 title: "U+262E Peace symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262E, Peace symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262E, Peace symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Peace symbol
 
@@ -32487,9 +32487,9 @@ id: "u262f"
 title: "U+262F Yin yang"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+262F, Yin yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+262F, Yin yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Yin yang
 
@@ -32508,9 +32508,9 @@ id: "u2630"
 title: "U+2630 Trigram for heaven"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2630, Trigram for heaven. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2630, Trigram for heaven. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for heaven
 
@@ -32529,9 +32529,9 @@ id: "u2631"
 title: "U+2631 Trigram for lake"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2631, Trigram for lake. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2631, Trigram for lake. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for lake
 
@@ -32550,9 +32550,9 @@ id: "u2632"
 title: "U+2632 Trigram for fire"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2632, Trigram for fire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2632, Trigram for fire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for fire
 
@@ -32571,9 +32571,9 @@ id: "u2633"
 title: "U+2633 Trigram for thunder"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2633, Trigram for thunder. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2633, Trigram for thunder. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for thunder
 
@@ -32592,9 +32592,9 @@ id: "u2634"
 title: "U+2634 Trigram for wind"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2634, Trigram for wind. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2634, Trigram for wind. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for wind
 
@@ -32613,9 +32613,9 @@ id: "u2635"
 title: "U+2635 Trigram for water"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2635, Trigram for water. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2635, Trigram for water. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for water
 
@@ -32634,9 +32634,9 @@ id: "u2636"
 title: "U+2636 Trigram for mountain"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2636, Trigram for mountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2636, Trigram for mountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for mountain
 
@@ -32655,9 +32655,9 @@ id: "u2637"
 title: "U+2637 Trigram for earth"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2637, Trigram for earth. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2637, Trigram for earth. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Trigram for earth
 
@@ -32676,9 +32676,9 @@ id: "u2638"
 title: "U+2638 Wheel of dharma"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2638, Wheel of dharma. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2638, Wheel of dharma. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Wheel of dharma
 
@@ -32697,9 +32697,9 @@ id: "u2639"
 title: "U+2639 White frowning face"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2639, White frowning face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2639, White frowning face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White frowning face
 
@@ -32718,9 +32718,9 @@ id: "u263a"
 title: "U+263A White smiling face"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263A, White smiling face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263A, White smiling face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White smiling face
 
@@ -32739,9 +32739,9 @@ id: "u263b"
 title: "U+263B Black smiling face"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263B, Black smiling face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263B, Black smiling face. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black smiling face
 
@@ -32760,9 +32760,9 @@ id: "u263c"
 title: "U+263C White sun with rays"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263C, White sun with rays. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263C, White sun with rays. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White sun with rays
 
@@ -32781,9 +32781,9 @@ id: "u263d"
 title: "U+263D First quarter moon"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263D, First quarter moon. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263D, First quarter moon. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # First quarter moon
 
@@ -32802,9 +32802,9 @@ id: "u263e"
 title: "U+263E Last quarter moon"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263E, Last quarter moon. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263E, Last quarter moon. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Last quarter moon
 
@@ -32823,9 +32823,9 @@ id: "u263f"
 title: "U+263F Mercury"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+263F, Mercury. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+263F, Mercury. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Mercury
 
@@ -32844,9 +32844,9 @@ id: "u2640"
 title: "U+2640 Female sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2640, Female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2640, Female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Female sign
 
@@ -32865,9 +32865,9 @@ id: "u2641"
 title: "U+2641 Earth"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2641, Earth. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2641, Earth. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Earth
 
@@ -32886,9 +32886,9 @@ id: "u2642"
 title: "U+2642 Male sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2642, Male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2642, Male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Male sign
 
@@ -32907,9 +32907,9 @@ id: "u2643"
 title: "U+2643 Jupiter"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2643, Jupiter. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2643, Jupiter. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Jupiter
 
@@ -32928,9 +32928,9 @@ id: "u2644"
 title: "U+2644 Saturn"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2644, Saturn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2644, Saturn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Saturn
 
@@ -32949,9 +32949,9 @@ id: "u2645"
 title: "U+2645 Uranus"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2645, Uranus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2645, Uranus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Uranus
 
@@ -32970,9 +32970,9 @@ id: "u2646"
 title: "U+2646 Neptune"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2646, Neptune. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2646, Neptune. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Neptune
 
@@ -32991,9 +32991,9 @@ id: "u2647"
 title: "U+2647 Pluto"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2647, Pluto. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2647, Pluto. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Pluto
 
@@ -33012,9 +33012,9 @@ id: "u2648"
 title: "U+2648 Aries"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2648, Aries. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2648, Aries. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Aries
 
@@ -33033,9 +33033,9 @@ id: "u2649"
 title: "U+2649 Taurus"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2649, Taurus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2649, Taurus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Taurus
 
@@ -33054,9 +33054,9 @@ id: "u264a"
 title: "U+264A Gemini"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264A, Gemini. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264A, Gemini. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Gemini
 
@@ -33075,9 +33075,9 @@ id: "u264b"
 title: "U+264B Cancer"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264B, Cancer. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264B, Cancer. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Cancer
 
@@ -33096,9 +33096,9 @@ id: "u264c"
 title: "U+264C Leo"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264C, Leo. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264C, Leo. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Leo
 
@@ -33117,9 +33117,9 @@ id: "u264d"
 title: "U+264D Virgo"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264D, Virgo. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264D, Virgo. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Virgo
 
@@ -33138,9 +33138,9 @@ id: "u264e"
 title: "U+264E Libra"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264E, Libra. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264E, Libra. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Libra
 
@@ -33159,9 +33159,9 @@ id: "u264f"
 title: "U+264F Scorpius"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+264F, Scorpius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+264F, Scorpius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Scorpius
 
@@ -33180,9 +33180,9 @@ id: "u2650"
 title: "U+2650 Sagittarius"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2650, Sagittarius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2650, Sagittarius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sagittarius
 
@@ -33201,9 +33201,9 @@ id: "u2651"
 title: "U+2651 Capricorn"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2651, Capricorn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2651, Capricorn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Capricorn
 
@@ -33222,9 +33222,9 @@ id: "u2652"
 title: "U+2652 Aquarius"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2652, Aquarius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2652, Aquarius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Aquarius
 
@@ -33243,9 +33243,9 @@ id: "u2653"
 title: "U+2653 Pisces"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2653, Pisces. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2653, Pisces. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Pisces
 
@@ -33264,9 +33264,9 @@ id: "u2654"
 title: "U+2654 White chess king"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2654, White chess king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2654, White chess king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess king
 
@@ -33285,9 +33285,9 @@ id: "u2655"
 title: "U+2655 White chess queen"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2655, White chess queen. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2655, White chess queen. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess queen
 
@@ -33306,9 +33306,9 @@ id: "u2656"
 title: "U+2656 White chess rook"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2656, White chess rook. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2656, White chess rook. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess rook
 
@@ -33327,9 +33327,9 @@ id: "u2657"
 title: "U+2657 White chess bishop"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2657, White chess bishop. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2657, White chess bishop. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess bishop
 
@@ -33348,9 +33348,9 @@ id: "u2658"
 title: "U+2658 White chess knight"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2658, White chess knight. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2658, White chess knight. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess knight
 
@@ -33369,9 +33369,9 @@ id: "u2659"
 title: "U+2659 White chess pawn"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2659, White chess pawn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2659, White chess pawn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White chess pawn
 
@@ -33390,9 +33390,9 @@ id: "u265a"
 title: "U+265A Black chess king"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265A, Black chess king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265A, Black chess king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess king
 
@@ -33411,9 +33411,9 @@ id: "u265b"
 title: "U+265B Black chess queen"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265B, Black chess queen. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265B, Black chess queen. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess queen
 
@@ -33432,9 +33432,9 @@ id: "u265c"
 title: "U+265C Black chess rook"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265C, Black chess rook. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265C, Black chess rook. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess rook
 
@@ -33453,9 +33453,9 @@ id: "u265d"
 title: "U+265D Black chess bishop"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265D, Black chess bishop. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265D, Black chess bishop. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess bishop
 
@@ -33474,9 +33474,9 @@ id: "u265e"
 title: "U+265E Black chess knight"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265E, Black chess knight. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265E, Black chess knight. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess knight
 
@@ -33495,9 +33495,9 @@ id: "u265f"
 title: "U+265F Black chess pawn"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+265F, Black chess pawn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+265F, Black chess pawn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black chess pawn
 
@@ -33516,9 +33516,9 @@ id: "u2660"
 title: "U+2660 Black spade suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2660, Black spade suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2660, Black spade suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black spade suit
 
@@ -33537,9 +33537,9 @@ id: "u2661"
 title: "U+2661 White heart suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2661, White heart suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2661, White heart suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White heart suit
 
@@ -33558,9 +33558,9 @@ id: "u2662"
 title: "U+2662 White diamond suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2662, White diamond suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2662, White diamond suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White diamond suit
 
@@ -33579,9 +33579,9 @@ id: "u2663"
 title: "U+2663 Black club suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2663, Black club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2663, Black club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black club suit
 
@@ -33600,9 +33600,9 @@ id: "u2664"
 title: "U+2664 White spade suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2664, White spade suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2664, White spade suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White spade suit
 
@@ -33621,9 +33621,9 @@ id: "u2665"
 title: "U+2665 Black heart suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2665, Black heart suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2665, Black heart suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black heart suit
 
@@ -33642,9 +33642,9 @@ id: "u2666"
 title: "U+2666 Black diamond suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2666, Black diamond suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2666, Black diamond suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black diamond suit
 
@@ -33663,9 +33663,9 @@ id: "u2667"
 title: "U+2667 White club suit"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2667, White club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2667, White club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White club suit
 
@@ -33684,9 +33684,9 @@ id: "u2668"
 title: "U+2668 Hot springs"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2668, Hot springs. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2668, Hot springs. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Hot springs
 
@@ -33705,9 +33705,9 @@ id: "u2669"
 title: "U+2669 Quarter note"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2669, Quarter note. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2669, Quarter note. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Quarter note
 
@@ -33726,9 +33726,9 @@ id: "u266a"
 title: "U+266A Eighth note"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+266A, Eighth note. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266A, Eighth note. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Eighth note
 
@@ -33747,9 +33747,9 @@ id: "u266b"
 title: "U+266B Beamed eighth notes"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+266B, Beamed eighth notes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266B, Beamed eighth notes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Beamed eighth notes
 
@@ -33768,9 +33768,9 @@ id: "u266c"
 title: "U+266C Beamed sixteenth notes"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+266C, Beamed sixteenth notes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266C, Beamed sixteenth notes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Beamed sixteenth notes
 
@@ -33789,9 +33789,9 @@ id: "u266d"
 title: "U+266D Music flat sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+266D, Music flat sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266D, Music flat sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Music flat sign
 
@@ -33810,9 +33810,9 @@ id: "u266e"
 title: "U+266E Music natural sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+266E, Music natural sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266E, Music natural sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Music natural sign
 
@@ -33831,9 +33831,9 @@ id: "u266f"
 title: "U+266F Music sharp sign"
 parent: "block-miscellaneous-symbols"
 tags: ["math"]
+description: "U+266F, Music sharp sign. Math of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+266F, Music sharp sign. Math of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Music sharp sign
 
@@ -33852,9 +33852,9 @@ id: "u2670"
 title: "U+2670 West syriac cross"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2670, West syriac cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2670, West syriac cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # West syriac cross
 
@@ -33873,9 +33873,9 @@ id: "u2671"
 title: "U+2671 East syriac cross"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2671, East syriac cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2671, East syriac cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # East syriac cross
 
@@ -33894,9 +33894,9 @@ id: "u2672"
 title: "U+2672 Universal recycling symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2672, Universal recycling symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2672, Universal recycling symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Universal recycling symbol
 
@@ -33915,9 +33915,9 @@ id: "u2673"
 title: "U+2673 Recycling symbol for type-1 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2673, Recycling symbol for type-1 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2673, Recycling symbol for type-1 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-1 plastics
 
@@ -33936,9 +33936,9 @@ id: "u2674"
 title: "U+2674 Recycling symbol for type-2 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2674, Recycling symbol for type-2 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2674, Recycling symbol for type-2 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-2 plastics
 
@@ -33957,9 +33957,9 @@ id: "u2675"
 title: "U+2675 Recycling symbol for type-3 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2675, Recycling symbol for type-3 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2675, Recycling symbol for type-3 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-3 plastics
 
@@ -33978,9 +33978,9 @@ id: "u2676"
 title: "U+2676 Recycling symbol for type-4 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2676, Recycling symbol for type-4 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2676, Recycling symbol for type-4 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-4 plastics
 
@@ -33999,9 +33999,9 @@ id: "u2677"
 title: "U+2677 Recycling symbol for type-5 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2677, Recycling symbol for type-5 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2677, Recycling symbol for type-5 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-5 plastics
 
@@ -34020,9 +34020,9 @@ id: "u2678"
 title: "U+2678 Recycling symbol for type-6 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2678, Recycling symbol for type-6 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2678, Recycling symbol for type-6 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-6 plastics
 
@@ -34041,9 +34041,9 @@ id: "u2679"
 title: "U+2679 Recycling symbol for type-7 plastics"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2679, Recycling symbol for type-7 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2679, Recycling symbol for type-7 plastics. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for type-7 plastics
 
@@ -34062,9 +34062,9 @@ id: "u267a"
 title: "U+267A Recycling symbol for generic materials"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267A, Recycling symbol for generic materials. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267A, Recycling symbol for generic materials. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycling symbol for generic materials
 
@@ -34083,9 +34083,9 @@ id: "u267b"
 title: "U+267B Black universal recycling symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267B, Black universal recycling symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267B, Black universal recycling symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black universal recycling symbol
 
@@ -34104,9 +34104,9 @@ id: "u267c"
 title: "U+267C Recycled paper symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267C, Recycled paper symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267C, Recycled paper symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Recycled paper symbol
 
@@ -34125,9 +34125,9 @@ id: "u267d"
 title: "U+267D Partially-recycled paper symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267D, Partially-recycled paper symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267D, Partially-recycled paper symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Partially-recycled paper symbol
 
@@ -34146,9 +34146,9 @@ id: "u267e"
 title: "U+267E Permanent paper sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267E, Permanent paper sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267E, Permanent paper sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Permanent paper sign
 
@@ -34167,9 +34167,9 @@ id: "u267f"
 title: "U+267F Wheelchair symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+267F, Wheelchair symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+267F, Wheelchair symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Wheelchair symbol
 
@@ -34188,9 +34188,9 @@ id: "u2680"
 title: "U+2680 Die face-1"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2680, Die face-1. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2680, Die face-1. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-1
 
@@ -34209,9 +34209,9 @@ id: "u2681"
 title: "U+2681 Die face-2"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2681, Die face-2. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2681, Die face-2. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-2
 
@@ -34230,9 +34230,9 @@ id: "u2682"
 title: "U+2682 Die face-3"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2682, Die face-3. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2682, Die face-3. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-3
 
@@ -34251,9 +34251,9 @@ id: "u2683"
 title: "U+2683 Die face-4"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2683, Die face-4. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2683, Die face-4. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-4
 
@@ -34272,9 +34272,9 @@ id: "u2684"
 title: "U+2684 Die face-5"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2684, Die face-5. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2684, Die face-5. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-5
 
@@ -34293,9 +34293,9 @@ id: "u2685"
 title: "U+2685 Die face-6"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2685, Die face-6. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2685, Die face-6. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Die face-6
 
@@ -34314,9 +34314,9 @@ id: "u2686"
 title: "U+2686 White circle with dot right"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2686, White circle with dot right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2686, White circle with dot right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White circle with dot right
 
@@ -34335,9 +34335,9 @@ id: "u2687"
 title: "U+2687 White circle with two dots"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2687, White circle with two dots. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2687, White circle with two dots. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White circle with two dots
 
@@ -34356,9 +34356,9 @@ id: "u2688"
 title: "U+2688 Black circle with white dot right"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2688, Black circle with white dot right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2688, Black circle with white dot right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black circle with white dot right
 
@@ -34377,9 +34377,9 @@ id: "u2689"
 title: "U+2689 Black circle with two white dots"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2689, Black circle with two white dots. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2689, Black circle with two white dots. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black circle with two white dots
 
@@ -34398,9 +34398,9 @@ id: "u268a"
 title: "U+268A Monogram for yang"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268A, Monogram for yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268A, Monogram for yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Monogram for yang
 
@@ -34419,9 +34419,9 @@ id: "u268b"
 title: "U+268B Monogram for yin"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268B, Monogram for yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268B, Monogram for yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Monogram for yin
 
@@ -34440,9 +34440,9 @@ id: "u268c"
 title: "U+268C Digram for greater yang"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268C, Digram for greater yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268C, Digram for greater yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Digram for greater yang
 
@@ -34461,9 +34461,9 @@ id: "u268d"
 title: "U+268D Digram for lesser yin"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268D, Digram for lesser yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268D, Digram for lesser yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Digram for lesser yin
 
@@ -34482,9 +34482,9 @@ id: "u268e"
 title: "U+268E Digram for lesser yang"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268E, Digram for lesser yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268E, Digram for lesser yang. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Digram for lesser yang
 
@@ -34503,9 +34503,9 @@ id: "u268f"
 title: "U+268F Digram for greater yin"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+268F, Digram for greater yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+268F, Digram for greater yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Digram for greater yin
 
@@ -34524,9 +34524,9 @@ id: "u2690"
 title: "U+2690 White flag"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2690, White flag. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2690, White flag. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White flag
 
@@ -34545,9 +34545,9 @@ id: "u2691"
 title: "U+2691 Black flag"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2691, Black flag. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2691, Black flag. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black flag
 
@@ -34566,9 +34566,9 @@ id: "u2692"
 title: "U+2692 Hammer and pick"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2692, Hammer and pick. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2692, Hammer and pick. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Hammer and pick
 
@@ -34587,9 +34587,9 @@ id: "u2693"
 title: "U+2693 Anchor"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2693, Anchor. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2693, Anchor. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Anchor
 
@@ -34608,9 +34608,9 @@ id: "u2694"
 title: "U+2694 Crossed swords"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2694, Crossed swords. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2694, Crossed swords. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Crossed swords
 
@@ -34629,9 +34629,9 @@ id: "u2695"
 title: "U+2695 Staff of aesculapius"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2695, Staff of aesculapius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2695, Staff of aesculapius. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Staff of aesculapius
 
@@ -34650,9 +34650,9 @@ id: "u2696"
 title: "U+2696 Scales"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2696, Scales. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2696, Scales. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Scales
 
@@ -34671,9 +34671,9 @@ id: "u2697"
 title: "U+2697 Alembic"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2697, Alembic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2697, Alembic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Alembic
 
@@ -34692,9 +34692,9 @@ id: "u2698"
 title: "U+2698 Flower"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2698, Flower. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2698, Flower. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Flower
 
@@ -34713,9 +34713,9 @@ id: "u2699"
 title: "U+2699 Gear"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+2699, Gear. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2699, Gear. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Gear
 
@@ -34734,9 +34734,9 @@ id: "u269a"
 title: "U+269A Staff of hermes"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269A, Staff of hermes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269A, Staff of hermes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Staff of hermes
 
@@ -34755,9 +34755,9 @@ id: "u269b"
 title: "U+269B Atom symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269B, Atom symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269B, Atom symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Atom symbol
 
@@ -34776,9 +34776,9 @@ id: "u269c"
 title: "U+269C Fleur-de-lis"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269C, Fleur-de-lis. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269C, Fleur-de-lis. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Fleur-de-lis
 
@@ -34797,9 +34797,9 @@ id: "u269d"
 title: "U+269D Outlined white star"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269D, Outlined white star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269D, Outlined white star. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Outlined white star
 
@@ -34818,9 +34818,9 @@ id: "u269e"
 title: "U+269E Three lines converging right"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269E, Three lines converging right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269E, Three lines converging right. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Three lines converging right
 
@@ -34839,9 +34839,9 @@ id: "u269f"
 title: "U+269F Three lines converging left"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+269F, Three lines converging left. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+269F, Three lines converging left. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Three lines converging left
 
@@ -34860,9 +34860,9 @@ id: "u26a0"
 title: "U+26A0 Warning sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A0, Warning sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A0, Warning sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Warning sign
 
@@ -34881,9 +34881,9 @@ id: "u26a1"
 title: "U+26A1 High voltage sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A1, High voltage sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A1, High voltage sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # High voltage sign
 
@@ -34902,9 +34902,9 @@ id: "u26a2"
 title: "U+26A2 Doubled female sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A2, Doubled female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A2, Doubled female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Doubled female sign
 
@@ -34923,9 +34923,9 @@ id: "u26a3"
 title: "U+26A3 Doubled male sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A3, Doubled male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A3, Doubled male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Doubled male sign
 
@@ -34944,9 +34944,9 @@ id: "u26a4"
 title: "U+26A4 Interlocked female and male sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A4, Interlocked female and male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A4, Interlocked female and male sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Interlocked female and male sign
 
@@ -34965,9 +34965,9 @@ id: "u26a5"
 title: "U+26A5 Male and female sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A5, Male and female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A5, Male and female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Male and female sign
 
@@ -34986,9 +34986,9 @@ id: "u26a6"
 title: "U+26A6 Male with stroke sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A6, Male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A6, Male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Male with stroke sign
 
@@ -35007,9 +35007,9 @@ id: "u26a7"
 title: "U+26A7 Male with stroke and male and female sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A7, Male with stroke and male and female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A7, Male with stroke and male and female sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Male with stroke and male and female sign
 
@@ -35028,9 +35028,9 @@ id: "u26a8"
 title: "U+26A8 Vertical male with stroke sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A8, Vertical male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A8, Vertical male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Vertical male with stroke sign
 
@@ -35049,9 +35049,9 @@ id: "u26a9"
 title: "U+26A9 Horizontal male with stroke sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26A9, Horizontal male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26A9, Horizontal male with stroke sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Horizontal male with stroke sign
 
@@ -35070,9 +35070,9 @@ id: "u26aa"
 title: "U+26AA Medium white circle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AA, Medium white circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AA, Medium white circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Medium white circle
 
@@ -35091,9 +35091,9 @@ id: "u26ab"
 title: "U+26AB Medium black circle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AB, Medium black circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AB, Medium black circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Medium black circle
 
@@ -35112,9 +35112,9 @@ id: "u26ac"
 title: "U+26AC Medium small white circle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AC, Medium small white circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AC, Medium small white circle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Medium small white circle
 
@@ -35133,9 +35133,9 @@ id: "u26ad"
 title: "U+26AD Marriage symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AD, Marriage symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AD, Marriage symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Marriage symbol
 
@@ -35154,9 +35154,9 @@ id: "u26ae"
 title: "U+26AE Divorce symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AE, Divorce symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AE, Divorce symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Divorce symbol
 
@@ -35175,9 +35175,9 @@ id: "u26af"
 title: "U+26AF Unmarried partnership symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26AF, Unmarried partnership symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26AF, Unmarried partnership symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Unmarried partnership symbol
 
@@ -35196,9 +35196,9 @@ id: "u26b0"
 title: "U+26B0 Coffin"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B0, Coffin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B0, Coffin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Coffin
 
@@ -35217,9 +35217,9 @@ id: "u26b1"
 title: "U+26B1 Funeral urn"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B1, Funeral urn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B1, Funeral urn. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Funeral urn
 
@@ -35238,9 +35238,9 @@ id: "u26b2"
 title: "U+26B2 Neuter"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B2, Neuter. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B2, Neuter. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Neuter
 
@@ -35259,9 +35259,9 @@ id: "u26b3"
 title: "U+26B3 Ceres"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B3, Ceres. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B3, Ceres. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ceres
 
@@ -35280,9 +35280,9 @@ id: "u26b4"
 title: "U+26B4 Pallas"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B4, Pallas. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B4, Pallas. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Pallas
 
@@ -35301,9 +35301,9 @@ id: "u26b5"
 title: "U+26B5 Juno"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B5, Juno. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B5, Juno. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Juno
 
@@ -35322,9 +35322,9 @@ id: "u26b6"
 title: "U+26B6 Vesta"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B6, Vesta. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B6, Vesta. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Vesta
 
@@ -35343,9 +35343,9 @@ id: "u26b7"
 title: "U+26B7 Chiron"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B7, Chiron. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B7, Chiron. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Chiron
 
@@ -35364,9 +35364,9 @@ id: "u26b8"
 title: "U+26B8 Black moon lilith"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B8, Black moon lilith. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B8, Black moon lilith. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black moon lilith
 
@@ -35385,9 +35385,9 @@ id: "u26b9"
 title: "U+26B9 Sextile"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26B9, Sextile. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26B9, Sextile. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sextile
 
@@ -35406,9 +35406,9 @@ id: "u26ba"
 title: "U+26BA Semisextile"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BA, Semisextile. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BA, Semisextile. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Semisextile
 
@@ -35427,9 +35427,9 @@ id: "u26bb"
 title: "U+26BB Quincunx"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BB, Quincunx. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BB, Quincunx. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Quincunx
 
@@ -35448,9 +35448,9 @@ id: "u26bc"
 title: "U+26BC Sesquiquadrate"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BC, Sesquiquadrate. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BC, Sesquiquadrate. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sesquiquadrate
 
@@ -35469,9 +35469,9 @@ id: "u26bd"
 title: "U+26BD Soccer ball"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BD, Soccer ball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BD, Soccer ball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Soccer ball
 
@@ -35490,9 +35490,9 @@ id: "u26be"
 title: "U+26BE Baseball"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BE, Baseball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BE, Baseball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Baseball
 
@@ -35511,9 +35511,9 @@ id: "u26bf"
 title: "U+26BF Squared key"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26BF, Squared key. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26BF, Squared key. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Squared key
 
@@ -35532,9 +35532,9 @@ id: "u26c0"
 title: "U+26C0 White draughts man"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C0, White draughts man. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C0, White draughts man. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White draughts man
 
@@ -35553,9 +35553,9 @@ id: "u26c1"
 title: "U+26C1 White draughts king"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C1, White draughts king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C1, White draughts king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White draughts king
 
@@ -35574,9 +35574,9 @@ id: "u26c2"
 title: "U+26C2 Black draughts man"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C2, Black draughts man. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C2, Black draughts man. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black draughts man
 
@@ -35595,9 +35595,9 @@ id: "u26c3"
 title: "U+26C3 Black draughts king"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C3, Black draughts king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C3, Black draughts king. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black draughts king
 
@@ -35616,9 +35616,9 @@ id: "u26c4"
 title: "U+26C4 Snowman without snow"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C4, Snowman without snow. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C4, Snowman without snow. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Snowman without snow
 
@@ -35637,9 +35637,9 @@ id: "u26c5"
 title: "U+26C5 Sun behind cloud"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C5, Sun behind cloud. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C5, Sun behind cloud. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sun behind cloud
 
@@ -35658,9 +35658,9 @@ id: "u26c6"
 title: "U+26C6 Rain"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C6, Rain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C6, Rain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Rain
 
@@ -35679,9 +35679,9 @@ id: "u26c7"
 title: "U+26C7 Black snowman"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C7, Black snowman. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C7, Black snowman. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black snowman
 
@@ -35700,9 +35700,9 @@ id: "u26c8"
 title: "U+26C8 Thunder cloud and rain"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C8, Thunder cloud and rain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C8, Thunder cloud and rain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Thunder cloud and rain
 
@@ -35721,9 +35721,9 @@ id: "u26c9"
 title: "U+26C9 Turned white shogi piece"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26C9, Turned white shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26C9, Turned white shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Turned white shogi piece
 
@@ -35742,9 +35742,9 @@ id: "u26ca"
 title: "U+26CA Turned black shogi piece"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CA, Turned black shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CA, Turned black shogi piece. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Turned black shogi piece
 
@@ -35763,9 +35763,9 @@ id: "u26cb"
 title: "U+26CB White diamond in square"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CB, White diamond in square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CB, White diamond in square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White diamond in square
 
@@ -35784,9 +35784,9 @@ id: "u26cc"
 title: "U+26CC Crossing lanes"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CC, Crossing lanes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CC, Crossing lanes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Crossing lanes
 
@@ -35805,9 +35805,9 @@ id: "u26cd"
 title: "U+26CD Disabled car"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CD, Disabled car. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CD, Disabled car. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Disabled car
 
@@ -35826,9 +35826,9 @@ id: "u26ce"
 title: "U+26CE Ophiuchus"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CE, Ophiuchus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CE, Ophiuchus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ophiuchus
 
@@ -35847,9 +35847,9 @@ id: "u26cf"
 title: "U+26CF Pick"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26CF, Pick. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26CF, Pick. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Pick
 
@@ -35868,9 +35868,9 @@ id: "u26d0"
 title: "U+26D0 Car sliding"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D0, Car sliding. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D0, Car sliding. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Car sliding
 
@@ -35889,9 +35889,9 @@ id: "u26d1"
 title: "U+26D1 Helmet with white cross"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D1, Helmet with white cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D1, Helmet with white cross. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Helmet with white cross
 
@@ -35910,9 +35910,9 @@ id: "u26d2"
 title: "U+26D2 Circled crossing lanes"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D2, Circled crossing lanes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D2, Circled crossing lanes. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Circled crossing lanes
 
@@ -35931,9 +35931,9 @@ id: "u26d3"
 title: "U+26D3 Chains"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D3, Chains. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D3, Chains. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Chains
 
@@ -35952,9 +35952,9 @@ id: "u26d4"
 title: "U+26D4 No entry"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D4, No entry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D4, No entry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # No entry
 
@@ -35973,9 +35973,9 @@ id: "u26d5"
 title: "U+26D5 Alternate one-way left way traffic"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D5, Alternate one-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D5, Alternate one-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Alternate one-way left way traffic
 
@@ -35994,9 +35994,9 @@ id: "u26d6"
 title: "U+26D6 Black two-way left way traffic"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D6, Black two-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D6, Black two-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black two-way left way traffic
 
@@ -36015,9 +36015,9 @@ id: "u26d7"
 title: "U+26D7 White two-way left way traffic"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D7, White two-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D7, White two-way left way traffic. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White two-way left way traffic
 
@@ -36036,9 +36036,9 @@ id: "u26d8"
 title: "U+26D8 Black left lane merge"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D8, Black left lane merge. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D8, Black left lane merge. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black left lane merge
 
@@ -36057,9 +36057,9 @@ id: "u26d9"
 title: "U+26D9 White left lane merge"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26D9, White left lane merge. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26D9, White left lane merge. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White left lane merge
 
@@ -36078,9 +36078,9 @@ id: "u26da"
 title: "U+26DA Drive slow sign"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DA, Drive slow sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DA, Drive slow sign. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Drive slow sign
 
@@ -36099,9 +36099,9 @@ id: "u26db"
 title: "U+26DB Heavy white down-pointing triangle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DB, Heavy white down-pointing triangle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DB, Heavy white down-pointing triangle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Heavy white down-pointing triangle
 
@@ -36120,9 +36120,9 @@ id: "u26dc"
 title: "U+26DC Left closed entry"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DC, Left closed entry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DC, Left closed entry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Left closed entry
 
@@ -36141,9 +36141,9 @@ id: "u26dd"
 title: "U+26DD Squared saltire"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DD, Squared saltire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DD, Squared saltire. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Squared saltire
 
@@ -36162,9 +36162,9 @@ id: "u26de"
 title: "U+26DE Falling diagonal in white circle in black square"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DE, Falling diagonal in white circle in black square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DE, Falling diagonal in white circle in black square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Falling diagonal in white circle in black square
 
@@ -36183,9 +36183,9 @@ id: "u26df"
 title: "U+26DF Black truck"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26DF, Black truck. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26DF, Black truck. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black truck
 
@@ -36204,9 +36204,9 @@ id: "u26e0"
 title: "U+26E0 Restricted left entry-1"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E0, Restricted left entry-1. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E0, Restricted left entry-1. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Restricted left entry-1
 
@@ -36225,9 +36225,9 @@ id: "u26e1"
 title: "U+26E1 Restricted left entry-2"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E1, Restricted left entry-2. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E1, Restricted left entry-2. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Restricted left entry-2
 
@@ -36246,9 +36246,9 @@ id: "u26e2"
 title: "U+26E2 Astronomical symbol for uranus"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E2, Astronomical symbol for uranus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E2, Astronomical symbol for uranus. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Astronomical symbol for uranus
 
@@ -36267,9 +36267,9 @@ id: "u26e3"
 title: "U+26E3 Heavy circle with stroke and two dots above"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E3, Heavy circle with stroke and two dots above. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E3, Heavy circle with stroke and two dots above. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Heavy circle with stroke and two dots above
 
@@ -36288,9 +36288,9 @@ id: "u26e4"
 title: "U+26E4 Pentagram"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E4, Pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E4, Pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Pentagram
 
@@ -36309,9 +36309,9 @@ id: "u26e5"
 title: "U+26E5 Right-handed interlaced pentagram"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E5, Right-handed interlaced pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E5, Right-handed interlaced pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Right-handed interlaced pentagram
 
@@ -36330,9 +36330,9 @@ id: "u26e6"
 title: "U+26E6 Left-handed interlaced pentagram"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E6, Left-handed interlaced pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E6, Left-handed interlaced pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Left-handed interlaced pentagram
 
@@ -36351,9 +36351,9 @@ id: "u26e7"
 title: "U+26E7 Inverted pentagram"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E7, Inverted pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E7, Inverted pentagram. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Inverted pentagram
 
@@ -36372,9 +36372,9 @@ id: "u26e8"
 title: "U+26E8 Black cross on shield"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E8, Black cross on shield. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E8, Black cross on shield. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Black cross on shield
 
@@ -36393,9 +36393,9 @@ id: "u26e9"
 title: "U+26E9 Shinto shrine"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26E9, Shinto shrine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26E9, Shinto shrine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Shinto shrine
 
@@ -36414,9 +36414,9 @@ id: "u26ea"
 title: "U+26EA Church"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26EA, Church. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26EA, Church. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Church
 
@@ -36435,9 +36435,9 @@ id: "u26eb"
 title: "U+26EB Castle"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26EB, Castle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26EB, Castle. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Castle
 
@@ -36456,9 +36456,9 @@ id: "u26ec"
 title: "U+26EC Historic site"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26EC, Historic site. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26EC, Historic site. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Historic site
 
@@ -36477,9 +36477,9 @@ id: "u26ed"
 title: "U+26ED Gear without hub"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26ED, Gear without hub. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26ED, Gear without hub. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Gear without hub
 
@@ -36498,9 +36498,9 @@ id: "u26ee"
 title: "U+26EE Gear with handles"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26EE, Gear with handles. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26EE, Gear with handles. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Gear with handles
 
@@ -36519,9 +36519,9 @@ id: "u26ef"
 title: "U+26EF Map symbol for lighthouse"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26EF, Map symbol for lighthouse. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26EF, Map symbol for lighthouse. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Map symbol for lighthouse
 
@@ -36540,9 +36540,9 @@ id: "u26f0"
 title: "U+26F0 Mountain"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F0, Mountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F0, Mountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Mountain
 
@@ -36561,9 +36561,9 @@ id: "u26f1"
 title: "U+26F1 Umbrella on ground"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F1, Umbrella on ground. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F1, Umbrella on ground. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Umbrella on ground
 
@@ -36582,9 +36582,9 @@ id: "u26f2"
 title: "U+26F2 Fountain"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F2, Fountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F2, Fountain. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Fountain
 
@@ -36603,9 +36603,9 @@ id: "u26f3"
 title: "U+26F3 Flag in hole"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F3, Flag in hole. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F3, Flag in hole. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Flag in hole
 
@@ -36624,9 +36624,9 @@ id: "u26f4"
 title: "U+26F4 Ferry"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F4, Ferry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F4, Ferry. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ferry
 
@@ -36645,9 +36645,9 @@ id: "u26f5"
 title: "U+26F5 Sailboat"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F5, Sailboat. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F5, Sailboat. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Sailboat
 
@@ -36666,9 +36666,9 @@ id: "u26f6"
 title: "U+26F6 Square four corners"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F6, Square four corners. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F6, Square four corners. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Square four corners
 
@@ -36687,9 +36687,9 @@ id: "u26f7"
 title: "U+26F7 Skier"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F7, Skier. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F7, Skier. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Skier
 
@@ -36708,9 +36708,9 @@ id: "u26f8"
 title: "U+26F8 Ice skate"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F8, Ice skate. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F8, Ice skate. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Ice skate
 
@@ -36729,9 +36729,9 @@ id: "u26f9"
 title: "U+26F9 Person with ball"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26F9, Person with ball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26F9, Person with ball. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Person with ball
 
@@ -36750,9 +36750,9 @@ id: "u26fa"
 title: "U+26FA Tent"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FA, Tent. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FA, Tent. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Tent
 
@@ -36771,9 +36771,9 @@ id: "u26fb"
 title: "U+26FB Japanese bank symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FB, Japanese bank symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FB, Japanese bank symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Japanese bank symbol
 
@@ -36792,9 +36792,9 @@ id: "u26fc"
 title: "U+26FC Headstone graveyard symbol"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FC, Headstone graveyard symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FC, Headstone graveyard symbol. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Headstone graveyard symbol
 
@@ -36813,9 +36813,9 @@ id: "u26fd"
 title: "U+26FD Fuel pump"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FD, Fuel pump. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FD, Fuel pump. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Fuel pump
 
@@ -36834,9 +36834,9 @@ id: "u26fe"
 title: "U+26FE Cup on black square"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FE, Cup on black square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FE, Cup on black square. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # Cup on black square
 
@@ -36855,9 +36855,9 @@ id: "u26ff"
 title: "U+26FF White flag with horizontal middle black stripe"
 parent: "block-miscellaneous-symbols"
 tags: ["symbol"]
+description: "U+26FF, White flag with horizontal middle black stripe. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+26FF, White flag with horizontal middle black stripe. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
 -->
 # White flag with horizontal middle black stripe
 
@@ -36891,9 +36891,9 @@ id: "u2701"
 title: "U+2701 Upper blade scissors"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2701, Upper blade scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2701, Upper blade scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Upper blade scissors
 
@@ -36912,9 +36912,9 @@ id: "u2702"
 title: "U+2702 Black scissors"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2702, Black scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2702, Black scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black scissors
 
@@ -36933,9 +36933,9 @@ id: "u2703"
 title: "U+2703 Lower blade scissors"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2703, Lower blade scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2703, Lower blade scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Lower blade scissors
 
@@ -36954,9 +36954,9 @@ id: "u2704"
 title: "U+2704 White scissors"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2704, White scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2704, White scissors. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White scissors
 
@@ -36975,9 +36975,9 @@ id: "u2705"
 title: "U+2705 White heavy check mark"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2705, White heavy check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2705, White heavy check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White heavy check mark
 
@@ -36996,9 +36996,9 @@ id: "u2706"
 title: "U+2706 Telephone location sign"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2706, Telephone location sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2706, Telephone location sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Telephone location sign
 
@@ -37017,9 +37017,9 @@ id: "u2707"
 title: "U+2707 Tape drive"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2707, Tape drive. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2707, Tape drive. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Tape drive
 
@@ -37038,9 +37038,9 @@ id: "u2708"
 title: "U+2708 Airplane"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2708, Airplane. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2708, Airplane. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Airplane
 
@@ -37059,9 +37059,9 @@ id: "u2709"
 title: "U+2709 Envelope"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2709, Envelope. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2709, Envelope. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Envelope
 
@@ -37080,9 +37080,9 @@ id: "u270a"
 title: "U+270A Raised fist"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270A, Raised fist. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270A, Raised fist. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Raised fist
 
@@ -37101,9 +37101,9 @@ id: "u270b"
 title: "U+270B Raised hand"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270B, Raised hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270B, Raised hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Raised hand
 
@@ -37122,9 +37122,9 @@ id: "u270c"
 title: "U+270C Victory hand"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270C, Victory hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270C, Victory hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Victory hand
 
@@ -37143,9 +37143,9 @@ id: "u270d"
 title: "U+270D Writing hand"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270D, Writing hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270D, Writing hand. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Writing hand
 
@@ -37164,9 +37164,9 @@ id: "u270e"
 title: "U+270E Lower right pencil"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270E, Lower right pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270E, Lower right pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Lower right pencil
 
@@ -37185,9 +37185,9 @@ id: "u270f"
 title: "U+270F Pencil"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+270F, Pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+270F, Pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Pencil
 
@@ -37206,9 +37206,9 @@ id: "u2710"
 title: "U+2710 Upper right pencil"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2710, Upper right pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2710, Upper right pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Upper right pencil
 
@@ -37227,9 +37227,9 @@ id: "u2711"
 title: "U+2711 White nib"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2711, White nib. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2711, White nib. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White nib
 
@@ -37248,9 +37248,9 @@ id: "u2712"
 title: "U+2712 Black nib"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2712, Black nib. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2712, Black nib. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black nib
 
@@ -37269,9 +37269,9 @@ id: "u2713"
 title: "U+2713 Check mark"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2713, Check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2713, Check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Check mark
 
@@ -37290,9 +37290,9 @@ id: "u2714"
 title: "U+2714 Heavy check mark"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2714, Heavy check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2714, Heavy check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy check mark
 
@@ -37311,9 +37311,9 @@ id: "u2715"
 title: "U+2715 Multiplication x"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2715, Multiplication x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2715, Multiplication x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Multiplication x
 
@@ -37332,9 +37332,9 @@ id: "u2716"
 title: "U+2716 Heavy multiplication x"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2716, Heavy multiplication x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2716, Heavy multiplication x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy multiplication x
 
@@ -37353,9 +37353,9 @@ id: "u2717"
 title: "U+2717 Ballot x"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2717, Ballot x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2717, Ballot x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Ballot x
 
@@ -37374,9 +37374,9 @@ id: "u2718"
 title: "U+2718 Heavy ballot x"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2718, Heavy ballot x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2718, Heavy ballot x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy ballot x
 
@@ -37395,9 +37395,9 @@ id: "u2719"
 title: "U+2719 Outlined greek cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2719, Outlined greek cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2719, Outlined greek cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Outlined greek cross
 
@@ -37416,9 +37416,9 @@ id: "u271a"
 title: "U+271A Heavy greek cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271A, Heavy greek cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271A, Heavy greek cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy greek cross
 
@@ -37437,9 +37437,9 @@ id: "u271b"
 title: "U+271B Open centre cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271B, Open centre cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271B, Open centre cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Open centre cross
 
@@ -37458,9 +37458,9 @@ id: "u271c"
 title: "U+271C Heavy open centre cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271C, Heavy open centre cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271C, Heavy open centre cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy open centre cross
 
@@ -37479,9 +37479,9 @@ id: "u271d"
 title: "U+271D Latin cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271D, Latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271D, Latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Latin cross
 
@@ -37500,9 +37500,9 @@ id: "u271e"
 title: "U+271E Shadowed white latin cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271E, Shadowed white latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271E, Shadowed white latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Shadowed white latin cross
 
@@ -37521,9 +37521,9 @@ id: "u271f"
 title: "U+271F Outlined latin cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+271F, Outlined latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+271F, Outlined latin cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Outlined latin cross
 
@@ -37542,9 +37542,9 @@ id: "u2720"
 title: "U+2720 Maltese cross"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2720, Maltese cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2720, Maltese cross. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Maltese cross
 
@@ -37563,9 +37563,9 @@ id: "u2721"
 title: "U+2721 Star of david"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2721, Star of david. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2721, Star of david. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Star of david
 
@@ -37584,9 +37584,9 @@ id: "u2722"
 title: "U+2722 Four teardrop-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2722, Four teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2722, Four teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Four teardrop-spoked asterisk
 
@@ -37605,9 +37605,9 @@ id: "u2723"
 title: "U+2723 Four balloon-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2723, Four balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2723, Four balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Four balloon-spoked asterisk
 
@@ -37626,9 +37626,9 @@ id: "u2724"
 title: "U+2724 Heavy four balloon-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2724, Heavy four balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2724, Heavy four balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy four balloon-spoked asterisk
 
@@ -37647,9 +37647,9 @@ id: "u2725"
 title: "U+2725 Four club-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2725, Four club-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2725, Four club-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Four club-spoked asterisk
 
@@ -37668,9 +37668,9 @@ id: "u2726"
 title: "U+2726 Black four pointed star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2726, Black four pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2726, Black four pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black four pointed star
 
@@ -37689,9 +37689,9 @@ id: "u2727"
 title: "U+2727 White four pointed star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2727, White four pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2727, White four pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White four pointed star
 
@@ -37710,9 +37710,9 @@ id: "u2728"
 title: "U+2728 Sparkles"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2728, Sparkles. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2728, Sparkles. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Sparkles
 
@@ -37731,9 +37731,9 @@ id: "u2729"
 title: "U+2729 Stress outlined white star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2729, Stress outlined white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2729, Stress outlined white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Stress outlined white star
 
@@ -37752,9 +37752,9 @@ id: "u272a"
 title: "U+272A Circled white star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272A, Circled white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272A, Circled white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Circled white star
 
@@ -37773,9 +37773,9 @@ id: "u272b"
 title: "U+272B Open centre black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272B, Open centre black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272B, Open centre black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Open centre black star
 
@@ -37794,9 +37794,9 @@ id: "u272c"
 title: "U+272C Black centre white star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272C, Black centre white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272C, Black centre white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black centre white star
 
@@ -37815,9 +37815,9 @@ id: "u272d"
 title: "U+272D Outlined black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272D, Outlined black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272D, Outlined black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Outlined black star
 
@@ -37836,9 +37836,9 @@ id: "u272e"
 title: "U+272E Heavy outlined black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272E, Heavy outlined black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272E, Heavy outlined black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy outlined black star
 
@@ -37857,9 +37857,9 @@ id: "u272f"
 title: "U+272F Pinwheel star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+272F, Pinwheel star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+272F, Pinwheel star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Pinwheel star
 
@@ -37878,9 +37878,9 @@ id: "u2730"
 title: "U+2730 Shadowed white star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2730, Shadowed white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2730, Shadowed white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Shadowed white star
 
@@ -37899,9 +37899,9 @@ id: "u2731"
 title: "U+2731 Heavy asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2731, Heavy asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2731, Heavy asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy asterisk
 
@@ -37920,9 +37920,9 @@ id: "u2732"
 title: "U+2732 Open centre asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2732, Open centre asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2732, Open centre asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Open centre asterisk
 
@@ -37941,9 +37941,9 @@ id: "u2733"
 title: "U+2733 Eight spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2733, Eight spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2733, Eight spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight spoked asterisk
 
@@ -37962,9 +37962,9 @@ id: "u2734"
 title: "U+2734 Eight pointed black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2734, Eight pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2734, Eight pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight pointed black star
 
@@ -37983,9 +37983,9 @@ id: "u2735"
 title: "U+2735 Eight pointed pinwheel star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2735, Eight pointed pinwheel star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2735, Eight pointed pinwheel star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight pointed pinwheel star
 
@@ -38004,9 +38004,9 @@ id: "u2736"
 title: "U+2736 Six pointed black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2736, Six pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2736, Six pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Six pointed black star
 
@@ -38025,9 +38025,9 @@ id: "u2737"
 title: "U+2737 Eight pointed rectilinear black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2737, Eight pointed rectilinear black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2737, Eight pointed rectilinear black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight pointed rectilinear black star
 
@@ -38046,9 +38046,9 @@ id: "u2738"
 title: "U+2738 Heavy eight pointed rectilinear black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2738, Heavy eight pointed rectilinear black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2738, Heavy eight pointed rectilinear black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy eight pointed rectilinear black star
 
@@ -38067,9 +38067,9 @@ id: "u2739"
 title: "U+2739 Twelve pointed black star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2739, Twelve pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2739, Twelve pointed black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Twelve pointed black star
 
@@ -38088,9 +38088,9 @@ id: "u273a"
 title: "U+273A Sixteen pointed asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273A, Sixteen pointed asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273A, Sixteen pointed asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Sixteen pointed asterisk
 
@@ -38109,9 +38109,9 @@ id: "u273b"
 title: "U+273B Teardrop-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273B, Teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273B, Teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Teardrop-spoked asterisk
 
@@ -38130,9 +38130,9 @@ id: "u273c"
 title: "U+273C Open centre teardrop-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273C, Open centre teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273C, Open centre teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Open centre teardrop-spoked asterisk
 
@@ -38151,9 +38151,9 @@ id: "u273d"
 title: "U+273D Heavy teardrop-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273D, Heavy teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273D, Heavy teardrop-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy teardrop-spoked asterisk
 
@@ -38172,9 +38172,9 @@ id: "u273e"
 title: "U+273E Six petalled black and white florette"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273E, Six petalled black and white florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273E, Six petalled black and white florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Six petalled black and white florette
 
@@ -38193,9 +38193,9 @@ id: "u273f"
 title: "U+273F Black florette"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+273F, Black florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+273F, Black florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black florette
 
@@ -38214,9 +38214,9 @@ id: "u2740"
 title: "U+2740 White florette"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2740, White florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2740, White florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White florette
 
@@ -38235,9 +38235,9 @@ id: "u2741"
 title: "U+2741 Eight petalled outlined black florette"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2741, Eight petalled outlined black florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2741, Eight petalled outlined black florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight petalled outlined black florette
 
@@ -38256,9 +38256,9 @@ id: "u2742"
 title: "U+2742 Circled open centre eight pointed star"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2742, Circled open centre eight pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2742, Circled open centre eight pointed star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Circled open centre eight pointed star
 
@@ -38277,9 +38277,9 @@ id: "u2743"
 title: "U+2743 Heavy teardrop-spoked pinwheel asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2743, Heavy teardrop-spoked pinwheel asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2743, Heavy teardrop-spoked pinwheel asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy teardrop-spoked pinwheel asterisk
 
@@ -38298,9 +38298,9 @@ id: "u2744"
 title: "U+2744 Snowflake"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2744, Snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2744, Snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Snowflake
 
@@ -38319,9 +38319,9 @@ id: "u2745"
 title: "U+2745 Tight trifoliate snowflake"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2745, Tight trifoliate snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2745, Tight trifoliate snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Tight trifoliate snowflake
 
@@ -38340,9 +38340,9 @@ id: "u2746"
 title: "U+2746 Heavy chevron snowflake"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2746, Heavy chevron snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2746, Heavy chevron snowflake. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy chevron snowflake
 
@@ -38361,9 +38361,9 @@ id: "u2747"
 title: "U+2747 Sparkle"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2747, Sparkle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2747, Sparkle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Sparkle
 
@@ -38382,9 +38382,9 @@ id: "u2748"
 title: "U+2748 Heavy sparkle"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2748, Heavy sparkle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2748, Heavy sparkle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy sparkle
 
@@ -38403,9 +38403,9 @@ id: "u2749"
 title: "U+2749 Balloon-spoked asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2749, Balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2749, Balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Balloon-spoked asterisk
 
@@ -38424,9 +38424,9 @@ id: "u274a"
 title: "U+274A Eight teardrop-spoked propeller asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274A, Eight teardrop-spoked propeller asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274A, Eight teardrop-spoked propeller asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Eight teardrop-spoked propeller asterisk
 
@@ -38445,9 +38445,9 @@ id: "u274b"
 title: "U+274B Heavy eight teardrop-spoked propeller asterisk"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274B, Heavy eight teardrop-spoked propeller asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274B, Heavy eight teardrop-spoked propeller asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy eight teardrop-spoked propeller asterisk
 
@@ -38466,9 +38466,9 @@ id: "u274c"
 title: "U+274C Cross mark"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274C, Cross mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274C, Cross mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Cross mark
 
@@ -38487,9 +38487,9 @@ id: "u274d"
 title: "U+274D Shadowed white circle"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274D, Shadowed white circle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274D, Shadowed white circle. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Shadowed white circle
 
@@ -38508,9 +38508,9 @@ id: "u274e"
 title: "U+274E Negative squared cross mark"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274E, Negative squared cross mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274E, Negative squared cross mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Negative squared cross mark
 
@@ -38529,9 +38529,9 @@ id: "u274f"
 title: "U+274F Lower right drop-shadowed white square"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+274F, Lower right drop-shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+274F, Lower right drop-shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Lower right drop-shadowed white square
 
@@ -38550,9 +38550,9 @@ id: "u2750"
 title: "U+2750 Upper right drop-shadowed white square"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2750, Upper right drop-shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2750, Upper right drop-shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Upper right drop-shadowed white square
 
@@ -38571,9 +38571,9 @@ id: "u2751"
 title: "U+2751 Lower right shadowed white square"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2751, Lower right shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2751, Lower right shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Lower right shadowed white square
 
@@ -38592,9 +38592,9 @@ id: "u2752"
 title: "U+2752 Upper right shadowed white square"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2752, Upper right shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2752, Upper right shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Upper right shadowed white square
 
@@ -38613,9 +38613,9 @@ id: "u2753"
 title: "U+2753 Black question mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2753, Black question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2753, Black question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black question mark ornament
 
@@ -38634,9 +38634,9 @@ id: "u2754"
 title: "U+2754 White question mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2754, White question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2754, White question mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White question mark ornament
 
@@ -38655,9 +38655,9 @@ id: "u2755"
 title: "U+2755 White exclamation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2755, White exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2755, White exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White exclamation mark ornament
 
@@ -38676,9 +38676,9 @@ id: "u2756"
 title: "U+2756 Black diamond minus white x"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2756, Black diamond minus white x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2756, Black diamond minus white x. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black diamond minus white x
 
@@ -38697,9 +38697,9 @@ id: "u2757"
 title: "U+2757 Heavy exclamation mark symbol"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2757, Heavy exclamation mark symbol. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2757, Heavy exclamation mark symbol. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy exclamation mark symbol
 
@@ -38718,9 +38718,9 @@ id: "u2758"
 title: "U+2758 Light vertical bar"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2758, Light vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2758, Light vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Light vertical bar
 
@@ -38739,9 +38739,9 @@ id: "u2759"
 title: "U+2759 Medium vertical bar"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2759, Medium vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2759, Medium vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium vertical bar
 
@@ -38760,9 +38760,9 @@ id: "u275a"
 title: "U+275A Heavy vertical bar"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275A, Heavy vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275A, Heavy vertical bar. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy vertical bar
 
@@ -38781,9 +38781,9 @@ id: "u275b"
 title: "U+275B Heavy single turned comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275B, Heavy single turned comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275B, Heavy single turned comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy single turned comma quotation mark ornament
 
@@ -38802,9 +38802,9 @@ id: "u275c"
 title: "U+275C Heavy single comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275C, Heavy single comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275C, Heavy single comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy single comma quotation mark ornament
 
@@ -38823,9 +38823,9 @@ id: "u275d"
 title: "U+275D Heavy double turned comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275D, Heavy double turned comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275D, Heavy double turned comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy double turned comma quotation mark ornament
 
@@ -38844,9 +38844,9 @@ id: "u275e"
 title: "U+275E Heavy double comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275E, Heavy double comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275E, Heavy double comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy double comma quotation mark ornament
 
@@ -38865,9 +38865,9 @@ id: "u275f"
 title: "U+275F Heavy low single comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+275F, Heavy low single comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+275F, Heavy low single comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy low single comma quotation mark ornament
 
@@ -38886,9 +38886,9 @@ id: "u2760"
 title: "U+2760 Heavy low double comma quotation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2760, Heavy low double comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2760, Heavy low double comma quotation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy low double comma quotation mark ornament
 
@@ -38907,9 +38907,9 @@ id: "u2761"
 title: "U+2761 Curved stem paragraph sign ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2761, Curved stem paragraph sign ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2761, Curved stem paragraph sign ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Curved stem paragraph sign ornament
 
@@ -38928,9 +38928,9 @@ id: "u2762"
 title: "U+2762 Heavy exclamation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2762, Heavy exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2762, Heavy exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy exclamation mark ornament
 
@@ -38949,9 +38949,9 @@ id: "u2763"
 title: "U+2763 Heavy heart exclamation mark ornament"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2763, Heavy heart exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2763, Heavy heart exclamation mark ornament. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy heart exclamation mark ornament
 
@@ -38970,9 +38970,9 @@ id: "u2764"
 title: "U+2764 Heavy black heart"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2764, Heavy black heart. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2764, Heavy black heart. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black heart
 
@@ -38991,9 +38991,9 @@ id: "u2765"
 title: "U+2765 Rotated heavy black heart bullet"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2765, Rotated heavy black heart bullet. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2765, Rotated heavy black heart bullet. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Rotated heavy black heart bullet
 
@@ -39012,9 +39012,9 @@ id: "u2766"
 title: "U+2766 Floral heart"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2766, Floral heart. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2766, Floral heart. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Floral heart
 
@@ -39033,9 +39033,9 @@ id: "u2767"
 title: "U+2767 Rotated floral heart bullet"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2767, Rotated floral heart bullet. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2767, Rotated floral heart bullet. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Rotated floral heart bullet
 
@@ -39054,9 +39054,9 @@ id: "u2768"
 title: "U+2768 Medium left parenthesis ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+2768, Medium left parenthesis ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2768, Medium left parenthesis ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium left parenthesis ornament
 
@@ -39075,9 +39075,9 @@ id: "u2769"
 title: "U+2769 Medium right parenthesis ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+2769, Medium right parenthesis ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2769, Medium right parenthesis ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium right parenthesis ornament
 
@@ -39096,9 +39096,9 @@ id: "u276a"
 title: "U+276A Medium flattened left parenthesis ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+276A, Medium flattened left parenthesis ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276A, Medium flattened left parenthesis ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium flattened left parenthesis ornament
 
@@ -39117,9 +39117,9 @@ id: "u276b"
 title: "U+276B Medium flattened right parenthesis ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+276B, Medium flattened right parenthesis ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276B, Medium flattened right parenthesis ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium flattened right parenthesis ornament
 
@@ -39138,9 +39138,9 @@ id: "u276c"
 title: "U+276C Medium left-pointing angle bracket ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+276C, Medium left-pointing angle bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276C, Medium left-pointing angle bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium left-pointing angle bracket ornament
 
@@ -39159,9 +39159,9 @@ id: "u276d"
 title: "U+276D Medium right-pointing angle bracket ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+276D, Medium right-pointing angle bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276D, Medium right-pointing angle bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium right-pointing angle bracket ornament
 
@@ -39180,9 +39180,9 @@ id: "u276e"
 title: "U+276E Heavy left-pointing angle quotation mark ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+276E, Heavy left-pointing angle quotation mark ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276E, Heavy left-pointing angle quotation mark ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy left-pointing angle quotation mark ornament
 
@@ -39201,9 +39201,9 @@ id: "u276f"
 title: "U+276F Heavy right-pointing angle quotation mark ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+276F, Heavy right-pointing angle quotation mark ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+276F, Heavy right-pointing angle quotation mark ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy right-pointing angle quotation mark ornament
 
@@ -39222,9 +39222,9 @@ id: "u2770"
 title: "U+2770 Heavy left-pointing angle bracket ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+2770, Heavy left-pointing angle bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2770, Heavy left-pointing angle bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy left-pointing angle bracket ornament
 
@@ -39243,9 +39243,9 @@ id: "u2771"
 title: "U+2771 Heavy right-pointing angle bracket ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+2771, Heavy right-pointing angle bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2771, Heavy right-pointing angle bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy right-pointing angle bracket ornament
 
@@ -39264,9 +39264,9 @@ id: "u2772"
 title: "U+2772 Light left tortoise shell bracket ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+2772, Light left tortoise shell bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2772, Light left tortoise shell bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Light left tortoise shell bracket ornament
 
@@ -39285,9 +39285,9 @@ id: "u2773"
 title: "U+2773 Light right tortoise shell bracket ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+2773, Light right tortoise shell bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2773, Light right tortoise shell bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Light right tortoise shell bracket ornament
 
@@ -39306,9 +39306,9 @@ id: "u2774"
 title: "U+2774 Medium left curly bracket ornament"
 parent: "block-dingbats"
 tags: ["opening"]
+description: "U+2774, Medium left curly bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2774, Medium left curly bracket ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium left curly bracket ornament
 
@@ -39327,9 +39327,9 @@ id: "u2775"
 title: "U+2775 Medium right curly bracket ornament"
 parent: "block-dingbats"
 tags: ["closing"]
+description: "U+2775, Medium right curly bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2775, Medium right curly bracket ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Medium right curly bracket ornament
 
@@ -39348,9 +39348,9 @@ id: "u2776"
 title: "U+2776 Dingbat negative circled digit one"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2776, Dingbat negative circled digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2776, Dingbat negative circled digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit one
 
@@ -39370,9 +39370,9 @@ id: "u2777"
 title: "U+2777 Dingbat negative circled digit two"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2777, Dingbat negative circled digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2777, Dingbat negative circled digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit two
 
@@ -39392,9 +39392,9 @@ id: "u2778"
 title: "U+2778 Dingbat negative circled digit three"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2778, Dingbat negative circled digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2778, Dingbat negative circled digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit three
 
@@ -39414,9 +39414,9 @@ id: "u2779"
 title: "U+2779 Dingbat negative circled digit four"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2779, Dingbat negative circled digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2779, Dingbat negative circled digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit four
 
@@ -39436,9 +39436,9 @@ id: "u277a"
 title: "U+277A Dingbat negative circled digit five"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277A, Dingbat negative circled digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277A, Dingbat negative circled digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit five
 
@@ -39458,9 +39458,9 @@ id: "u277b"
 title: "U+277B Dingbat negative circled digit six"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277B, Dingbat negative circled digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277B, Dingbat negative circled digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit six
 
@@ -39480,9 +39480,9 @@ id: "u277c"
 title: "U+277C Dingbat negative circled digit seven"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277C, Dingbat negative circled digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277C, Dingbat negative circled digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit seven
 
@@ -39502,9 +39502,9 @@ id: "u277d"
 title: "U+277D Dingbat negative circled digit eight"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277D, Dingbat negative circled digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277D, Dingbat negative circled digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit eight
 
@@ -39524,9 +39524,9 @@ id: "u277e"
 title: "U+277E Dingbat negative circled digit nine"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277E, Dingbat negative circled digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277E, Dingbat negative circled digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled digit nine
 
@@ -39546,9 +39546,9 @@ id: "u277f"
 title: "U+277F Dingbat negative circled number ten"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+277F, Dingbat negative circled number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+277F, Dingbat negative circled number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled number ten
 
@@ -39568,9 +39568,9 @@ id: "u2780"
 title: "U+2780 Dingbat circled sans-serif digit one"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2780, Dingbat circled sans-serif digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2780, Dingbat circled sans-serif digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit one
 
@@ -39590,9 +39590,9 @@ id: "u2781"
 title: "U+2781 Dingbat circled sans-serif digit two"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2781, Dingbat circled sans-serif digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2781, Dingbat circled sans-serif digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit two
 
@@ -39612,9 +39612,9 @@ id: "u2782"
 title: "U+2782 Dingbat circled sans-serif digit three"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2782, Dingbat circled sans-serif digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2782, Dingbat circled sans-serif digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit three
 
@@ -39634,9 +39634,9 @@ id: "u2783"
 title: "U+2783 Dingbat circled sans-serif digit four"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2783, Dingbat circled sans-serif digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2783, Dingbat circled sans-serif digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit four
 
@@ -39656,9 +39656,9 @@ id: "u2784"
 title: "U+2784 Dingbat circled sans-serif digit five"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2784, Dingbat circled sans-serif digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2784, Dingbat circled sans-serif digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit five
 
@@ -39678,9 +39678,9 @@ id: "u2785"
 title: "U+2785 Dingbat circled sans-serif digit six"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2785, Dingbat circled sans-serif digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2785, Dingbat circled sans-serif digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit six
 
@@ -39700,9 +39700,9 @@ id: "u2786"
 title: "U+2786 Dingbat circled sans-serif digit seven"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2786, Dingbat circled sans-serif digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2786, Dingbat circled sans-serif digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit seven
 
@@ -39722,9 +39722,9 @@ id: "u2787"
 title: "U+2787 Dingbat circled sans-serif digit eight"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2787, Dingbat circled sans-serif digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2787, Dingbat circled sans-serif digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit eight
 
@@ -39744,9 +39744,9 @@ id: "u2788"
 title: "U+2788 Dingbat circled sans-serif digit nine"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2788, Dingbat circled sans-serif digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2788, Dingbat circled sans-serif digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif digit nine
 
@@ -39766,9 +39766,9 @@ id: "u2789"
 title: "U+2789 Dingbat circled sans-serif number ten"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2789, Dingbat circled sans-serif number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2789, Dingbat circled sans-serif number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat circled sans-serif number ten
 
@@ -39788,9 +39788,9 @@ id: "u278a"
 title: "U+278A Dingbat negative circled sans-serif digit one"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278A, Dingbat negative circled sans-serif digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278A, Dingbat negative circled sans-serif digit one. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit one
 
@@ -39810,9 +39810,9 @@ id: "u278b"
 title: "U+278B Dingbat negative circled sans-serif digit two"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278B, Dingbat negative circled sans-serif digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278B, Dingbat negative circled sans-serif digit two. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit two
 
@@ -39832,9 +39832,9 @@ id: "u278c"
 title: "U+278C Dingbat negative circled sans-serif digit three"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278C, Dingbat negative circled sans-serif digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278C, Dingbat negative circled sans-serif digit three. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit three
 
@@ -39854,9 +39854,9 @@ id: "u278d"
 title: "U+278D Dingbat negative circled sans-serif digit four"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278D, Dingbat negative circled sans-serif digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278D, Dingbat negative circled sans-serif digit four. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit four
 
@@ -39876,9 +39876,9 @@ id: "u278e"
 title: "U+278E Dingbat negative circled sans-serif digit five"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278E, Dingbat negative circled sans-serif digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278E, Dingbat negative circled sans-serif digit five. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit five
 
@@ -39898,9 +39898,9 @@ id: "u278f"
 title: "U+278F Dingbat negative circled sans-serif digit six"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+278F, Dingbat negative circled sans-serif digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+278F, Dingbat negative circled sans-serif digit six. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit six
 
@@ -39920,9 +39920,9 @@ id: "u2790"
 title: "U+2790 Dingbat negative circled sans-serif digit seven"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2790, Dingbat negative circled sans-serif digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2790, Dingbat negative circled sans-serif digit seven. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit seven
 
@@ -39942,9 +39942,9 @@ id: "u2791"
 title: "U+2791 Dingbat negative circled sans-serif digit eight"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2791, Dingbat negative circled sans-serif digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2791, Dingbat negative circled sans-serif digit eight. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit eight
 
@@ -39964,9 +39964,9 @@ id: "u2792"
 title: "U+2792 Dingbat negative circled sans-serif digit nine"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2792, Dingbat negative circled sans-serif digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2792, Dingbat negative circled sans-serif digit nine. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif digit nine
 
@@ -39986,9 +39986,9 @@ id: "u2793"
 title: "U+2793 Dingbat negative circled sans-serif number ten"
 parent: "block-dingbats"
 tags: ["number"]
+description: "U+2793, Dingbat negative circled sans-serif number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2793, Dingbat negative circled sans-serif number ten. Number of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dingbat negative circled sans-serif number ten
 
@@ -40008,9 +40008,9 @@ id: "u2794"
 title: "U+2794 Heavy wide-headed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2794, Heavy wide-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2794, Heavy wide-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy wide-headed rightwards arrow
 
@@ -40029,9 +40029,9 @@ id: "u2795"
 title: "U+2795 Heavy plus sign"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2795, Heavy plus sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2795, Heavy plus sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy plus sign
 
@@ -40050,9 +40050,9 @@ id: "u2796"
 title: "U+2796 Heavy minus sign"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2796, Heavy minus sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2796, Heavy minus sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy minus sign
 
@@ -40071,9 +40071,9 @@ id: "u2797"
 title: "U+2797 Heavy division sign"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2797, Heavy division sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2797, Heavy division sign. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy division sign
 
@@ -40092,9 +40092,9 @@ id: "u2798"
 title: "U+2798 Heavy south east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2798, Heavy south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2798, Heavy south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy south east arrow
 
@@ -40113,9 +40113,9 @@ id: "u2799"
 title: "U+2799 Heavy rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+2799, Heavy rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+2799, Heavy rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy rightwards arrow
 
@@ -40134,9 +40134,9 @@ id: "u279a"
 title: "U+279A Heavy north east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279A, Heavy north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279A, Heavy north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy north east arrow
 
@@ -40155,9 +40155,9 @@ id: "u279b"
 title: "U+279B Drafting point rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279B, Drafting point rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279B, Drafting point rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Drafting point rightwards arrow
 
@@ -40176,9 +40176,9 @@ id: "u279c"
 title: "U+279C Heavy round-tipped rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279C, Heavy round-tipped rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279C, Heavy round-tipped rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy round-tipped rightwards arrow
 
@@ -40197,9 +40197,9 @@ id: "u279d"
 title: "U+279D Triangle-headed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279D, Triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279D, Triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Triangle-headed rightwards arrow
 
@@ -40218,9 +40218,9 @@ id: "u279e"
 title: "U+279E Heavy triangle-headed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279E, Heavy triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279E, Heavy triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy triangle-headed rightwards arrow
 
@@ -40239,9 +40239,9 @@ id: "u279f"
 title: "U+279F Dashed triangle-headed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+279F, Dashed triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+279F, Dashed triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Dashed triangle-headed rightwards arrow
 
@@ -40260,9 +40260,9 @@ id: "u27a0"
 title: "U+27A0 Heavy dashed triangle-headed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A0, Heavy dashed triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A0, Heavy dashed triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy dashed triangle-headed rightwards arrow
 
@@ -40281,9 +40281,9 @@ id: "u27a1"
 title: "U+27A1 Black rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A1, Black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A1, Black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black rightwards arrow
 
@@ -40302,9 +40302,9 @@ id: "u27a2"
 title: "U+27A2 Three-d top-lighted rightwards arrowhead"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A2, Three-d top-lighted rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A2, Three-d top-lighted rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Three-d top-lighted rightwards arrowhead
 
@@ -40323,9 +40323,9 @@ id: "u27a3"
 title: "U+27A3 Three-d bottom-lighted rightwards arrowhead"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A3, Three-d bottom-lighted rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A3, Three-d bottom-lighted rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Three-d bottom-lighted rightwards arrowhead
 
@@ -40344,9 +40344,9 @@ id: "u27a4"
 title: "U+27A4 Black rightwards arrowhead"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A4, Black rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A4, Black rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black rightwards arrowhead
 
@@ -40365,9 +40365,9 @@ id: "u27a5"
 title: "U+27A5 Heavy black curved downwards and rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A5, Heavy black curved downwards and rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A5, Heavy black curved downwards and rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black curved downwards and rightwards arrow
 
@@ -40386,9 +40386,9 @@ id: "u27a6"
 title: "U+27A6 Heavy black curved upwards and rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A6, Heavy black curved upwards and rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A6, Heavy black curved upwards and rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black curved upwards and rightwards arrow
 
@@ -40407,9 +40407,9 @@ id: "u27a7"
 title: "U+27A7 Squat black rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A7, Squat black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A7, Squat black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Squat black rightwards arrow
 
@@ -40428,9 +40428,9 @@ id: "u27a8"
 title: "U+27A8 Heavy concave-pointed black rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A8, Heavy concave-pointed black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A8, Heavy concave-pointed black rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy concave-pointed black rightwards arrow
 
@@ -40449,9 +40449,9 @@ id: "u27a9"
 title: "U+27A9 Right-shaded white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27A9, Right-shaded white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27A9, Right-shaded white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Right-shaded white rightwards arrow
 
@@ -40470,9 +40470,9 @@ id: "u27aa"
 title: "U+27AA Left-shaded white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AA, Left-shaded white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AA, Left-shaded white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Left-shaded white rightwards arrow
 
@@ -40491,9 +40491,9 @@ id: "u27ab"
 title: "U+27AB Back-tilted shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AB, Back-tilted shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AB, Back-tilted shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Back-tilted shadowed white rightwards arrow
 
@@ -40512,9 +40512,9 @@ id: "u27ac"
 title: "U+27AC Front-tilted shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AC, Front-tilted shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AC, Front-tilted shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Front-tilted shadowed white rightwards arrow
 
@@ -40533,9 +40533,9 @@ id: "u27ad"
 title: "U+27AD Heavy lower right-shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AD, Heavy lower right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AD, Heavy lower right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy lower right-shadowed white rightwards arrow
 
@@ -40554,9 +40554,9 @@ id: "u27ae"
 title: "U+27AE Heavy upper right-shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AE, Heavy upper right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AE, Heavy upper right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy upper right-shadowed white rightwards arrow
 
@@ -40575,9 +40575,9 @@ id: "u27af"
 title: "U+27AF Notched lower right-shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27AF, Notched lower right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27AF, Notched lower right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Notched lower right-shadowed white rightwards arrow
 
@@ -40596,9 +40596,9 @@ id: "u27b0"
 title: "U+27B0 Curly loop"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B0, Curly loop. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B0, Curly loop. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Curly loop
 
@@ -40617,9 +40617,9 @@ id: "u27b1"
 title: "U+27B1 Notched upper right-shadowed white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B1, Notched upper right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B1, Notched upper right-shadowed white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Notched upper right-shadowed white rightwards arrow
 
@@ -40638,9 +40638,9 @@ id: "u27b2"
 title: "U+27B2 Circled heavy white rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B2, Circled heavy white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B2, Circled heavy white rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Circled heavy white rightwards arrow
 
@@ -40659,9 +40659,9 @@ id: "u27b3"
 title: "U+27B3 White-feathered rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B3, White-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B3, White-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # White-feathered rightwards arrow
 
@@ -40680,9 +40680,9 @@ id: "u27b4"
 title: "U+27B4 Black-feathered south east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B4, Black-feathered south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B4, Black-feathered south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black-feathered south east arrow
 
@@ -40701,9 +40701,9 @@ id: "u27b5"
 title: "U+27B5 Black-feathered rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B5, Black-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B5, Black-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black-feathered rightwards arrow
 
@@ -40722,9 +40722,9 @@ id: "u27b6"
 title: "U+27B6 Black-feathered north east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B6, Black-feathered north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B6, Black-feathered north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Black-feathered north east arrow
 
@@ -40743,9 +40743,9 @@ id: "u27b7"
 title: "U+27B7 Heavy black-feathered south east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B7, Heavy black-feathered south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B7, Heavy black-feathered south east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black-feathered south east arrow
 
@@ -40764,9 +40764,9 @@ id: "u27b8"
 title: "U+27B8 Heavy black-feathered rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B8, Heavy black-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B8, Heavy black-feathered rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black-feathered rightwards arrow
 
@@ -40785,9 +40785,9 @@ id: "u27b9"
 title: "U+27B9 Heavy black-feathered north east arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27B9, Heavy black-feathered north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27B9, Heavy black-feathered north east arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy black-feathered north east arrow
 
@@ -40806,9 +40806,9 @@ id: "u27ba"
 title: "U+27BA Teardrop-barbed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BA, Teardrop-barbed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BA, Teardrop-barbed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Teardrop-barbed rightwards arrow
 
@@ -40827,9 +40827,9 @@ id: "u27bb"
 title: "U+27BB Heavy teardrop-shanked rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BB, Heavy teardrop-shanked rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BB, Heavy teardrop-shanked rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy teardrop-shanked rightwards arrow
 
@@ -40848,9 +40848,9 @@ id: "u27bc"
 title: "U+27BC Wedge-tailed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BC, Wedge-tailed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BC, Wedge-tailed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Wedge-tailed rightwards arrow
 
@@ -40869,9 +40869,9 @@ id: "u27bd"
 title: "U+27BD Heavy wedge-tailed rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BD, Heavy wedge-tailed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BD, Heavy wedge-tailed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Heavy wedge-tailed rightwards arrow
 
@@ -40890,9 +40890,9 @@ id: "u27be"
 title: "U+27BE Open-outlined rightwards arrow"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BE, Open-outlined rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BE, Open-outlined rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Open-outlined rightwards arrow
 
@@ -40911,9 +40911,9 @@ id: "u27bf"
 title: "U+27BF Double curly loop"
 parent: "block-dingbats"
 tags: ["symbol"]
+description: "U+27BF, Double curly loop. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 updated: {"date":"2026-12-29"}
 showUpdated: false
-description: "U+27BF, Double curly loop. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
 -->
 # Double curly loop
 

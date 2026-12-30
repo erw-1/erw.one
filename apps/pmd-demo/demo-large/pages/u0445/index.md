@@ -1,6 +1,7 @@
 ---
 title: "U+0445 Cyrillic small letter ha"
 description: "U+0445, Cyrillic small letter ha. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0445/"
 updated: "2026-12-29"
 lang: "en"
 ---

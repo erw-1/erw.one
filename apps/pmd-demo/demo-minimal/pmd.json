@@ -1,6 +1,7 @@
 {
   "pmd": 1,
   "title": "Bread",
+  "lang": "en",
   "theme": "light",
   "accent": "#8a5a2b",
   "editorLink": false,
@@ -35,6 +36,7 @@
   "site": {
     "visibility": "public",
     "description": "A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.",
-    "themeColor": "#ffffff"
+    "themeColor": "#ffffff",
+    "showFavicon": false
   }
 }

@@ -1,6 +1,7 @@
 ---
 title: "U+0023 Number sign"
 description: "U+0023, Number sign. Punctuation of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0023/"
 updated: "2026-12-29"
 lang: "en"
 ---

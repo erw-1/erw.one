@@ -1,6 +1,7 @@
 ---
 title: "U+0388 Greek capital letter epsilon with tonos"
 description: "U+0388, Greek capital letter epsilon with tonos. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0388/"
 updated: "2026-12-29"
 lang: "en"
 ---

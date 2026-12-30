@@ -1,5 +1,6 @@
 ---
 title: "Diagrams"
+url: "https://erw.one/apps/pmd-demo/demo/pages/diagrams/"
 updated: "2026-10-04"
 lang: "en"
 ---

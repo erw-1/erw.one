@@ -1,6 +1,7 @@
 ---
 title: "U+3071 Hiragana letter pa"
 description: "U+3071, Hiragana letter pa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3071/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+250A Box drawings light quadruple dash vertical"
 description: "U+250A, Box drawings light quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u250a/"
 updated: "2026-12-29"
 lang: "en"
 ---

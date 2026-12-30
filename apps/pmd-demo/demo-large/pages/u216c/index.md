@@ -1,6 +1,7 @@
 ---
 title: "U+216C Roman numeral fifty"
 description: "U+216C, Roman numeral fifty. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u216c/"
 updated: "2026-12-29"
 lang: "en"
 ---

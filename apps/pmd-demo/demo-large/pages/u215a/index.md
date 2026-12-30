@@ -1,6 +1,7 @@
 ---
 title: "U+215A Vulgar fraction five sixths"
 description: "U+215A, Vulgar fraction five sixths. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u215a/"
 updated: "2026-12-29"
 lang: "en"
 ---

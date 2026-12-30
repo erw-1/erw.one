@@ -1,6 +1,7 @@
 ---
 title: "U+270F Pencil"
 description: "U+270F, Pencil. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u270f/"
 updated: "2026-12-29"
 lang: "en"
 ---

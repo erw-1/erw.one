@@ -1,6 +1,7 @@
 ---
 title: "U+0446 Cyrillic small letter tse"
 description: "U+0446, Cyrillic small letter tse. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0446/"
 updated: "2026-12-29"
 lang: "en"
 ---

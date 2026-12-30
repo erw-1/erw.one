@@ -1,6 +1,7 @@
 ---
 title: "U+30B2 Katakana letter ge"
 description: "U+30B2, Katakana letter ge. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30b2/"
 updated: "2026-12-29"
 lang: "en"
 ---

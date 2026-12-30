@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Under the hood</ShortName>
+  <Description>The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.</Description>
+  <Image>https://erw.one/apps/pmd-demo/demo-site/assets/icon.svg</Image>
+  <Url type="text/html" template="https://erw.one/apps/pmd-demo/demo-site/?q={searchTerms}"/>
+</OpenSearchDescription>

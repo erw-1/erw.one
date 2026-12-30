@@ -1,6 +1,7 @@
 ---
 title: "U+25E3 Black lower left triangle"
 description: "U+25E3, Black lower left triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25e3/"
 updated: "2026-12-29"
 lang: "en"
 ---

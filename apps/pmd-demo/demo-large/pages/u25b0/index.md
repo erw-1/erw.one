@@ -1,6 +1,7 @@
 ---
 title: "U+25B0 Black parallelogram"
 description: "U+25B0, Black parallelogram. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25b0/"
 updated: "2026-12-29"
 lang: "en"
 ---

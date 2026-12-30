@@ -1,6 +1,7 @@
 ---
 title: "U+0442 Cyrillic small letter te"
 description: "U+0442, Cyrillic small letter te. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0442/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+224F Difference between"
 description: "U+224F, Difference between. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u224f/"
 updated: "2026-12-29"
 lang: "en"
 ---

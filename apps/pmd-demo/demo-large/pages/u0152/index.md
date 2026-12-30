@@ -1,6 +1,7 @@
 ---
 title: "U+0152 Latin capital ligature oe"
 description: "U+0152, Latin capital ligature oe. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0152/"
 updated: "2026-12-29"
 lang: "en"
 ---

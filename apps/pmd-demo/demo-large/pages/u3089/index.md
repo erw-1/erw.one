@@ -1,6 +1,7 @@
 ---
 title: "U+3089 Hiragana letter ra"
 description: "U+3089, Hiragana letter ra. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3089/"
 updated: "2026-12-29"
 lang: "en"
 ---

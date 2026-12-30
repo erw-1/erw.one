@@ -1,6 +1,7 @@
 ---
 title: "U+22C5 Dot operator"
 description: "U+22C5, Dot operator. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22c5/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "References"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/sources/"
 updated: "2026-12-29"
 lang: "en"
 ---

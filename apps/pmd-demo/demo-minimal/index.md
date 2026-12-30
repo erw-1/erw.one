@@ -1,6 +1,7 @@
 ---
 title: "Bread"
 description: "A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong."
+url: "https://erw.one/apps/pmd-demo/demo-minimal/"
 updated: "2026-12-29"
 lang: "en"
 ---

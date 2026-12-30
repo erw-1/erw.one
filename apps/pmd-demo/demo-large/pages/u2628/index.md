@@ -1,6 +1,7 @@
 ---
 title: "U+2628 Cross of lorraine"
 description: "U+2628, Cross of lorraine. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2628/"
 updated: "2026-12-29"
 lang: "en"
 ---

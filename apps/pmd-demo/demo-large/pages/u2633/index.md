@@ -1,6 +1,7 @@
 ---
 title: "U+2633 Trigram for thunder"
 description: "U+2633, Trigram for thunder. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2633/"
 updated: "2026-12-29"
 lang: "en"
 ---

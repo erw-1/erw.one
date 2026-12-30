@@ -1,6 +1,7 @@
 ---
 title: "U+21A3 Rightwards arrow with tail"
 description: "U+21A3, Rightwards arrow with tail. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21a3/"
 updated: "2026-12-29"
 lang: "en"
 ---

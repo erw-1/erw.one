@@ -1,6 +1,7 @@
 ---
 title: "U+00FD Latin small letter y with acute"
 description: "U+00FD, Latin small letter y with acute. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00fd/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+25F9 Upper right triangle"
 description: "U+25F9, Upper right triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25f9/"
 updated: "2026-12-29"
 lang: "en"
 ---

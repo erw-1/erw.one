@@ -1,5 +1,6 @@
 ---
 title: "What goes wrong"
+url: "https://erw.one/apps/pmd-demo/demo-minimal/pages/wrong/"
 updated: "2026-12-29"
 lang: "en"
 ---

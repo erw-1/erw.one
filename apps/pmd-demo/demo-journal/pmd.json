@@ -28,6 +28,8 @@
       "week": "skip",
       "day": "h2",
       "weekNumber": "year"
-    }
+    },
+    "journalTitle": "weekday",
+    "journalOrder": "newest"
   }
 }

@@ -1,5 +1,6 @@
 ---
 title: "Imports"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/imports/"
 updated: "2026-12-29"
 lang: "en"
 ---

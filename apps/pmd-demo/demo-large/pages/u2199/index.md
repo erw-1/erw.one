@@ -1,6 +1,7 @@
 ---
 title: "U+2199 South west arrow"
 description: "U+2199, South west arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2199/"
 updated: "2026-12-29"
 lang: "en"
 ---

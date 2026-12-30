@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="Georgia, serif" font-size="17" fill="#12303c">
+  <rect width="760" height="320" rx="10" fill="#eef5f7"/>
+  <ellipse cx="270" cy="160" rx="170" ry="104" fill="#9cc9d8"/>
+  <circle cx="270" cy="160" r="94" fill="#c9b78f"/>
+  <path d="M228 98c26-12 46 4 40 22s-34 12-40 30-22 10-30-6 8-36 30-46zm74 62c22-8 44 6 38 28s-22 34-36 26-20-46-2-54z" fill="#8fa877"/>
+  <circle cx="650" cy="160" r="26" fill="#d9d9d4" stroke="#9a9a92"/>
+  <g stroke="#12303c" stroke-width="2.500" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 160h110m-12-7 12 7-12 7"/>
+    <path d="M364 160h50m-10-6 10 6-10 6"/>
+    <path d="M176 160h-50m10-6-10 6 10 6"/>
+  </g>
+  <text x="650" y="216" text-anchor="middle">Moon</text>
+  <text x="270" y="166" text-anchor="middle">Earth</text>
+  <text x="505" y="142" text-anchor="middle">pull</text>
+  <text x="104" y="40" text-anchor="middle">stays behind</text>
+  <text x="432" y="40" text-anchor="middle">runs ahead</text>
+  <path d="M104 50q0 40 16 66M432 50q0 40-14 62" fill="none" stroke="#12303c" stroke-dasharray="4 4"/>
+</svg>

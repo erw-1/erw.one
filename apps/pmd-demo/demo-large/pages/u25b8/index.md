@@ -1,6 +1,7 @@
 ---
 title: "U+25B8 Black right-pointing small triangle"
 description: "U+25B8, Black right-pointing small triangle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25b8/"
 updated: "2026-12-29"
 lang: "en"
 ---

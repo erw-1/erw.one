@@ -1,6 +1,7 @@
 ---
 title: "U+26FF White flag with horizontal middle black stripe"
 description: "U+26FF, White flag with horizontal middle black stripe. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26ff/"
 updated: "2026-12-29"
 lang: "en"
 ---

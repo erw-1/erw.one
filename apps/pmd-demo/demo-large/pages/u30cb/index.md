@@ -1,6 +1,7 @@
 ---
 title: "U+30CB Katakana letter ni"
 description: "U+30CB, Katakana letter ni. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30cb/"
 updated: "2026-12-29"
 lang: "en"
 ---

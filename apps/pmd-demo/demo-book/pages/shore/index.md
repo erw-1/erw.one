@@ -1,5 +1,6 @@
 ---
 title: "Life between the marks"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/shore/"
 updated: "2026-12-29"
 lang: "en"
 ---

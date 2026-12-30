@@ -1,5 +1,6 @@
 ---
 title: "Table of contents"
+url: "https://erw.one/apps/pmd-demo/demo/pages/toc/"
 updated: "2026-10-03"
 lang: "en"
 ---

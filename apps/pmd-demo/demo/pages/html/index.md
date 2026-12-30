@@ -1,5 +1,6 @@
 ---
 title: "HTML and embedded pages"
+url: "https://erw.one/apps/pmd-demo/demo/pages/html/"
 updated: "2026-12-29"
 lang: "en"
 ---

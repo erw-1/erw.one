@@ -1,6 +1,7 @@
 ---
 title: "U+272C Black centre white star"
 description: "U+272C, Black centre white star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u272c/"
 updated: "2026-12-29"
 lang: "en"
 ---

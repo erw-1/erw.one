@@ -1,6 +1,7 @@
 ---
 title: "U+004B Latin capital letter k"
 description: "U+004B, Latin capital letter k. Uppercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u004b/"
 updated: "2026-12-29"
 lang: "en"
 ---

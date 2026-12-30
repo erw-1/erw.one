@@ -1,6 +1,7 @@
 ---
 title: "U+03BB Greek small letter lamda"
 description: "U+03BB, Greek small letter lamda. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03bb/"
 updated: "2026-12-29"
 lang: "en"
 ---

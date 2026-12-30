@@ -1,6 +1,7 @@
 ---
 title: "U+05DD Hebrew letter final mem"
 description: "U+05DD, Hebrew letter final mem. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05dd/"
 updated: "2026-12-29"
 lang: "en"
 ---

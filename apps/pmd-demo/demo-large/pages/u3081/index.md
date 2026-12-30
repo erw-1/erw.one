@@ -1,6 +1,7 @@
 ---
 title: "U+3081 Hiragana letter me"
 description: "U+3081, Hiragana letter me. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3081/"
 updated: "2026-12-29"
 lang: "en"
 ---

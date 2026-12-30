@@ -1,6 +1,7 @@
 ---
 title: "U+2193 Downwards arrow"
 description: "U+2193, Downwards arrow. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2193/"
 updated: "2026-12-29"
 lang: "en"
 ---

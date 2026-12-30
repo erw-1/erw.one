@@ -1,6 +1,7 @@
 ---
 title: "U+3065 Hiragana letter du"
 description: "U+3065, Hiragana letter du. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3065/"
 updated: "2026-12-29"
 lang: "en"
 ---

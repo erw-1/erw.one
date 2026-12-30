@@ -1,6 +1,7 @@
 ---
 title: "U+2751 Lower right shadowed white square"
 description: "U+2751, Lower right shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2751/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00E2 Latin small letter a with circumflex"
 description: "U+00E2, Latin small letter a with circumflex. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00e2/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+0452 Cyrillic small letter dje"
 description: "U+0452, Cyrillic small letter dje. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0452/"
 updated: "2026-12-29"
 lang: "en"
 ---

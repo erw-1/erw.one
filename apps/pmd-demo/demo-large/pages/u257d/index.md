@@ -1,6 +1,7 @@
 ---
 title: "U+257D Box drawings light up and heavy down"
 description: "U+257D, Box drawings light up and heavy down. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u257d/"
 updated: "2026-12-29"
 lang: "en"
 ---

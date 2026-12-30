@@ -1,6 +1,7 @@
 ---
 title: "U+217D Small roman numeral one hundred"
 description: "U+217D, Small roman numeral one hundred. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u217d/"
 updated: "2026-12-29"
 lang: "en"
 ---

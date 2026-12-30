@@ -1,6 +1,7 @@
 ---
 title: "U+00E7 Latin small letter c with cedilla"
 description: "U+00E7, Latin small letter c with cedilla. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00e7/"
 updated: "2026-12-29"
 lang: "en"
 ---

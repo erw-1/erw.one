@@ -1,5 +1,6 @@
 ---
 title: "Basic Latin"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-basic-latin/"
 updated: "2026-12-29"
 lang: "en"
 ---

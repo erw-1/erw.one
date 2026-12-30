@@ -1,6 +1,7 @@
 ---
 title: "U+041F Cyrillic capital letter pe"
 description: "U+041F, Cyrillic capital letter pe. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u041f/"
 updated: "2026-12-29"
 lang: "en"
 ---

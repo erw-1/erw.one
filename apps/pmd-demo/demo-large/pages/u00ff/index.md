@@ -1,6 +1,7 @@
 ---
 title: "U+00FF Latin small letter y with diaeresis"
 description: "U+00FF, Latin small letter y with diaeresis. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ff/"
 updated: "2026-12-29"
 lang: "en"
 ---

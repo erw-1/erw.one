@@ -1,6 +1,7 @@
 ---
 title: "U+00E3 Latin small letter a with tilde"
 description: "U+00E3, Latin small letter a with tilde. Lowercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00e3/"
 updated: "2026-12-29"
 lang: "en"
 ---

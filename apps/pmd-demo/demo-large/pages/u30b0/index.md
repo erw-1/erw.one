@@ -1,6 +1,7 @@
 ---
 title: "U+30B0 Katakana letter gu"
 description: "U+30B0, Katakana letter gu. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30b0/"
 updated: "2026-12-29"
 lang: "en"
 ---

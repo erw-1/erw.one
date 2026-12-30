@@ -1,5 +1,6 @@
 ---
 title: "model-viewer"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/model_viewer/"
 updated: "2026-12-29"
 lang: "en"
 ---

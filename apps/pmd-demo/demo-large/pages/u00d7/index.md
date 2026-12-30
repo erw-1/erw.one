@@ -1,6 +1,7 @@
 ---
 title: "U+00D7 Multiplication sign"
 description: "U+00D7, Multiplication sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00d7/"
 updated: "2026-12-29"
 lang: "en"
 ---

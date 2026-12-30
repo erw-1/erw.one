@@ -1,6 +1,7 @@
 ---
 title: "U+21EC Upwards white arrow on pedestal with horizontal bar"
 description: "U+21EC, Upwards white arrow on pedestal with horizontal bar. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21ec/"
 updated: "2026-12-29"
 lang: "en"
 ---

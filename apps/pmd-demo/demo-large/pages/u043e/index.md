@@ -1,6 +1,7 @@
 ---
 title: "U+043E Cyrillic small letter o"
 description: "U+043E, Cyrillic small letter o. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u043e/"
 updated: "2026-12-29"
 lang: "en"
 ---

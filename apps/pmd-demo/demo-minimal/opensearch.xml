@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Bread</ShortName>
+  <Description>A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.</Description>
+  <Url type="text/html" template="https://erw.one/apps/pmd-demo/demo-minimal/?q={searchTerms}"/>
+</OpenSearchDescription>

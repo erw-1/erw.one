@@ -1,6 +1,7 @@
 ---
 title: "U+21A1 Downwards two headed arrow"
 description: "U+21A1, Downwards two headed arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21a1/"
 updated: "2026-12-29"
 lang: "en"
 ---

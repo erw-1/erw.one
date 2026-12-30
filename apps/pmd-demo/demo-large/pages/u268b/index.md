@@ -1,6 +1,7 @@
 ---
 title: "U+268B Monogram for yin"
 description: "U+268B, Monogram for yin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u268b/"
 updated: "2026-12-29"
 lang: "en"
 ---

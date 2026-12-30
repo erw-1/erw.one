@@ -1,5 +1,6 @@
 ---
 title: "Glossary"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/glossary/"
 updated: "2026-12-29"
 lang: "en"
 ---

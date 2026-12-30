@@ -1,6 +1,7 @@
 ---
 title: "U+042B Cyrillic capital letter yeru"
 description: "U+042B, Cyrillic capital letter yeru. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u042b/"
 updated: "2026-12-29"
 lang: "en"
 ---

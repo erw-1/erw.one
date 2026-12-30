@@ -1,6 +1,7 @@
 ---
 title: "U+304A Hiragana letter o"
 description: "U+304A, Hiragana letter o. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u304a/"
 updated: "2026-12-29"
 lang: "en"
 ---

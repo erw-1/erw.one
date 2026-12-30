@@ -1,6 +1,7 @@
 ---
 title: "U+039B Greek capital letter lamda"
 description: "U+039B, Greek capital letter lamda. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u039b/"
 updated: "2026-12-29"
 lang: "en"
 ---

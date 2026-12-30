@@ -1,6 +1,7 @@
 ---
 title: "U+227F Succeeds or equivalent to"
 description: "U+227F, Succeeds or equivalent to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u227f/"
 updated: "2026-12-29"
 lang: "en"
 ---

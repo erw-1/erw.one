@@ -1,6 +1,7 @@
 ---
 title: "U+26E3 Heavy circle with stroke and two dots above"
 description: "U+26E3, Heavy circle with stroke and two dots above. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26e3/"
 updated: "2026-12-29"
 lang: "en"
 ---

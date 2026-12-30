@@ -1,5 +1,6 @@
 ---
 title: "Python with packages"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/python/"
 updated: "2026-12-29"
 lang: "en"
 ---

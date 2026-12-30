@@ -1,6 +1,7 @@
 ---
 title: "U+03A0 Greek capital letter pi"
 description: "U+03A0, Greek capital letter pi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03a0/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2743 Heavy teardrop-spoked pinwheel asterisk"
 description: "U+2743, Heavy teardrop-spoked pinwheel asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2743/"
 updated: "2026-12-29"
 lang: "en"
 ---

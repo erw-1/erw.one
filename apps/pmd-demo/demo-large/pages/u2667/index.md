@@ -1,6 +1,7 @@
 ---
 title: "U+2667 White club suit"
 description: "U+2667, White club suit. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2667/"
 updated: "2026-12-29"
 lang: "en"
 ---

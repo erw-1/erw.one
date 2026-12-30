@@ -1,6 +1,7 @@
 ---
 title: "U+21AB Leftwards arrow with loop"
 description: "U+21AB, Leftwards arrow with loop. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21ab/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+30F3 Katakana letter n"
 description: "U+30F3, Katakana letter n. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30f3/"
 updated: "2026-12-29"
 lang: "en"
 ---

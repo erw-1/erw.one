@@ -1,6 +1,7 @@
 ---
 title: "📖 Content"
 description: "Seventeen kinds of content a portable.md page can hold."
+url: "https://erw.one/apps/pmd-demo/demo/pages/content/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 {
   "pmd": 1,
   "title": "Every character",
+  "lang": "en",
   "accent": "#c678dd",
   "reader": {
     "sidebarHome": true,

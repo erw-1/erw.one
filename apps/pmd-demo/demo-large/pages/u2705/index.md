@@ -1,6 +1,7 @@
 ---
 title: "U+2705 White heavy check mark"
 description: "U+2705, White heavy check mark. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2705/"
 updated: "2026-12-29"
 lang: "en"
 ---

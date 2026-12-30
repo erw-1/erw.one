@@ -1,6 +1,7 @@
 ---
 title: "U+25D2 Circle with lower half black"
 description: "U+25D2, Circle with lower half black. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25d2/"
 updated: "2026-12-29"
 lang: "en"
 ---

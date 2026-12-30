@@ -1,0 +1,18 @@
+{
+  "pmd": 1,
+  "title": "Every character",
+  "lang": "en",
+  "accent": "#c678dd",
+  "reader": {
+    "sidebarHome": true,
+    "tocTitle": "contents",
+    "searchButton": true
+  },
+  "site": {
+    "visibility": "public",
+    "description": "Unicode characters, a page each: a large project to test the reader with.",
+    "themeColor": "#1e1e1e",
+    "icon": "assets/icon.svg",
+    "showFavicon": true
+  }
+}

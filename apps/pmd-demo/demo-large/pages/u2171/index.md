@@ -1,6 +1,7 @@
 ---
 title: "U+2171 Small roman numeral two"
 description: "U+2171, Small roman numeral two. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2171/"
 updated: "2026-12-29"
 lang: "en"
 ---

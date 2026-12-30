@@ -1,6 +1,7 @@
 ---
 title: "U+039E Greek capital letter xi"
 description: "U+039E, Greek capital letter xi. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u039e/"
 updated: "2026-12-29"
 lang: "en"
 ---

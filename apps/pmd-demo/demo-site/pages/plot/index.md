@@ -1,5 +1,6 @@
 ---
 title: "Observable Plot"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/plot/"
 updated: "2026-12-29"
 lang: "en"
 ---

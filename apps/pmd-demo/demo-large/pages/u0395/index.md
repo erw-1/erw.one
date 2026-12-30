@@ -1,6 +1,7 @@
 ---
 title: "U+0395 Greek capital letter epsilon"
 description: "U+0395, Greek capital letter epsilon. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0395/"
 updated: "2026-12-29"
 lang: "en"
 ---

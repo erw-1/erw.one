@@ -1,6 +1,7 @@
 ---
 title: "U+2534 Box drawings light up and horizontal"
 description: "U+2534, Box drawings light up and horizontal. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2534/"
 updated: "2026-12-29"
 lang: "en"
 ---

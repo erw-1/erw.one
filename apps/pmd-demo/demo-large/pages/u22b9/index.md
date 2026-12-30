@@ -1,6 +1,7 @@
 ---
 title: "U+22B9 Hermitian conjugate matrix"
 description: "U+22B9, Hermitian conjugate matrix. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22b9/"
 updated: "2026-12-29"
 lang: "en"
 ---

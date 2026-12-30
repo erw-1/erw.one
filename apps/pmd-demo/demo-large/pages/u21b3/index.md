@@ -1,6 +1,7 @@
 ---
 title: "U+21B3 Downwards arrow with tip rightwards"
 description: "U+21B3, Downwards arrow with tip rightwards. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21b3/"
 updated: "2026-12-29"
 lang: "en"
 ---

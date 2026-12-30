@@ -1,6 +1,7 @@
 ---
 title: "U+22F7 Small element of with overbar"
 description: "U+22F7, Small element of with overbar. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22f7/"
 updated: "2026-12-29"
 lang: "en"
 ---

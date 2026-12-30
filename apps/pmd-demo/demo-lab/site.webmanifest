@@ -1,0 +1,15 @@
+{
+  "name": "The lab",
+  "short_name": "The lab",
+  "description": "Pages that compute: SQL, React, Graphviz, Vega-Lite, imports from npm and Observable, pandas and matplotlib.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 ---
 title: "U+0649 Arabic letter alef maksura"
 description: "U+0649, Arabic letter alef maksura. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0649/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+012A Latin capital letter i with macron"
 description: "U+012A, Latin capital letter i with macron. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u012a/"
 updated: "2026-12-29"
 lang: "en"
 ---

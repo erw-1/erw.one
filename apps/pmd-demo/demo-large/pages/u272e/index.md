@@ -1,6 +1,7 @@
 ---
 title: "U+272E Heavy outlined black star"
 description: "U+272E, Heavy outlined black star. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u272e/"
 updated: "2026-12-29"
 lang: "en"
 ---

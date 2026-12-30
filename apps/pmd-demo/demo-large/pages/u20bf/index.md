@@ -1,6 +1,7 @@
 ---
 title: "U+20BF Bitcoin sign"
 description: "U+20BF, Bitcoin sign. Currency of the Currency block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u20bf/"
 updated: "2026-12-29"
 lang: "en"
 ---

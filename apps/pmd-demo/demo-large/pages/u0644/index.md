@@ -1,6 +1,7 @@
 ---
 title: "U+0644 Arabic letter lam"
 description: "U+0644, Arabic letter lam. Letter of the Arabic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0644/"
 updated: "2026-12-29"
 lang: "en"
 ---

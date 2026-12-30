@@ -1,5 +1,6 @@
 ---
 title: "Code that runs"
+url: "https://erw.one/apps/pmd-demo/demo/pages/running/"
 updated: "2026-12-29"
 lang: "en"
 ---

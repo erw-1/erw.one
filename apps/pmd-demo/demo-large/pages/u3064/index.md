@@ -1,6 +1,7 @@
 ---
 title: "U+3064 Hiragana letter tu"
 description: "U+3064, Hiragana letter tu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3064/"
 updated: "2026-12-29"
 lang: "en"
 ---

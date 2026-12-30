@@ -1,6 +1,7 @@
 ---
 title: "U+2564 Box drawings down single and horizontal double"
 description: "U+2564, Box drawings down single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2564/"
 updated: "2026-12-29"
 lang: "en"
 ---

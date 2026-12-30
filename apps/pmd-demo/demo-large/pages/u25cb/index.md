@@ -1,6 +1,7 @@
 ---
 title: "U+25CB White circle"
 description: "U+25CB, White circle. Symbol of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25cb/"
 updated: "2026-12-29"
 lang: "en"
 ---

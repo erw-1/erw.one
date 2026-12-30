@@ -1,6 +1,7 @@
 ---
 title: "U+2200 For all"
 description: "U+2200, For all. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2200/"
 updated: "2026-12-29"
 lang: "en"
 ---

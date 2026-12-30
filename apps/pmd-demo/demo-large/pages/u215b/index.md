@@ -1,6 +1,7 @@
 ---
 title: "U+215B Vulgar fraction one eighth"
 description: "U+215B, Vulgar fraction one eighth. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u215b/"
 updated: "2026-12-29"
 lang: "en"
 ---

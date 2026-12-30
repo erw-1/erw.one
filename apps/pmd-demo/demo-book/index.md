@@ -1,6 +1,7 @@
 ---
 title: "Tides"
 description: "A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks."
+url: "https://erw.one/apps/pmd-demo/demo-book/"
 updated: "2026-12-29"
 lang: "en"
 ---

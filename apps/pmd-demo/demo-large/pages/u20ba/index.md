@@ -1,6 +1,7 @@
 ---
 title: "U+20BA Turkish lira sign"
 description: "U+20BA, Turkish lira sign. Currency of the Currency block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u20ba/"
 updated: "2026-12-29"
 lang: "en"
 ---

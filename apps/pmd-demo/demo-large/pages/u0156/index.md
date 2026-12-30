@@ -1,6 +1,7 @@
 ---
 title: "U+0156 Latin capital letter r with cedilla"
 description: "U+0156, Latin capital letter r with cedilla. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0156/"
 updated: "2026-12-29"
 lang: "en"
 ---

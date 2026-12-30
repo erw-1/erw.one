@@ -1,6 +1,7 @@
 ---
 title: "U+307A Hiragana letter pe"
 description: "U+307A, Hiragana letter pe. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u307a/"
 updated: "2026-12-29"
 lang: "en"
 ---

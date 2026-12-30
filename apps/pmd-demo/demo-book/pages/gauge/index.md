@@ -1,5 +1,6 @@
 ---
 title: "Measuring a tide"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/gauge/"
 updated: "2026-12-29"
 lang: "en"
 ---

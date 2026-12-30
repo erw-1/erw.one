@@ -1,5 +1,6 @@
 ---
 title: "Geometric Shapes"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-geometric-shapes/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+219D Rightwards wave arrow"
 description: "U+219D, Rightwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u219d/"
 updated: "2026-12-29"
 lang: "en"
 ---

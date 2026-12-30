@@ -1,6 +1,7 @@
 ---
 title: "U+220D Small contains as member"
 description: "U+220D, Small contains as member. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u220d/"
 updated: "2026-12-29"
 lang: "en"
 ---

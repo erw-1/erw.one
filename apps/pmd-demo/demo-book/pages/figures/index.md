@@ -1,5 +1,6 @@
 ---
 title: "Figures, tables and equations"
+url: "https://erw.one/apps/pmd-demo/demo-book/pages/figures/"
 updated: "2026-12-29"
 lang: "en"
 ---

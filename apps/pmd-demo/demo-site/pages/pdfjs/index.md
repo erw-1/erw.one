@@ -1,5 +1,6 @@
 ---
 title: "PDF.js"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/pdfjs/"
 updated: "2026-12-29"
 lang: "en"
 ---

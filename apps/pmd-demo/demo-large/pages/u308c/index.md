@@ -1,6 +1,7 @@
 ---
 title: "U+308C Hiragana letter re"
 description: "U+308C, Hiragana letter re. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u308c/"
 updated: "2026-12-29"
 lang: "en"
 ---

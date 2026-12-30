@@ -1,6 +1,7 @@
 ---
 title: "U+218B Turned digit three"
 description: "U+218B, Turned digit three. Symbol of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u218b/"
 updated: "2026-12-29"
 lang: "en"
 ---

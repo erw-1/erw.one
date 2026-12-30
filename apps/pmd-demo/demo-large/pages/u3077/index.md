@@ -1,6 +1,7 @@
 ---
 title: "U+3077 Hiragana letter pu"
 description: "U+3077, Hiragana letter pu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3077/"
 updated: "2026-12-29"
 lang: "en"
 ---

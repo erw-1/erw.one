@@ -1,0 +1,15 @@
+{
+  "name": "Under the hood",
+  "short_name": "Under the hood",
+  "description": "The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#14121f",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

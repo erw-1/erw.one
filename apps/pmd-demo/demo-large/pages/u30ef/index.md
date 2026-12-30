@@ -1,6 +1,7 @@
 ---
 title: "U+30EF Katakana letter wa"
 description: "U+30EF, Katakana letter wa. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30ef/"
 updated: "2026-12-29"
 lang: "en"
 ---

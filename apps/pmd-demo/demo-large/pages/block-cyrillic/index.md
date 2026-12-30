@@ -1,5 +1,6 @@
 ---
 title: "Cyrillic"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-cyrillic/"
 updated: "2026-12-29"
 lang: "en"
 ---

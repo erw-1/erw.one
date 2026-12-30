@@ -1,6 +1,7 @@
 ---
 title: "U+2548 Box drawings up light and down horizontal heavy"
 description: "U+2548, Box drawings up light and down horizontal heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2548/"
 updated: "2026-12-29"
 lang: "en"
 ---

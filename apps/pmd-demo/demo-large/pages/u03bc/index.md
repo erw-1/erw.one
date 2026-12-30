@@ -1,6 +1,7 @@
 ---
 title: "U+03BC Greek small letter mu"
 description: "U+03BC, Greek small letter mu. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03bc/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2019 Right single quotation mark"
 description: "U+2019, Right single quotation mark. Closing quote of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2019/"
 updated: "2026-12-29"
 lang: "en"
 ---

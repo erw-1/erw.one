@@ -1,6 +1,7 @@
 ---
 title: "U+27A2 Three-d top-lighted rightwards arrowhead"
 description: "U+27A2, Three-d top-lighted rightwards arrowhead. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u27a2/"
 updated: "2026-12-29"
 lang: "en"
 ---

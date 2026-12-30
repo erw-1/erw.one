@@ -1,5 +1,6 @@
 ---
 title: "Journal"
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal/"
 updated: "2026-12-28"
 lang: "fr"
 ---

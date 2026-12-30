@@ -2,9 +2,9 @@
 id: "home"
 title: "Carnet du jardin"
 kind: "home"
+description: "Une année de potager, notée jour après jour : semis, récoltes, pluie et merles."
 updated: {"date":"2026-12-28"}
 showUpdated: false
-description: "Une année de potager, notée jour après jour : semis, récoltes, pluie et merles."
 -->
 # Carnet du jardin
 
@@ -45,8 +45,8 @@ id: "journal-2026-12"
 title: "Décembre 2026"
 parent: "journal-2026"
 tags: ["repos"]
-updated: {"date":"2026-12-28"}
 description: "Décembre 2026 au potager, en 5 notes. Bilan."
+updated: {"date":"2026-12-28"}
 -->
 # Décembre 2026
 
@@ -77,8 +77,8 @@ id: "journal-2026-11"
 title: "Novembre 2026"
 parent: "journal-2026"
 tags: ["repos"]
-updated: {"date":"2026-11-29"}
 description: "Novembre 2026 au potager, en 4 notes. Le jardin se couvre."
+updated: {"date":"2026-11-29"}
 -->
 # Novembre 2026
 
@@ -105,8 +105,8 @@ id: "journal-2026-10"
 title: "Octobre 2026"
 parent: "journal-2026"
 tags: ["plantation"]
-updated: {"date":"2026-10-25"}
 description: "Octobre 2026 au potager, en 4 notes. On range."
+updated: {"date":"2026-10-25"}
 -->
 # Octobre 2026
 
@@ -132,9 +132,9 @@ Dernières tomates cueillies vertes, posées dans un carton avec une pomme. Elle
 id: "journal-2026-09"
 title: "Septembre 2026"
 parent: "journal-2026"
-tags: ["récolte","semis"]
-updated: {"date":"2026-09-27"}
+tags: ["récolte", "semis"]
 description: "Septembre 2026 au potager, en 4 notes. On rentre les réserves."
+updated: {"date":"2026-09-27"}
 -->
 # Septembre 2026
 
@@ -160,9 +160,9 @@ Pommes de terre arrachées : 38 kg pour trente plants. Deux bons kilos de plus q
 id: "journal-2026-08"
 title: "Août 2026"
 parent: "journal-2026"
-tags: ["récolte","arrosage"]
-updated: {"date":"2026-08-30"}
+tags: ["récolte", "arrosage"]
 description: "Août 2026 au potager, en 5 notes. Le mois des bocaux."
+updated: {"date":"2026-08-30"}
 -->
 # Août 2026
 
@@ -192,9 +192,9 @@ Tout mûrit à la fois. Quatre kilos de tomates, trois de haricots, et des prune
 id: "journal-2026-07"
 title: "Juillet 2026"
 parent: "journal-2026"
-tags: ["récolte","arrosage"]
-updated: {"date":"2026-07-30"}
+tags: ["récolte", "arrosage"]
 description: "Juillet 2026 au potager, en 5 notes. Chaleur et arrosage."
+updated: {"date":"2026-07-30"}
 -->
 # Juillet 2026
 
@@ -225,8 +225,8 @@ id: "journal-2026-06"
 title: "Juin 2026"
 parent: "journal-2026"
 tags: ["récolte"]
-updated: {"date":"2026-06-27"}
 description: "Juin 2026 au potager, en 4 notes. Les longues soirées."
+updated: {"date":"2026-06-27"}
 -->
 # Juin 2026
 
@@ -253,8 +253,8 @@ id: "journal-2026-05"
 title: "Mai 2026"
 parent: "journal-2026"
 tags: ["plantation"]
-updated: {"date":"2026-05-30"}
 description: "Mai 2026 au potager, en 5 notes. Tout sort."
+updated: {"date":"2026-05-30"}
 -->
 # Mai 2026
 
@@ -291,9 +291,9 @@ Les fèves fleurissent. L'odeur arrive jusqu'à la porte.
 id: "journal-2026-04"
 title: "Avril 2026"
 parent: "journal-2026"
-tags: ["semis","plantation"]
-updated: {"date":"2026-04-26"}
+tags: ["semis", "plantation"]
 description: "Avril 2026 au potager, en 4 notes. On plante, on couvre, on découvre."
+updated: {"date":"2026-04-26"}
 -->
 # Avril 2026
 
@@ -323,8 +323,8 @@ id: "journal-2026-03"
 title: "Mars 2026"
 parent: "journal-2026"
 tags: ["semis"]
-updated: {"date":"2026-03-29"}
 description: "Mars 2026 au potager, en 5 notes. La terre se réchauffe."
+updated: {"date":"2026-03-29"}
 -->
 # Mars 2026
 
@@ -355,8 +355,8 @@ id: "journal-2026-02"
 title: "Février 2026"
 parent: "journal-2026"
 tags: ["semis"]
-updated: {"date":"2026-02-28"}
 description: "Février 2026 au potager, en 4 notes. Les premiers semis, à l'abri."
+updated: {"date":"2026-02-28"}
 -->
 # Février 2026
 
@@ -383,8 +383,8 @@ id: "journal-2026-01"
 title: "Janvier 2026"
 parent: "journal-2026"
 tags: ["repos"]
-updated: {"date":"2026-01-31"}
 description: "Janvier 2026 au potager, en 4 notes. Le mois des plans."
+updated: {"date":"2026-01-31"}
 -->
 # Janvier 2026
 

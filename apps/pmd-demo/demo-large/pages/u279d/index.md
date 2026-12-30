@@ -1,6 +1,7 @@
 ---
 title: "U+279D Triangle-headed rightwards arrow"
 description: "U+279D, Triangle-headed rightwards arrow. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u279d/"
 updated: "2026-12-29"
 lang: "en"
 ---

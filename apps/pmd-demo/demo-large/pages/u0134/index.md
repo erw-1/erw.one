@@ -1,6 +1,7 @@
 ---
 title: "U+0134 Latin capital letter j with circumflex"
 description: "U+0134, Latin capital letter j with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0134/"
 updated: "2026-12-29"
 lang: "en"
 ---

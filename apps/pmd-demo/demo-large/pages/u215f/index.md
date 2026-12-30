@@ -1,6 +1,7 @@
 ---
 title: "U+215F Fraction numerator one"
 description: "U+215F, Fraction numerator one. Number of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u215f/"
 updated: "2026-12-29"
 lang: "en"
 ---

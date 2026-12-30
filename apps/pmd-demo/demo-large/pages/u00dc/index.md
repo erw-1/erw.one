@@ -1,6 +1,7 @@
 ---
 title: "U+00DC Latin capital letter u with diaeresis"
 description: "U+00DC, Latin capital letter u with diaeresis. Uppercase letter of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00dc/"
 updated: "2026-12-29"
 lang: "en"
 ---

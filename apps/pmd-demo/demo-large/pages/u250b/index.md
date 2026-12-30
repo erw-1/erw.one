@@ -1,6 +1,7 @@
 ---
 title: "U+250B Box drawings heavy quadruple dash vertical"
 description: "U+250B, Box drawings heavy quadruple dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u250b/"
 updated: "2026-12-29"
 lang: "en"
 ---

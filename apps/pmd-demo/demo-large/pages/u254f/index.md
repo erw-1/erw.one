@@ -1,6 +1,7 @@
 ---
 title: "U+254F Box drawings heavy double dash vertical"
 description: "U+254F, Box drawings heavy double dash vertical. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u254f/"
 updated: "2026-12-29"
 lang: "en"
 ---

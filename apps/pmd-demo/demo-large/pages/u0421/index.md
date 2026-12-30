@@ -1,6 +1,7 @@
 ---
 title: "U+0421 Cyrillic capital letter es"
 description: "U+0421, Cyrillic capital letter es. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0421/"
 updated: "2026-12-29"
 lang: "en"
 ---

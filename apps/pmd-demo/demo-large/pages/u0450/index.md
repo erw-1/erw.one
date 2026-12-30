@@ -1,6 +1,7 @@
 ---
 title: "U+0450 Cyrillic small letter ie with grave"
 description: "U+0450, Cyrillic small letter ie with grave. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0450/"
 updated: "2026-12-29"
 lang: "en"
 ---

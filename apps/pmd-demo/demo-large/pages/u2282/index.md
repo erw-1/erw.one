@@ -1,6 +1,7 @@
 ---
 title: "U+2282 Subset of"
 description: "U+2282, Subset of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2282/"
 updated: "2026-12-29"
 lang: "en"
 ---

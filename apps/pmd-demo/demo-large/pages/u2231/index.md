@@ -1,6 +1,7 @@
 ---
 title: "U+2231 Clockwise integral"
 description: "U+2231, Clockwise integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2231/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+254A Box drawings left light and right vertical heavy"
 description: "U+254A, Box drawings left light and right vertical heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u254a/"
 updated: "2026-12-29"
 lang: "en"
 ---

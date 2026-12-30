@@ -1,6 +1,7 @@
 ---
 title: "U+21D9 South west double arrow"
 description: "U+21D9, South west double arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21d9/"
 updated: "2026-12-29"
 lang: "en"
 ---

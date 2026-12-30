@@ -1,6 +1,7 @@
 ---
 title: "U+043B Cyrillic small letter el"
 description: "U+043B, Cyrillic small letter el. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u043b/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+2251 Geometrically equal to"
 description: "U+2251, Geometrically equal to. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2251/"
 updated: "2026-12-29"
 lang: "en"
 ---

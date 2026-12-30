@@ -1,6 +1,7 @@
 ---
 title: "U+03CD Greek small letter upsilon with tonos"
 description: "U+03CD, Greek small letter upsilon with tonos. Lowercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03cd/"
 updated: "2026-12-29"
 lang: "en"
 ---

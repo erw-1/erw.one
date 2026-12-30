@@ -1,6 +1,7 @@
 ---
 title: "U+276E Heavy left-pointing angle quotation mark ornament"
 description: "U+276E, Heavy left-pointing angle quotation mark ornament. Opening of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u276e/"
 updated: "2026-12-29"
 lang: "en"
 ---

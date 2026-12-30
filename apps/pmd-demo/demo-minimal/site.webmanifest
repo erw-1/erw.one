@@ -1,0 +1,11 @@
+{
+  "name": "Bread",
+  "short_name": "Bread",
+  "description": "A loaf of bread in three pages: the recipe, the day it takes, and what goes wrong.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}

@@ -1,6 +1,7 @@
 ---
 title: "U+2180 Roman numeral one thousand c d"
 description: "U+2180, Roman numeral one thousand c d. Number letter of the Number Forms block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2180/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+22BE Right angle with arc"
 description: "U+22BE, Right angle with arc. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22be/"
 updated: "2026-12-29"
 lang: "en"
 ---

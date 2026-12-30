@@ -1,6 +1,7 @@
 ---
 title: "U+21C4 Rightwards arrow over leftwards arrow"
 description: "U+21C4, Rightwards arrow over leftwards arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21c4/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Punctuation"
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/block-punctuation/"
 updated: "2026-12-29"
 lang: "en"
 ---

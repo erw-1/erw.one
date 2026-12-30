@@ -1,5 +1,6 @@
 ---
 title: "Code"
+url: "https://erw.one/apps/pmd-demo/demo/pages/code/"
 updated: "2026-09-30"
 lang: "en"
 ---

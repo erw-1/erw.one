@@ -1,1 +1,0 @@
-import{g as s}from"./chunk-6HKOBSQF.js";import{A as e,L as n,ga as i,ha as m}from"./chunk-NNOUXI3A.js";var a=s.EMOJI_NAMES??null,r=e(async()=>{let o=Object.entries(a).filter(([,t])=>t);return new Map(o.map(([t,l])=>[t,i(l)]))}),c=e(async()=>m(await n())),p=o=>a!==null&&[...o.matchAll(/(?=:([\w+-]+):)/g)].every(([,t])=>Object.hasOwn(a,t)),u=o=>p(o)?r():c();export{u as a};

@@ -1,6 +1,7 @@
 ---
 title: "U+2750 Upper right drop-shadowed white square"
 description: "U+2750, Upper right drop-shadowed white square. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2750/"
 updated: "2026-12-29"
 lang: "en"
 ---

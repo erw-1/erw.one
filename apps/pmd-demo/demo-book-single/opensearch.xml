@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Tides</ShortName>
+  <Description>A short book about the tide: what it is, why the sea moves, how it is predicted, and what lives between its marks.</Description>
+  <Image>https://erw.one/apps/pmd-demo/demo-book-single/assets/icon.svg</Image>
+  <Url type="text/html" template="https://erw.one/apps/pmd-demo/demo-book-single/?q={searchTerms}"/>
+</OpenSearchDescription>

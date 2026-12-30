@@ -1,6 +1,7 @@
 ---
 title: "U+0070 Latin small letter p"
 description: "U+0070, Latin small letter p. Lowercase letter of the Basic Latin block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0070/"
 updated: "2026-12-29"
 lang: "en"
 ---

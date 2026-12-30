@@ -1,6 +1,7 @@
 ---
 title: "U+05D0 Hebrew letter alef"
 description: "U+05D0, Hebrew letter alef. Letter of the Hebrew block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u05d0/"
 updated: "2026-12-29"
 lang: "en"
 ---

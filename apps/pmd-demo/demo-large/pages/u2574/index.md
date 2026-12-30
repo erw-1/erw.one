@@ -1,6 +1,7 @@
 ---
 title: "U+2574 Box drawings light left"
 description: "U+2574, Box drawings light left. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2574/"
 updated: "2026-12-29"
 lang: "en"
 ---

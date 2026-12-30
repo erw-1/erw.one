@@ -1,5 +1,6 @@
 ---
 title: "Tree shapes"
+url: "https://erw.one/apps/pmd-demo/demo/pages/tree/"
 updated: "2026-12-29"
 lang: "en"
 ---

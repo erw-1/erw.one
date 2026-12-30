@@ -1,6 +1,7 @@
 ---
 title: "U+3055 Hiragana letter sa"
 description: "U+3055, Hiragana letter sa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3055/"
 updated: "2026-12-29"
 lang: "en"
 ---

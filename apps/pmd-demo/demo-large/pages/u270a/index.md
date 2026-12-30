@@ -1,6 +1,7 @@
 ---
 title: "U+270A Raised fist"
 description: "U+270A, Raised fist. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u270a/"
 updated: "2026-12-29"
 lang: "en"
 ---

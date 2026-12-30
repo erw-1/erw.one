@@ -1,6 +1,7 @@
 ---
 title: "U+255F Box drawings vertical double and right single"
 description: "U+255F, Box drawings vertical double and right single. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u255f/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+21FC Left right arrow with double vertical stroke"
 description: "U+21FC, Left right arrow with double vertical stroke. Math of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21fc/"
 updated: "2026-12-29"
 lang: "en"
 ---

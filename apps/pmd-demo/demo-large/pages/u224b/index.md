@@ -1,6 +1,7 @@
 ---
 title: "U+224B Triple tilde"
 description: "U+224B, Triple tilde. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u224b/"
 updated: "2026-12-29"
 lang: "en"
 ---

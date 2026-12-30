@@ -1,6 +1,7 @@
 ---
 title: "U+011B Latin small letter e with caron"
 description: "U+011B, Latin small letter e with caron. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u011b/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Transclusion"
+url: "https://erw.one/apps/pmd-demo/demo/pages/transclusion/"
 updated: "2026-12-29"
 lang: "en"
 ---

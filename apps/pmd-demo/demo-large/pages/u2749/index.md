@@ -1,6 +1,7 @@
 ---
 title: "U+2749 Balloon-spoked asterisk"
 description: "U+2749, Balloon-spoked asterisk. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2749/"
 updated: "2026-12-29"
 lang: "en"
 ---

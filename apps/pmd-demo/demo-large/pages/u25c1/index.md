@@ -1,6 +1,7 @@
 ---
 title: "U+25C1 White left-pointing triangle"
 description: "U+25C1, White left-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25c1/"
 updated: "2026-12-29"
 lang: "en"
 ---

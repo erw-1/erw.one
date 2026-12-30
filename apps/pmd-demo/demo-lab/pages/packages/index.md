@@ -1,5 +1,6 @@
 ---
 title: "A package of its own"
+url: "https://erw.one/apps/pmd-demo/demo-lab/pages/packages/"
 updated: "2026-12-29"
 lang: "en"
 ---

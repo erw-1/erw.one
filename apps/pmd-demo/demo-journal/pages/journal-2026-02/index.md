@@ -1,6 +1,7 @@
 ---
 title: "Février 2026"
 description: "Février 2026 au potager, en 4 notes. Les premiers semis, à l'abri."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-02/"
 updated: "2026-02-28"
 lang: "fr"
 ---

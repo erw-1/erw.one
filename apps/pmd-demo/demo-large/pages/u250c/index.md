@@ -1,6 +1,7 @@
 ---
 title: "U+250C Box drawings light down and right"
 description: "U+250C, Box drawings light down and right. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u250c/"
 updated: "2026-12-29"
 lang: "en"
 ---

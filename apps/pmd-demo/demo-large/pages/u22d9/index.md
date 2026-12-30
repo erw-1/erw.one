@@ -1,6 +1,7 @@
 ---
 title: "U+22D9 Very much greater-than"
 description: "U+22D9, Very much greater-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22d9/"
 updated: "2026-12-29"
 lang: "en"
 ---

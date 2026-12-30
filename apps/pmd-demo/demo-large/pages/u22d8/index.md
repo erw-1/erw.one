@@ -1,6 +1,7 @@
 ---
 title: "U+22D8 Very much less-than"
 description: "U+22D8, Very much less-than. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22d8/"
 updated: "2026-12-29"
 lang: "en"
 ---

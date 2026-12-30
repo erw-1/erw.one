@@ -1,6 +1,7 @@
 ---
 title: "U+26B0 Coffin"
 description: "U+26B0, Coffin. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26b0/"
 updated: "2026-12-29"
 lang: "en"
 ---

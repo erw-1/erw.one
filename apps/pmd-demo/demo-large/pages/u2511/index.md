@@ -1,6 +1,7 @@
 ---
 title: "U+2511 Box drawings down light and left heavy"
 description: "U+2511, Box drawings down light and left heavy. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2511/"
 updated: "2026-12-29"
 lang: "en"
 ---

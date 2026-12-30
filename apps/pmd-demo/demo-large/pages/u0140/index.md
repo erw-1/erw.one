@@ -1,6 +1,7 @@
 ---
 title: "U+0140 Latin small letter l with middle dot"
 description: "U+0140, Latin small letter l with middle dot. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0140/"
 updated: "2026-12-29"
 lang: "en"
 ---

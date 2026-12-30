@@ -1,6 +1,7 @@
 ---
 title: "U+251A Box drawings up heavy and left light"
 description: "U+251A, Box drawings up heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u251a/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+00AC Not sign"
 description: "U+00AC, Not sign. Math of the Latin-1 Supplement block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u00ac/"
 updated: "2026-12-29"
 lang: "en"
 ---

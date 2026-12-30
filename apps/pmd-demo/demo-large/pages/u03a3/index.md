@@ -1,6 +1,7 @@
 ---
 title: "U+03A3 Greek capital letter sigma"
 description: "U+03A3, Greek capital letter sigma. Uppercase letter of the Greek block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u03a3/"
 updated: "2026-12-29"
 lang: "en"
 ---

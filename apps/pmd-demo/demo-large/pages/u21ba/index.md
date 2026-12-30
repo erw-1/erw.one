@@ -1,6 +1,7 @@
 ---
 title: "U+21BA Anticlockwise open circle arrow"
 description: "U+21BA, Anticlockwise open circle arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u21ba/"
 updated: "2026-12-29"
 lang: "en"
 ---

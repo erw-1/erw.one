@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="240" viewBox="0 0 560 240" font-family="Verdana, DejaVu Sans, sans-serif" font-weight="700" font-size="24">
+	<rect x="60" y="10" width="16" height="230" rx="4" fill="#8a6f57" />
+	<path d="M40 30h440l40 32-40 32H40z" fill="#f2c230" stroke="#22262a" stroke-width="3" stroke-linejoin="round" />
+	<path d="M40 118h440l40 32-40 32H40z" fill="#f2c230" stroke="#22262a" stroke-width="3" stroke-linejoin="round" />
+	<g fill="#22262a">
+		<text x="60" y="71">Marmot Hut</text>
+		<text x="474" y="71" text-anchor="end">3 h</text>
+		<text x="60" y="159">Orse Lake</text>
+		<text x="474" y="159" text-anchor="end">1 h 15</text>
+	</g>
+</svg>

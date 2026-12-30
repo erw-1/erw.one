@@ -1,6 +1,7 @@
 ---
 title: "U+013C Latin small letter l with cedilla"
 description: "U+013C, Latin small letter l with cedilla. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u013c/"
 updated: "2026-12-29"
 lang: "en"
 ---

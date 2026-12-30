@@ -1,6 +1,7 @@
 ---
 title: "U+2740 White florette"
 description: "U+2740, White florette. Symbol of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2740/"
 updated: "2026-12-29"
 lang: "en"
 ---

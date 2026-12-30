@@ -1,6 +1,7 @@
 ---
 title: "Août 2026"
 description: "Août 2026 au potager, en 5 notes. Le mois des bocaux."
+url: "https://erw.one/apps/pmd-demo/demo-journal/pages/journal-2026-08/"
 updated: "2026-08-30"
 lang: "fr"
 ---

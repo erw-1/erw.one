@@ -1,6 +1,7 @@
 ---
 title: "U+201B Single high-reversed-9 quotation mark"
 description: "U+201B, Single high-reversed-9 quotation mark. Opening quote of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u201b/"
 updated: "2026-12-29"
 lang: "en"
 ---

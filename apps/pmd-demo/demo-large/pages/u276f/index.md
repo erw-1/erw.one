@@ -1,6 +1,7 @@
 ---
 title: "U+276F Heavy right-pointing angle quotation mark ornament"
 description: "U+276F, Heavy right-pointing angle quotation mark ornament. Closing of the Dingbats block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u276f/"
 updated: "2026-12-29"
 lang: "en"
 ---

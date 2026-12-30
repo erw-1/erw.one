@@ -1,6 +1,7 @@
 ---
 title: "U+017F Latin small letter long s"
 description: "U+017F, Latin small letter long s. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u017f/"
 updated: "2026-12-29"
 lang: "en"
 ---

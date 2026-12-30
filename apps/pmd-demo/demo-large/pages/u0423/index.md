@@ -1,6 +1,7 @@
 ---
 title: "U+0423 Cyrillic capital letter u"
 description: "U+0423, Cyrillic capital letter u. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0423/"
 updated: "2026-12-29"
 lang: "en"
 ---

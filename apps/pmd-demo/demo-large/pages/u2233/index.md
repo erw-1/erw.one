@@ -1,6 +1,7 @@
 ---
 title: "U+2233 Anticlockwise contour integral"
 description: "U+2233, Anticlockwise contour integral. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2233/"
 updated: "2026-12-29"
 lang: "en"
 ---

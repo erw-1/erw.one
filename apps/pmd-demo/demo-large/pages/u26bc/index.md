@@ -1,6 +1,7 @@
 ---
 title: "U+26BC Sesquiquadrate"
 description: "U+26BC, Sesquiquadrate. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u26bc/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+3067 Hiragana letter de"
 description: "U+3067, Hiragana letter de. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3067/"
 updated: "2026-12-29"
 lang: "en"
 ---

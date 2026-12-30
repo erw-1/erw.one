@@ -1,6 +1,7 @@
 ---
 title: "U+0418 Cyrillic capital letter i"
 description: "U+0418, Cyrillic capital letter i. Uppercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0418/"
 updated: "2026-12-29"
 lang: "en"
 ---

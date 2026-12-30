@@ -1,5 +1,6 @@
 ---
 title: "Everything at once"
+url: "https://erw.one/apps/pmd-demo/demo-site/pages/everything/"
 updated: "2026-12-29"
 lang: "en"
 ---
@@ -28,7 +29,7 @@ The size is that of the first file, as the network carries it. Several libraries
 
 | Page | Updated | Tags |
 | --- | --- | --- |
-| [Marked](../../pages/marked/index.md) | 2026-12-29 | text,parser |
-| [Highlight.js](../../pages/highlight/index.md) | 2026-12-29 | text,color |
-| [KaTeX](../../pages/katex/index.md) | 2026-12-29 | text,math |
-| [Mermaid](../../pages/mermaid/index.md) | 2026-12-29 | diagram,text |
+| [Marked](../../pages/marked/index.md) | 2026-12-29 | text, parser |
+| [Highlight.js](../../pages/highlight/index.md) | 2026-12-29 | text, color |
+| [KaTeX](../../pages/katex/index.md) | 2026-12-29 | text, math |
+| [Mermaid](../../pages/mermaid/index.md) | 2026-12-29 | diagram, text |

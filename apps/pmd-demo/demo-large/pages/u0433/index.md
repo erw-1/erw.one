@@ -1,6 +1,7 @@
 ---
 title: "U+0433 Cyrillic small letter ghe"
 description: "U+0433, Cyrillic small letter ghe. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0433/"
 updated: "2026-12-29"
 lang: "en"
 ---

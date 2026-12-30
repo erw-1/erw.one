@@ -1,6 +1,7 @@
 ---
 title: "U+0167 Latin small letter t with stroke"
 description: "U+0167, Latin small letter t with stroke. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0167/"
 updated: "2026-12-29"
 lang: "en"
 ---

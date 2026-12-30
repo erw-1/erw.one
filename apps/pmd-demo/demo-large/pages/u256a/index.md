@@ -1,6 +1,7 @@
 ---
 title: "U+256A Box drawings vertical single and horizontal double"
 description: "U+256A, Box drawings vertical single and horizontal double. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u256a/"
 updated: "2026-12-29"
 lang: "en"
 ---

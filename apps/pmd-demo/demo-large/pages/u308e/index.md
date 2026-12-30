@@ -1,6 +1,7 @@
 ---
 title: "U+308E Hiragana letter small wa"
 description: "U+308E, Hiragana letter small wa. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u308e/"
 updated: "2026-12-29"
 lang: "en"
 ---

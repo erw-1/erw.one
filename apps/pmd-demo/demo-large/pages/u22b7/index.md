@@ -1,6 +1,7 @@
 ---
 title: "U+22B7 Image of"
 description: "U+22B7, Image of. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22b7/"
 updated: "2026-12-29"
 lang: "en"
 ---

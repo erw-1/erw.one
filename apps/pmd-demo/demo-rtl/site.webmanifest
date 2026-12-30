@@ -1,0 +1,15 @@
+{
+  "name": "نجوم بأسماء عربية",
+  "short_name": "نجوم بأسماء عربية",
+  "description": "ثمانية نجوم حفظت لغات العالم أسماءها العربية: أصل الاسم وموضع النجم ولمعانه.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "assets/icon.svg"
+    }
+  ]
+}

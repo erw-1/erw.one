@@ -1,6 +1,7 @@
 ---
 title: "U+219C Leftwards wave arrow"
 description: "U+219C, Leftwards wave arrow. Symbol of the Arrows block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u219c/"
 updated: "2026-12-29"
 lang: "en"
 ---

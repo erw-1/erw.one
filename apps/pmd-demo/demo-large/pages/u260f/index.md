@@ -1,6 +1,7 @@
 ---
 title: "U+260F White telephone"
 description: "U+260F, White telephone. Symbol of the Miscellaneous Symbols block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u260f/"
 updated: "2026-12-29"
 lang: "en"
 ---

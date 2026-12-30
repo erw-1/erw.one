@@ -1,6 +1,7 @@
 {
   "pmd": 1,
   "title": "Under the hood",
+  "lang": "en",
   "accent": "#8b7cf6",
   "editorLink": false,
   "emoji": [
@@ -85,9 +86,9 @@
     "description": "The open-source libraries that draw a portable.md page: what each does, when it loads and how large it is.",
     "themeColor": "#14121f",
     "icon": "assets/icon.svg",
-    "shareTitle": "Under the hood of portable.md",
-    "shareDescription": "What draws the text, the code, the math, the diagrams, the maps and the models of a page.",
     "showLogo": true,
-    "showFavicon": true
+    "showFavicon": true,
+    "shareTitle": "Under the hood of portable.md",
+    "shareDescription": "What draws the text, the code, the math, the diagrams, the maps and the models of a page."
   }
 }

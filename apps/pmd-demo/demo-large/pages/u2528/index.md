@@ -1,6 +1,7 @@
 ---
 title: "U+2528 Box drawings vertical heavy and left light"
 description: "U+2528, Box drawings vertical heavy and left light. Symbol of the Box Drawing block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2528/"
 updated: "2026-12-29"
 lang: "en"
 ---

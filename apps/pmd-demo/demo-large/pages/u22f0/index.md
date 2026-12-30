@@ -1,6 +1,7 @@
 ---
 title: "U+22F0 Up right diagonal ellipsis"
 description: "U+22F0, Up right diagonal ellipsis. Math of the Mathematical Operators block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u22f0/"
 updated: "2026-12-29"
 lang: "en"
 ---

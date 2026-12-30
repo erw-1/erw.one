@@ -1,6 +1,7 @@
 ---
 title: "U+044A Cyrillic small letter hard sign"
 description: "U+044A, Cyrillic small letter hard sign. Lowercase letter of the Cyrillic block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u044a/"
 updated: "2026-12-29"
 lang: "en"
 ---

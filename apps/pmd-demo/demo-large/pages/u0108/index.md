@@ -1,6 +1,7 @@
 ---
 title: "U+0108 Latin capital letter c with circumflex"
 description: "U+0108, Latin capital letter c with circumflex. Uppercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0108/"
 updated: "2026-12-29"
 lang: "en"
 ---

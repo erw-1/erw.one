@@ -1,6 +1,7 @@
 ---
 title: "U+0119 Latin small letter e with ogonek"
 description: "U+0119, Latin small letter e with ogonek. Lowercase letter of the Latin Extended-A block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u0119/"
 updated: "2026-12-29"
 lang: "en"
 ---

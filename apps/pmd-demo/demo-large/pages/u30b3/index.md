@@ -1,6 +1,7 @@
 ---
 title: "U+30B3 Katakana letter ko"
 description: "U+30B3, Katakana letter ko. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30b3/"
 updated: "2026-12-29"
 lang: "en"
 ---

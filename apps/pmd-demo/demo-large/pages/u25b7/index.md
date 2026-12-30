@@ -1,6 +1,7 @@
 ---
 title: "U+25B7 White right-pointing triangle"
 description: "U+25B7, White right-pointing triangle. Math of the Geometric Shapes block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u25b7/"
 updated: "2026-12-29"
 lang: "en"
 ---

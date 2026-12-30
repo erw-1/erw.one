@@ -1,6 +1,7 @@
 ---
 title: "Carnet du jardin"
 description: "Une année de potager, notée jour après jour : semis, récoltes, pluie et merles."
+url: "https://erw.one/apps/pmd-demo/demo-journal/"
 updated: "2026-12-28"
 lang: "fr"
 ---

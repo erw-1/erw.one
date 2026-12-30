@@ -1,5 +1,6 @@
 ---
 title: "Seamless viewers"
+url: "https://erw.one/apps/pmd-demo/demo/pages/seamless/"
 updated: "2026-12-29"
 lang: "en"
 ---

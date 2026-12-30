@@ -1,6 +1,7 @@
 ---
 title: "U+2013 En dash"
 description: "U+2013, En dash. Dash of the Punctuation block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u2013/"
 updated: "2026-12-29"
 lang: "en"
 ---

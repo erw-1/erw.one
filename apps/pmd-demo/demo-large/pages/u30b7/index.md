@@ -1,6 +1,7 @@
 ---
 title: "U+30B7 Katakana letter si"
 description: "U+30B7, Katakana letter si. Letter of the Katakana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u30b7/"
 updated: "2026-12-29"
 lang: "en"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "U+3094 Hiragana letter vu"
 description: "U+3094, Hiragana letter vu. Letter of the Hiragana block: its bytes, its HTML and its relatives."
+url: "https://erw.one/apps/pmd-demo/demo-large/pages/u3094/"
 updated: "2026-12-29"
 lang: "en"
 ---
