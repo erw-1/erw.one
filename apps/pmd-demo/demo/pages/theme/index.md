@@ -13,6 +13,8 @@ A few settings in the project's `pmd.json` change the whole reader. A few reader
 
 Press <kbd>T</kbd> to cycle light and dark. A project picks the first theme with `theme`; a visitor keeps their own choice afterwards.
 
+The icon beside the project's title can change with it: this project has one for each theme (`site.icon` and `site.iconDark`).
+
 ## The accent
 
 This project's accent is `#e8833a`. The reader mixes it into the canvas to make a ramp, and every link, tint and highlight draws from it:

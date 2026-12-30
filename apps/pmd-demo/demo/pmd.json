@@ -62,6 +62,7 @@
     "description": "A visual tour of everything the portable.md reader can show, and every way to change how it looks and moves.",
     "themeColor": "#2a1a10",
     "icon": "assets/site/icon.svg",
+    "iconDark": "assets/site/icon-dark.svg",
     "shareTitle": "portable.md demo",
     "shareDescription": "Text, tables, code, math, 35 diagram types, media, Canvas, queries, and every way to change the reader.",
     "showLogo": true,
