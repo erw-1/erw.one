@@ -72,9 +72,13 @@
 		// landscape screen (SMALL_LANDSCAPE_QUERY and densityFor in core/interface_settings.js; shell/editor_settings.js follows it).
 		const small = (() => { try { return matchMedia("(min-width: 1101px) and (max-width: 1600px) and (max-height: 900px) and (pointer: fine)").matches; } catch { return false; } })();
 		try {
-			const chosen = JSON.parse(localStorage.getItem("pmd-editor-interface-settings") || "null")?.density;
-			document.documentElement.dataset.density = ["comfortable", "compact", "narrow", "compact-narrow"].includes(chosen) ? chosen
+			const root = document.documentElement, chosen = JSON.parse(localStorage.getItem("pmd-editor-interface-settings") || "null") ?? {};
+			root.dataset.density = ["comfortable", "compact", "narrow", "compact-narrow"].includes(chosen.density) ? chosen.density
 				: small ? "compact-narrow" : "comfortable";
+			// The sides of Split, and a top bar that waits above the window (shell/interface_look.js).
+			if (["side", "stacked"].includes(chosen.compareLayout)) root.dataset.compareLayout = chosen.compareLayout;
+			root.toggleAttribute("data-compare-swap", chosen.swapSides === true);
+			root.toggleAttribute("data-autohide-top", chosen.autoHideTopBar === true);
 		} catch {}
 		// The side columns open at their kept widths from the first paint, before the docks are built (docks.js), so the source does
 		// not jump aside as the editor loads. A column kept empty starts closed. A layout nobody arranged ("auto") opens as the default:
@@ -101,22 +105,22 @@
 			}
 		} catch {}
 	</script>
-<link rel="stylesheet" href="assets/styles-8de263aabb.css">
-<link rel="modulepreload" href="assets/main-XZ474GXT.js">
-<link rel="modulepreload" href="assets/chunks/app-6SA3KOVK.js">
+<link rel="stylesheet" href="assets/styles-34bc61e808.css">
+<link rel="modulepreload" href="assets/main-DTHORSKL.js">
+<link rel="modulepreload" href="assets/chunks/app-B274UEVQ.js">
+<link rel="modulepreload" href="assets/chunks/chunk-4FQPHFSI.js">
 <link rel="modulepreload" href="assets/chunks/chunk-CRS5NZ2Y.js">
-<link rel="modulepreload" href="assets/chunks/chunk-F4SGLXEN.js">
-<link rel="modulepreload" href="assets/chunks/chunk-IYLJOASW.js">
-<link rel="modulepreload" href="assets/chunks/chunk-JS7CZIYH.js">
-<link rel="modulepreload" href="assets/chunks/chunk-MDIFX4JH.js">
-<link rel="modulepreload" href="assets/chunks/chunk-NECWHRLN.js">
-<link rel="modulepreload" href="assets/chunks/chunk-PFB3XOT4.js">
-<link rel="modulepreload" href="assets/chunks/chunk-QRWCJKQ2.js">
-<link rel="modulepreload" href="assets/chunks/chunk-RRETEDHN.js">
-<link rel="modulepreload" href="assets/chunks/chunk-ULNOOHKN.js">
-<link rel="modulepreload" href="assets/chunks/chunk-UXKBY7B4.js">
-<link rel="modulepreload" href="assets/chunks/chunk-XKCSISLC.js">
-<script>(()=>{let l=null;try{l=localStorage.getItem("pmd-editor-locale")}catch{}if(!l)for(const v of navigator.languages||[navigator.language]){const c=String(v||"").toLowerCase();if(c.startsWith("fr")||c.startsWith("en")){l=c;break}}if(String(l||"").toLowerCase().startsWith("fr")){const k=document.createElement("link");k.rel="modulepreload";k.href="assets/chunks/fr-NPQMZLTS.js";document.head.append(k)}})()</script>
+<link rel="modulepreload" href="assets/chunks/chunk-FRE5PIJQ.js">
+<link rel="modulepreload" href="assets/chunks/chunk-H2SK5LAS.js">
+<link rel="modulepreload" href="assets/chunks/chunk-HVV3323Z.js">
+<link rel="modulepreload" href="assets/chunks/chunk-ODQ5M6CL.js">
+<link rel="modulepreload" href="assets/chunks/chunk-QKBDKSQK.js">
+<link rel="modulepreload" href="assets/chunks/chunk-SY6DF5LO.js">
+<link rel="modulepreload" href="assets/chunks/chunk-VMB7CMQT.js">
+<link rel="modulepreload" href="assets/chunks/chunk-VUHB3HXM.js">
+<link rel="modulepreload" href="assets/chunks/chunk-YZMJIWZK.js">
+<link rel="modulepreload" href="assets/chunks/chunk-ZPTIK5MX.js">
+<script>(()=>{let l=null;try{l=localStorage.getItem("pmd-editor-locale")}catch{}if(!l)for(const v of navigator.languages||[navigator.language]){const c=String(v||"").toLowerCase();if(c.startsWith("fr")||c.startsWith("en")){l=c;break}}if(String(l||"").toLowerCase().startsWith("fr")){const k=document.createElement("link");k.rel="modulepreload";k.href="assets/chunks/fr-3OYB6CY2.js";document.head.append(k)}})()</script>
 </head>
 <body>
 <a class="skip-link" href="#editor-workspace">Skip to editor</a>
@@ -129,7 +133,7 @@
 </noscript>
 <div id="app" class="app-shell">
 <header class="topbar titlebar">
-<div class="brand" aria-label="portable.md Editor">
+<h1 class="brand" aria-label="portable.md Editor">
 <button class="brand-logo" type="button" aria-label="portable.md Editor" aria-expanded="false" title="Hover to unfold portable.md; click to keep it open">
 <svg class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 75 534 130" aria-hidden="true" focusable="false">
 <g data-logo-glyph="m" data-i18n-skip transform="translate(45 0)"><text class="logo-md" x="0" y="166" transform="scale(1.15 1)">m</text></g>
@@ -146,7 +150,7 @@
 <g class="brand-title" transform="translate(174.27 0)"><text class="logo-ink" x="0" y="166" transform="scale(1.15 1)">Editor</text></g>
 </svg>
 </button>
-</div>
+</h1>
 <nav class="file-actions" aria-label="Project actions">
 <button type="button" id="open-button" data-action="open-center" title="Open, start, or import a project"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.95; --glyph-k: 0.92" data-optical><path d="M3 7V4h7l2 3h9v13H3ZM3 10h18"/></svg><span>Open</span></button>
 <button type="button" id="save-button" data-action="save-center" title="Save / Export (Ctrl+S)">
@@ -157,10 +161,10 @@
 <div class="command-menu">
 <button type="button" id="about-button" data-menu="about" popovertarget="about-panel"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.96" data-optical><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg><span>About</span></button>
 <section id="about-panel" class="command-popover builder-popover about-popover" data-holds-no-draft data-menu-panel="about" popover="auto" aria-labelledby="about-title">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div><strong id="about-title" class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h18v16H3ZM3 9h18m-12 0v11"/></svg>portable.md Editor</strong><small><span>Version</span> <span id="editor-version"></span></small></div>
 <button type="button" class="query-close" popovertarget="about-panel" popovertargetaction="hide" aria-label="Close"></button>
-</header>
+</div>
 <a href="https://github.com/erw-1" target="_blank" rel="noopener noreferrer"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"/><path d="M4 21v-3a8 8 0 0 1 16 0v3"/></svg><span>erw-1 on GitHub</span></a>
 <a href="https://github.com/portable-md" target="_blank" rel="noopener noreferrer"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4ZM14 4h6v6h-6ZM9 15h6v6H9ZM7 10v3h10v-3M12 13v2"/></svg><span data-i18n="credits.organization">portable-md on GitHub</span></a>
 <button type="button" data-action="credits"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21 3.5 12.5a5.5 5.5 0 0 1 8-7.5l.5.5.5-.5a5.5 5.5 0 0 1 8 7.5L12 21Z"/></svg><span data-i18n="credits.title">Credits &amp; contributors</span></button>
@@ -191,8 +195,8 @@
 </div>
 </div>
 </header>
-<section class="formatbar commandbar" role="toolbar" aria-label="Formatting and pmd command bar">
-<div class="history-actions" aria-label="Text history">
+<div class="formatbar commandbar" role="toolbar" aria-label="Formatting and pmd command bar">
+<div class="history-actions" role="group" aria-label="Text history">
 <button type="button" data-history-action="undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>
 <svg viewBox="0 0 24 24" aria-hidden="true" style="scale: 1.1; translate: -2.5% -2.5%" data-optical><path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"></path></svg>
 </button>
@@ -350,20 +354,20 @@
 </details>
 </div>
 <form id="mermaid-builder" class="command-popover builder-popover mermaid-popover" data-menu-panel="mermaid-builder" data-stays-open popover="manual">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="6" rx="1"/><rect x="2" y="16" width="7" height="6" rx="1"/><rect x="15" y="16" width="7" height="6" rx="1"/><path d="M12 8v4M5.5 16v-4h13v4"/></svg>Diagram</strong>
 <small>Mermaid source. The preview keeps the last drawing that parsed.</small>
 </div>
 <button type="button" class="query-close" data-mermaid-cancel popovertarget="mermaid-builder" popovertargetaction="hide" aria-label="Close diagram builder" title="Close"></button>
-</header>
+</div>
 <section class="builder-section mermaid-section" aria-labelledby="mermaid-samples-title">
 <strong id="mermaid-samples-title">Start from a sample<small>replaces the whole diagram</small></strong>
 <div id="mermaid-templates" class="mermaid-templates" aria-label="Diagram samples"></div>
 </section>
 <section class="builder-section mermaid-section mermaid-parts" aria-labelledby="mermaid-parts-title" hidden>
 <strong id="mermaid-parts-title">Add a part<small>inserts one line at the cursor</small></strong>
-<div id="mermaid-snippets" class="mermaid-snippets" aria-label="Diagram parts"></div>
+<div id="mermaid-snippets" class="mermaid-snippets" role="group" aria-label="Diagram parts"></div>
 </section>
 <div class="builder-section mermaid-body">
 <label class="math-source">
@@ -382,13 +386,13 @@
 </footer>
 </form>
 <form id="map-builder" class="command-popover builder-popover query-popover map-popover" data-menu-panel="map-builder" data-stays-open popover="manual" aria-labelledby="map-builder-title">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong id="map-builder-title" class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Style layers</strong>
 <small>Colors, symbols, labels and popups of the map's layers.</small>
 </div>
 <button type="button" class="query-close" popovertarget="map-builder" popovertargetaction="hide" aria-label="Close Style layers" title="Close"></button>
-</header>
+</div>
 <div class="map-builder-body" data-map-body></div>
 <div class="math-status" data-map-status role="status" hidden></div>
 <footer class="query-builder-actions">
@@ -397,13 +401,13 @@
 </footer>
 </form>
 <form id="chart-builder" class="command-popover builder-popover query-popover map-popover chart-popover" data-menu-panel="chart-builder" data-stays-open popover="manual" aria-labelledby="chart-builder-title">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong id="chart-builder-title" class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V6M17 16v-8"/></svg>Chart</strong>
 <small>Bars, lines and more from a data file or a table of the page.</small>
 </div>
 <button type="button" class="query-close" popovertarget="chart-builder" popovertargetaction="hide" aria-label="Close Chart" title="Close"></button>
-</header>
+</div>
 <div class="map-builder-body" data-chart-body></div>
 <div class="math-status" data-chart-status role="status" hidden></div>
 <footer class="query-builder-actions">
@@ -412,13 +416,13 @@
 </footer>
 </form>
 <form id="math-builder" class="command-popover builder-popover math-popover" data-menu-panel="math-builder" data-stays-open popover="manual">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 4H6l7 8-7 8h12M18 4v3m0 10v3"/></svg>Math formula</strong>
 <small>Click a symbol to add it at the cursor. KaTeX/LaTeX syntax.</small>
 </div>
 <button type="button" class="query-close" data-math-cancel popovertarget="math-builder" popovertargetaction="hide" aria-label="Close math builder" title="Close"></button>
-</header>
+</div>
 <div class="builder-section">
 <div id="math-tabs" class="math-tabs" aria-label="Symbol categories"></div>
 <div id="math-palette" class="math-palette" aria-label="Symbols"></div>
@@ -450,17 +454,17 @@
 </footer>
 </form>
 <div id="emoji-popover" class="command-popover builder-popover emoji-popover" data-menu-panel="emoji" popover="auto">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 9h.01M16 9h.01M8 14a4.5 4.5 0 0 0 8 0"/></svg>Emoji</strong>
 <button type="button" class="query-close" popovertarget="emoji-popover" popovertargetaction="hide" aria-label="Close emoji picker" title="Close"></button>
-</header>
+</div>
 <div class="builder-search"><input id="emoji-search" type="search" placeholder="Search emoji…" aria-label="Search emoji" autocomplete="off"></div>
 <div id="emoji-themes" class="emoji-themes" aria-label="Emoji themes"></div>
-<div id="emoji-picker" class="emoji-picker" aria-label="Emoji"></div>
+<div id="emoji-picker" class="emoji-picker" role="group" aria-label="Emoji"></div>
 <div id="emoji-status" class="emoji-status" aria-live="polite">Open to load emoji</div>
 </div>
 <div id="asset-gallery-popover" class="command-popover builder-popover asset-gallery-popover" data-menu-panel="file-gallery" popover="auto">
-<header class="query-builder-head asset-gallery-head">
+<div class="query-builder-head asset-gallery-head">
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7V4h7l3 3h8v13H3ZM3 10h18"/></svg>Files in assets</strong>
 <div class="asset-gallery-actions">
 <button type="button" class="asset-gallery-action" data-asset-gallery-upload>
@@ -485,7 +489,7 @@
 </button>
 </div>
 <button type="button" class="query-close" popovertarget="asset-gallery-popover" popovertargetaction="hide" aria-label="Close file gallery" title="Close"></button>
-</header>
+</div>
 <p id="asset-gallery-workspace" class="asset-gallery-workspace"></p>
 <div id="asset-gallery" class="asset-gallery" role="list" aria-label="Files in assets"></div>
 <section class="asset-gallery-emoji" data-asset-gallery-emoji hidden>
@@ -513,13 +517,13 @@
 				} catch {}
 			</script>
 <form id="transclusion-builder" class="command-popover builder-popover query-popover" data-menu-panel="transclusion-builder" data-stays-open popover="manual">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7H3v14h13v-5M8 3h13v13H8ZM11 7h7m-7 4h5"/></svg>Transclusion</strong>
 <small>Reuse a whole page or one of its sections.</small>
 </div>
 <button type="button" class="query-close" data-transclusion-cancel popovertarget="transclusion-builder" popovertargetaction="hide" aria-label="Close transclusion builder" title="Close"></button>
-</header>
+</div>
 <section class="query-builder-section" aria-label="Transclusion target">
 <label class="builder-page-search"><span>Search pages and headings</span><input type="search" name="search" autocomplete="off" placeholder="Type a page title or id…"></label>
 <ul class="choice-list" data-transclusion-choices hidden></ul>
@@ -546,13 +550,13 @@
 </footer>
 </form>
 <form id="query-builder" class="command-popover builder-popover query-popover" data-menu-panel="query-builder" data-stays-open popover="manual">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div>
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h18l-7 8v7l-4 2v-9Z"/></svg>Page query</strong>
 <small>Filters combine. Leave one blank to ignore it.</small>
 </div>
 <button type="button" class="query-close" data-query-cancel popovertarget="query-builder" popovertargetaction="hide" aria-label="Close query builder" title="Close"></button>
-</header>
+</div>
 <section class="query-builder-section" aria-labelledby="query-filter-title">
 <strong id="query-filter-title">Match pages</strong>
 <div class="query-filter-grid">
@@ -637,10 +641,10 @@
 </footer>
 </form>
 <div id="columns-insert-popover" class="command-popover builder-popover table-popover" data-menu-panel="columns-insert" popover="auto">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="14" y="4" width="7" height="16" rx="1"/></svg>Columns</strong>
 <button type="button" class="query-close" popovertarget="columns-insert-popover" popovertargetaction="hide" aria-label="Close column picker" title="Close"></button>
-</header>
+</div>
 <form id="columns-form" class="query-builder-section">
 <label>
 <span>Number of columns</span>
@@ -652,44 +656,44 @@
 </form>
 </div>
 <div id="table-insert-popover" class="command-popover builder-popover table-popover" data-menu-panel="table-insert" popover="auto">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 15h18M9 9v11m6-11v11"/></svg>Table</strong>
 <button type="button" class="query-close" popovertarget="table-insert-popover" popovertargetaction="hide" aria-label="Close table tools" title="Close"></button>
-</header>
+</div>
 <div id="table-grid-picker" class="table-grid-picker" aria-label="Insert table size"></div>
 <div id="table-grid-label" class="table-grid-label">Select table size</div>
 </div>
-<div class="command-primary" data-pinned-tools aria-label="Pinned tools" hidden></div>
+<div class="command-primary" data-pinned-tools role="group" aria-label="Pinned tools" hidden></div>
 <div class="commandbar-utilities">
 <button type="button" id="source-width-toggle" class="toolbar-icon-button" aria-pressed="false" data-idle><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 1.01; translate: -2.9% -3%" data-optical><path d="M4 4v16M20 4v16M8 12h8m-5.500-3L7.500 12l3 3m3-6 3 3-3 3"/></svg></button>
 <button type="button" class="toolbar-icon-button" data-source-command="find" title="Find and replace (Ctrl+F)" aria-label="Find and replace" aria-controls="source-search" aria-expanded="false" aria-keyshortcuts="Control+f Meta+f"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 1.03; translate: -3.8% -3.9%" data-optical><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
 <button type="button" class="cheatsheet-open" data-action="cheatsheet" title="Editor cheat sheet (F1 or ?)" aria-label="Editor cheat sheet" aria-keyshortcuts="F1">?</button>
 <div id="cheatsheet-panel" class="builder-popover cheatsheet-popover" data-holds-no-draft popover="manual" role="dialog" aria-labelledby="cheatsheet-panel-title">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div><strong class="builder-title" id="cheatsheet-panel-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3ZM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7Z"/></svg><span>Editor cheat sheet</span></strong></div>
 <button type="button" class="cheatsheet-palette-button">Command palette</button>
 <button type="button" class="cheatsheet-popout-button" title="Open the cheatsheet in a separate window">Pop out</button>
 <button type="button" class="query-close" data-cheatsheet-close aria-label="Close" title="Close"></button>
-</header>
+</div>
 </div>
 <div id="agent-exchange-panel" class="builder-popover agent-exchange-popover" data-holds-no-draft popover="manual" role="dialog" aria-labelledby="agent-exchange-title">
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div><strong class="builder-title" id="agent-exchange-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg><span>Agent requests</span></strong></div>
 <button type="button" class="query-close" data-agent-exchange-close aria-label="Close" title="Close"></button>
-</header>
 </div>
 </div>
-</section>
+</div>
+</div>
 <div class="workbench">
 <div class="workspace">
-<div class="dock-col" data-col="left"></div>
+<aside class="dock-col" data-col="left" aria-label="Left panels"></aside>
 <div class="col-gutter" data-gutter="left" title="Drag to resize"></div>
 <main id="editor-workspace" class="editor-panel" tabindex="-1">
 <form id="source-search" class="command-popover builder-popover source-search" popover="manual" role="search" aria-label="Find and replace" hidden>
-<header class="query-builder-head">
+<div class="query-builder-head">
 <div><strong class="builder-title"><svg class="builder-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Find and replace</span></strong></div>
 <button type="button" class="query-close" data-find-close aria-label="Close find" title="Close"></button>
-</header>
+</div>
 <div class="source-search-options">
 <div class="source-search-scope" role="group" aria-label="Search scope">
 <label><input type="radio" name="scope" value="page" checked><span>Page</span></label>
@@ -890,7 +894,7 @@
 </section>
 </main>
 <div class="col-gutter" data-gutter="right" title="Drag to resize"></div>
-<div class="dock-col" data-col="right"></div>
+<aside class="dock-col" data-col="right" aria-label="Right panels"></aside>
 <script>
 					// The last view from the first paint (after every column: the browser may paint what stands before a script; shell/editor_settings.js startMode).
 					try {
@@ -1015,7 +1019,7 @@ Tags
 </span>
 <input id="tags-input" name="tags" type="hidden">
 <div class="tag-toolbar">
-<div id="tag-chips" class="tag-chips" aria-label="Page tags"></div>
+<div id="tag-chips" class="tag-chips" role="group" aria-label="Page tags"></div>
 <div class="command-menu tag-picker">
 <button type="button" data-menu="tag-picker" popovertarget="tag-picker-popover">+ Add tag</button>
 <div id="tag-picker-popover" class="command-popover tag-popover" data-menu-panel="tag-picker" popover="auto">
@@ -1032,7 +1036,7 @@ Journeys
 </span>
 <input id="journey-input" name="journey" type="hidden">
 <div id="journey-toolbar" class="tag-toolbar">
-<div id="journey-chips" class="tag-chips" aria-label="Page journeys"></div>
+<div id="journey-chips" class="tag-chips" role="group" aria-label="Page journeys"></div>
 <div class="command-menu tag-picker">
 <button type="button" id="journey-picker-button" data-menu="journey-picker" popovertarget="journey-picker-popover">+ Add journey</button>
 <div id="journey-picker-popover" class="command-popover tag-popover" data-menu-panel="journey-picker" popover="auto">
@@ -1147,7 +1151,7 @@ Journeys
 </div>
 <dialog id="settings-window" class="settings-window" aria-labelledby="settings-title">
 <form id="config-form" hidden></form><form id="site-form" hidden></form><form id="reader-form" hidden></form><form id="authoring-form" hidden></form><form id="variables-form" hidden></form>
-<header class="settings-top">
+<div class="settings-top">
 <h2 id="settings-title">Settings</h2>
 <div class="settings-tabs" role="tablist" aria-label="Settings">
 <div class="settings-tab-group" role="presentation" title="Saved in the project"><button type="button" role="tab" data-settings-open="project">Project</button><button type="button" role="tab" data-settings-open="content">Content</button><button type="button" role="tab" data-settings-open="publishing">Publishing</button></div>
@@ -1156,9 +1160,9 @@ Journeys
 </div>
 <div class="panel-search-control settings-search"><svg class="pane-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/></svg><input id="settings-search" type="search" placeholder="Search all settings" aria-label="Search all settings" autocomplete="off" spellcheck="false"></div>
 <button type="button" class="query-close" data-settings-close aria-label="Close" title="Close (Escape)"></button>
-</header>
+</div>
 <div class="settings-columns-frame">
-<div class="settings-side"><nav class="settings-nav" aria-label="Sections"></nav>
+<div class="settings-side"><nav class="settings-nav" aria-label="Sections of the settings"></nav>
 <p class="settings-scope" data-settings-scope></p></div>
 <div class="settings-main" id="settings-main" role="tabpanel" tabindex="-1">
 <section class="settings-results" data-settings-results hidden></section>
@@ -1202,7 +1206,7 @@ Journeys
 </label>
 <div class="metadata-field wide">
 <span>Detected code languages</span>
-<div id="config-lang-chips" class="tag-chips" aria-label="Detected code languages"></div>
+<div id="config-lang-chips" class="tag-chips" role="group" aria-label="Detected code languages"></div>
 <small>
 Updated from the project's code blocks.
 <a href="https://github.com/highlightjs/highlight.js/blob/11.12.0/SUPPORTED_LANGUAGES.md" target="_blank" rel="noopener noreferrer">Supported languages and aliases</a>. Unknown names stay as plain text.
@@ -1250,7 +1254,7 @@ Updated from the project's code blocks.
 <button type="button" id="site-icon-upload">Upload image…</button>
 <input id="site-icon-file" type="file" accept="image/*,.svg" hidden>
 </div>
-<div class="site-icon-uses" aria-label="Use selected image as">
+<div class="site-icon-uses" role="group" aria-label="Use selected image as">
 <label class="checkbox-row"><input form="site-form" name="showLogo" type="checkbox"><span>pmd logo</span></label>
 <label class="checkbox-row"><input form="site-form" name="showFavicon" type="checkbox"><span>Favicon</span></label>
 </div>
@@ -1394,7 +1398,7 @@ Updated from the project's code blocks.
 <section class="config-group">
 <h4 class="config-subheading">pmd.json</h4>
 <div class="config-code-wrap">
-<div class="config-code-actions" aria-label="Config code actions">
+<div class="config-code-actions" role="group" aria-label="Config code actions">
 <button type="button" class="copy-button" data-action="copy-config" aria-label="Copy pmd.json" title="Copy pmd.json"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="5.5" y="5.5" width="8" height="8" rx="1"></rect><path d="M10.5 3.5v-1h-8v8h1"></path></svg></button>
 </div>
 <pre class="config-code"><code id="config-preview"></code></pre>
@@ -1536,7 +1540,7 @@ Updated from the project's code blocks.
 <h4 class="config-subheading">Individual pages</h4>
 <label class="wide checkbox-row"><input form="site-form" name="pages" data-group="publish" type="checkbox"><span><strong>Publish individual pages</strong><small>Each page gets its own address, and can be read without JavaScript. A public one also has a Markdown copy for AI apps.</small></span></label>
 <p class="wide config-note">Addresses follow page IDs, so a new title or parent keeps them.</p>
-<p class="wide config-note" data-site-sitemap hidden><span>Submit this sitemap in Google Search Console or Bing Webmaster Tools:</span> <a data-site-sitemap-url target="_blank" rel="noopener noreferrer"></a></p>
+<p class="wide config-note" data-site-sitemap hidden><span>Submit this sitemap in Google Search Console or Bing Webmaster Tools:</span> <span data-site-sitemap-url></span></p>
 <p class="wide config-note" data-site-robots-note hidden><span>This site is in a subfolder. Its robots.txt cannot advertise the sitemap to crawlers. Submit the sitemap directly, or add this line to the domain's root robots.txt:</span> <code data-site-robots-line></code></p>
 <p class="wide config-note" data-site-cname-note hidden><span>This site has a domain of its own. Publishing adds a CNAME file with this name, which GitHub Pages reads to serve the site there:</span> <code data-site-cname-line></code></p>
 <p class="wide config-note">A ZIP holds only current files: replace the old deployment instead of extracting over it.</p>
@@ -1739,7 +1743,75 @@ Updated from the project's code blocks.
 </div>
 </div>
 </dialog>
-<dialog id="modal-root" class="modal-root"></dialog>
+<dialog id="modal-root" class="modal-root" aria-labelledby="first-window-title">
+<section class="modal-card" tabindex="-1" autofocus data-i18n-skip>
+<header><h2 id="first-window-title"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.95; --glyph-k: 0.92" data-optical><path d="M3 7V4h7l2 3h9v13H3V7Zm0 3h18"/></svg><span data-fr="Ouvrir ou créer un projet">Open or start project</span></h2><button type="button" class="query-close" data-close aria-label="Close" title="Close"></button></header>
+<div class="modal-body export-center open-center">
+<p class="open-welcome" data-fr="Écrivez des pages Markdown reliées entre elles, avec leur aperçu en direct, et publiez un wiki ou un seul fichier hors ligne.">Write connected Markdown pages, preview them as you type, and publish a wiki or one offline file.</p>
+<section class="export-group">
+<h3 data-fr="Démarrer">Start</h3>
+<div class="export-grid">
+<button type="button" class="export-option" data-choice="new-project"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="translate: -2.8% 0%" data-optical><path d="M14 3H5v18h7M14 3v5h5V8l-5-5M18 14v8m-4-4h8"/></svg><strong data-fr="Nouveau projet">New project</strong><span data-fr="Un projet vide pour commencer à écrire.">A blank project to write in.</span></button>
+</div>
+</section>
+<section class="export-group">
+<h3 data-fr="Ouvrir et importer">Open and import</h3>
+<div class="export-grid">
+<button type="button" class="export-option" data-choice="open-file"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--glyph-k: 0.92" data-optical><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8m-8 4h6"/></svg><strong data-fr="Archive ZIP ou fichier unique">ZIP or single file</strong><span data-fr="ZIP d’un projet ou d’Obsidian, document Markdown ou texte, HTML en un seul fichier.">Project or Obsidian ZIP, Markdown or text bundle, one-file HTML.</span></button>
+<button type="button" class="export-option" data-choice="open-project"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.95; --glyph-k: 0.92" data-optical><path d="M3 7V4h7l2 3h9v13H3V7Zm0 3h18"/></svg><strong data-fr="Dossier">Folder</strong><span data-fr="Un projet ou un coffre Obsidian." data-read="A project or Obsidian vault. This browser cannot save to it." data-read-fr="Un projet ou un coffre Obsidian. Ce navigateur ne peut pas y enregistrer." data-none="Not supported by this browser." data-none-fr="Non pris en charge par ce navigateur.">A project or Obsidian vault.</span></button>
+<button type="button" class="export-option" data-choice="github-open"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.95; translate: 3.9% 4%" data-optical><path d="M6 7v10m12-10v2c0 5-12 1-12 8M9 4a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM9 20a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg><strong data-fr="Depuis GitHub">From GitHub</strong><span data-fr="Un dépôt ou l’un de ses dossiers de projet.">A repository or one of its project folders.</span></button>
+<button type="button" class="export-option" data-choice="open-link"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7L12 5m2 6a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7L12 19"/></svg><strong data-fr="Depuis une URL">From URL</strong><span data-fr="Markdown, HackMD, GitHub, un site pmd publié ou un lien d’éditeur.">Markdown, HackMD, GitHub, a published pmd site or an editor link.</span></button>
+</div>
+</section>
+<section class="export-group">
+<h3 data-fr="Plus">More</h3>
+<div class="export-grid">
+<button type="button" class="export-option" data-choice="open-docs-example"><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.94; --glyph-k: 0.96" data-optical><path d="M12 5v16M3 3h5l4 2 4-2h5v16h-5l-4 2-4-2H3V3Zm3 5h2m8 0h2M6 12h2m8 0h2"/></svg><strong data-fr="Manuel de l’éditeur pmd">pmd Editor manual</strong><span data-fr="À lire et à modifier, avec des exemples.">Editable, with examples.</span></button>
+<button type="button" class="export-option" data-choice="create-with-ai" data-phone-hide><svg class="modal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.97; translate: -3.2% 0%" data-optical><path d="M12 3H5v18h14v-9M8 13h7m-7 4h5M18 2c.4 2.2 1.3 3.1 3.5 3.5-2.2.4-3.1 1.3-3.5 3.5-.4-2.2-1.3-3.1-3.5-3.5 2.2-.4 3.1-1.3 3.5-3.5Z"/></svg><strong data-fr="Créer un projet avec l’IA">Create a project with AI</strong><span data-fr="Vos notes mises en forme par votre IA, guidée par pmd-create.">Your notes, shaped by your AI with pmd-create.</span></button>
+</div>
+</section>
+</div>
+<footer></footer>
+</section>
+</dialog>
+<script>
+		// With nothing to go back to, what the window offers is known before the editor is there. (A one-file editor calls
+		// this once its styles are: tools/portable-boot.mjs.)
+		globalThis.pmdShowFirstWindow = (hasProject = false) => {
+			const root = document.getElementById("modal-root");
+			const kept = key => { try { return localStorage.getItem(key); } catch { return null; } };
+			const isAsked = /[?&](?:source|workspace|agent|view)=/.test(location.search) || location.hash.length > 1;
+			if (hasProject || isAsked || kept("pmd-editor-used") || kept("pmd-editor-snapshots-v1")) return root.replaceChildren();
+
+			// What this browser can do with a folder, then the language (folderHelp in shell/open_dialog.js, core/i18n.js).
+			const folder = root.querySelector('[data-choice="open-project"]'), help = folder.querySelector("span").dataset;
+			const reach = "showDirectoryPicker" in window ? "" : "webkitdirectory" in document.createElement("input") ? "read" : "none";
+			folder.disabled = reach === "none";
+			if (reach) [folder.querySelector("span").textContent, help.fr] = [help[reach], help[`${reach}Fr`]];
+
+			const language = kept("pmd-editor-locale") ?? navigator.languages.find(one => /^(?:en|fr)/i.test(one));
+			if (/^fr/i.test(language)) {
+				for (const node of root.querySelectorAll("[data-fr]")) node.textContent = node.dataset.fr;
+				const close = root.querySelector("[data-close]");
+				close.ariaLabel = close.title = "Fermer";
+			}
+
+			// Chosen before the editor is there, it waits for it, and says so.
+			const waiting = globalThis.pmdFirstWindow = { choice: undefined };
+
+			root.firstElementChild.addEventListener("click", event => {
+				const button = event.target.closest("button");
+				if (!button) return;
+				if ("close" in button.dataset) return root.close();
+				waiting.choice = button.dataset.choice;
+				for (const card of root.querySelectorAll("[data-choice]")) card.ariaBusy = String(card === button);
+			});
+
+			root.showModal();
+		};
+
+		if (!globalThis.pmdPortableBoot) pmdShowFirstWindow();
+	</script>
 <dialog id="canvas-editor-overlay" class="canvas-editor-overlay" aria-labelledby="canvas-editor-title">
 <section class="canvas-editor-dialog">
 <header class="canvas-editor-head">
@@ -1798,6 +1870,6 @@ Updated from the project's code blocks.
 </dialog>
 <input id="fallback-file-input" type="file" accept=".md,.markdown,.html,.htm,.txt,.zip,text/markdown,text/html,text/plain,application/zip" hidden>
 <input id="fallback-directory-input" type="file" webkitdirectory hidden>
-<script type="module" src="assets/main-XZ474GXT.js"></script>
+<script type="module" src="assets/main-DTHORSKL.js"></script>
 </body>
 </html>

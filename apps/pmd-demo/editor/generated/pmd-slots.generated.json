@@ -288,13 +288,13 @@
 			}
 		},
 		"website": {
-			"size": 356117,
+			"size": 362065,
 			"payloads": {
 				"pmd-editor-inline-online": {
-					"size": 356117,
-					"bytes": 830808,
-					"sha256": "2462745ba7907637c9d119d5d57ff594fdccaecaab1207162eb8de162ed544d6",
-					"file": "online-reader-2462745ba7.gz"
+					"size": 362065,
+					"bytes": 843067,
+					"sha256": "54280f0526bb2059803202719546a60a2f20b0af4b89fbe081cff6722cf12779",
+					"file": "online-reader-54280f0526.gz"
 				}
 			}
 		},
@@ -303,20 +303,20 @@
 			"payloads": {
 				"pmd-editor-inline-skills": {
 					"size": 149977,
-					"bytes": 344282,
-					"sha256": "7a3483611565df6227d454e89a591eaf3870786b6b5672fd06207a7db2599345",
-					"file": "skills-7a34836115.gz"
+					"bytes": 344294,
+					"sha256": "306f2fe6a8380705b5c833988f30a79834e95fa1532198482dfc2fe7a7ddde4b",
+					"file": "skills-306f2fe6a8.gz"
 				}
 			}
 		},
 		"manual": {
-			"size": 680801,
+			"size": 680869,
 			"payloads": {
 				"pmd-editor-inline-manual": {
-					"size": 680801,
-					"bytes": 996830,
-					"sha256": "4ac895ceef2ab492599fe807ec43e59a3330658d97b861aa4f07bf1cfd2a57a0",
-					"file": "manual-4ac895ceef.gz"
+					"size": 680869,
+					"bytes": 996893,
+					"sha256": "9009b797023de81d508c829680b9b7f622c5720c18bfb31c9717c2d97cab65e7",
+					"file": "manual-9009b79702.gz"
 				}
 			}
 		}

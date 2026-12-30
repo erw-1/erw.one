@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta name="color-scheme" content="dark light">
+	<title>portable.md demos</title>
+	<meta name="description" content="Wikis made with portable.md: a full tour, a book, a journal, a lab, sites in Arabic and in three languages, and the editor.">
+	<style>
+		:root { --ground: #1e1e1e; --ink: #d4d4d4; --quiet: #a3a3a3; --card: #262626; --accent: #f0914c; }
+		@media (prefers-color-scheme: light) { :root { --ground: #fff; --ink: #1f1f1f; --quiet: #5c5c5c; --card: #f4f4f4; --accent: #b05000; } }
+		* { box-sizing: border-box; }
+		body { max-width: 58rem; margin: 0 auto; padding: 3rem 1.25rem; font: 1rem/1.5 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--ground); }
+		h1 { margin: 0 0 .25rem; font-size: 1.9rem; }
+		h2 { margin: 2rem 0 .75rem; font-size: 1.15rem; }
+		p { margin: 0; color: var(--quiet); }
+		ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: .6rem; padding: 0; margin: 0; list-style: none; }
+		a { display: block; height: 100%; padding: .8rem 1rem; color: var(--quiet); text-decoration: none; background: var(--card); border: 1px solid transparent; border-radius: 8px; }
+		a:hover, a:focus-visible { border-color: var(--accent); outline: none; }
+		strong { display: block; color: var(--accent); }
+	</style>
+</head>
+<body>
+	<main>
+		<h1>portable.md demos</h1>
+		<p>Each one is a wiki written in Markdown and published as a static site.</p>
+
+		<h2>Start here</h2>
+		<ul>
+			<li><a href="demo/"><strong>The full tour</strong> Everything the reader can show, and every way to change its look.</a></li>
+		</ul>
+
+		<h2>Kinds of projects</h2>
+		<ul>
+			<li><a href="demo-book/"><strong>Tides</strong> A short book, with numbered chapters and figures.</a></li>
+			<li><a href="demo-journal/"><strong lang="fr">Carnet du jardin</strong> A garden journal, day by day, in French.</a></li>
+			<li><a href="demo-lab/"><strong>The lab</strong> Pages that compute: SQL, Python, React and charts.</a></li>
+			<li><a href="demo-languages/"><strong>The Marmot Hut</strong> One site in English, French and German.</a></li>
+			<li><a href="demo-rtl/"><strong lang="ar">نجوم بأسماء عربية</strong> A site in Arabic, from right to left.</a></li>
+			<li><a href="demo-site/"><strong>Under the hood</strong> A website look, about the libraries inside.</a></li>
+			<li><a href="demo-minimal/"><strong>Bread</strong> Three pages, with almost everything turned off.</a></li>
+			<li><a href="demo-large/"><strong>Every character</strong> About 1,900 pages, to try search and the graph.</a></li>
+		</ul>
+
+		<h2>In a single page</h2>
+		<ul>
+			<li><a href="demo-book-single/"><strong>Tides</strong> The same book, published as one HTML page.</a></li>
+			<li><a href="demo-large-single/"><strong>Every character</strong> The same 1,900 pages, published as one HTML page.</a></li>
+		</ul>
+
+		<h2>The editor</h2>
+		<ul>
+			<li><a href="editor/"><strong>portable.md Editor</strong> Write, preview and publish, in the browser.</a></li>
+			<li><a href="editor-one-file/"><strong>One-file editor</strong> The same in one HTML file that works offline (10 MB).</a></li>
+		</ul>
+	</main>
+</body>
+</html>

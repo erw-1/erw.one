@@ -31,7 +31,7 @@ Obsidian's short forms: [Math](../../pages/math/index.md) by ID, [Page graph](..
 
 ## A heading with a `name` of its own {#own-name}
 
-`{#own-name}` ends this heading, so [A heading with a `name` of its own](#own-name) keeps working when its words change.
+`{#own-name}` ends this heading, so [A heading with a name of its own](#own-name) keeps working when its words change.
 
 ## The same words twice
 

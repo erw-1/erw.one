@@ -1,10 +1,10 @@
 {
-	"entry": "assets/main-XZ474GXT.js",
-	"stylesheet": "assets/styles-8de263aabb.css",
+	"entry": "assets/main-DTHORSKL.js",
+	"stylesheet": "assets/styles-34bc61e808.css",
 	"startupModules": 14,
-	"startupBytes": 1790803,
+	"startupBytes": 1795847,
 	"chunks": 26,
-	"scriptBytes": 2244470,
+	"scriptBytes": 2250040,
 	"vendor": {
 		"markdown": {
 			"path": "vendor/markdown-ec6a39bdd2.js",
@@ -53,51 +53,51 @@
 	},
 	"onDemand": [
 		{
-			"path": "assets/chunks/fr-NPQMZLTS.js",
-			"bytes": 304112
+			"path": "assets/chunks/fr-3OYB6CY2.js",
+			"bytes": 304381
 		},
 		{
-			"path": "assets/chunks/source_codemirror_live-YIFDVU3K.js",
-			"bytes": 92244
+			"path": "assets/chunks/source_codemirror_live-2YNTOY6O.js",
+			"bytes": 92501
 		},
 		{
-			"path": "assets/chunks/obsidian-TETBXKQH.js",
+			"path": "assets/chunks/obsidian-N4FOIJF7.js",
 			"bytes": 29242
 		},
 		{
-			"path": "assets/chunks/share_link_dialog-X4LWEVYH.js",
+			"path": "assets/chunks/share_link_dialog-U3N42YSY.js",
 			"bytes": 12699
 		},
 		{
-			"path": "assets/chunks/template_manager-UWQSNBBZ.js",
+			"path": "assets/chunks/template_manager-AS34SFGJ.js",
 			"bytes": 6088
 		},
 		{
-			"path": "assets/chunks/chunk-TU5UNCO6.js",
+			"path": "assets/chunks/chunk-CYTAATWT.js",
 			"bytes": 2649
 		},
 		{
-			"path": "assets/chunks/template_picker-7BGZJ2PI.js",
+			"path": "assets/chunks/template_picker-E7XEI5AH.js",
 			"bytes": 2242
 		},
 		{
-			"path": "assets/chunks/chunk-HDOJTSFG.js",
+			"path": "assets/chunks/chunk-2AEJZQ3A.js",
 			"bytes": 1626
 		},
 		{
-			"path": "assets/chunks/chunk-T2CQLIAG.js",
+			"path": "assets/chunks/chunk-KE2JRX73.js",
 			"bytes": 1314
 		},
 		{
-			"path": "assets/chunks/editor_modules-O2MRP62A.js",
+			"path": "assets/chunks/editor_modules-3XVXC3WY.js",
 			"bytes": 587
 		},
 		{
-			"path": "assets/chunks/obsidian_paths-CYN62VDX.js",
+			"path": "assets/chunks/obsidian_paths-TY7I4MMK.js",
 			"bytes": 531
 		},
 		{
-			"path": "assets/chunks/obsidian_report-2SUIWCM6.js",
+			"path": "assets/chunks/obsidian_report-3WDTHBP2.js",
 			"bytes": 333
 		}
 	]

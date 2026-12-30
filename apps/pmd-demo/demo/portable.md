@@ -469,7 +469,7 @@ wide
 
 | Short | A long cell | Missing |
 | --- | --- | --- |
-| a | https://example.com/a/very/long/address/that/has/no/spaces/to/wrap/on/and/keeps/going/and/going |
+| a | Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz, the longest name a German law has had |
 | b | A sentence that wraps at word boundaries inside its column | c | extra |
 
 ### Merged cells, in HTML
@@ -3985,7 +3985,7 @@ wide
 
 | Short | A long cell | Missing |
 | --- | --- | --- |
-| a | https://example.com/a/very/long/address/that/has/no/spaces/to/wrap/on/and/keeps/going/and/going |
+| a | Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz, the longest name a German law has had |
 | b | A sentence that wraps at word boundaries inside its column | c | extra |
 
 ### Merged cells, in HTML
