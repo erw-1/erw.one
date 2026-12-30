@@ -310,13 +310,13 @@
 			}
 		},
 		"manual": {
-			"size": 680961,
+			"size": 736385,
 			"payloads": {
 				"pmd-editor-inline-manual": {
-					"size": 680961,
-					"bytes": 997454,
-					"sha256": "8217b7fc4ae7a59c08811e589b82abd55945327025c0f5a48051957a3879d7ec",
-					"file": "manual-8217b7fc4a.gz"
+					"size": 736385,
+					"bytes": 1059579,
+					"sha256": "d00e85d490860575ebde0edccb3f808fcab9cd70ab40c376a6dcb85008c6ac69",
+					"file": "manual-d00e85d490.gz"
 				}
 			}
 		}

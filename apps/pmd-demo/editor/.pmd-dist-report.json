@@ -1,10 +1,10 @@
 {
-	"entry": "assets/main-BXFO5QXZ.js",
-	"stylesheet": "assets/styles-d39eba379a.css",
+	"entry": "assets/main-UALEKOIE.js",
+	"stylesheet": "assets/styles-41dcd4a9c9.css",
 	"startupModules": 14,
-	"startupBytes": 1797914,
+	"startupBytes": 1797928,
 	"chunks": 26,
-	"scriptBytes": 2253579,
+	"scriptBytes": 2253593,
 	"vendor": {
 		"markdown": {
 			"path": "vendor/markdown-ec6a39bdd2.js",
