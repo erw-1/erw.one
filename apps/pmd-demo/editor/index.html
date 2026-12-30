@@ -66,19 +66,20 @@
 			const theme = localStorage.getItem("pmd-editor-theme");
 			if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
 		} catch {}
-		// A phone's layout, from the first paint (PHONE_QUERY in shell/phone_shell.js, which then adds its bar of sections).
+		// A phone's layout, from the first paint (PHONE_QUERY in shell/phone/phone_shell.js, which then adds its bar of sections).
 		try { if (matchMedia("(max-width: 700px) and (pointer: coarse)").matches) document.documentElement.dataset.phone = ""; } catch {}
 		// The interface's density, from the first paint: the one chosen in Settings, else compact both ways on a small
-		// landscape screen (SMALL_LANDSCAPE_QUERY and densityFor in core/interface_settings.js; shell/editor_settings.js follows it).
+		// landscape screen (SMALL_LANDSCAPE_QUERY and densityFor in core/settings/interface_settings.js; shell/settings/editor_settings.js follows it).
 		const small = (() => { try { return matchMedia("(min-width: 1101px) and (max-width: 1600px) and (max-height: 900px) and (pointer: fine)").matches; } catch { return false; } })();
 		try {
 			const root = document.documentElement, chosen = JSON.parse(localStorage.getItem("pmd-editor-interface-settings") || "null") ?? {};
 			root.dataset.density = ["comfortable", "compact", "narrow", "compact-narrow"].includes(chosen.density) ? chosen.density
 				: small ? "compact-narrow" : "comfortable";
-			// The sides of Split, and a top bar that waits above the window (shell/interface_look.js).
+			// The sides of Split, a top bar that waits above the window, and one without its account button (shell/settings/interface_look.js).
 			if (["side", "stacked"].includes(chosen.compareLayout)) root.dataset.compareLayout = chosen.compareLayout;
 			root.toggleAttribute("data-compare-swap", chosen.swapSides === true);
 			root.toggleAttribute("data-autohide-top", chosen.autoHideTopBar === true);
+			root.toggleAttribute("data-hide-account", chosen.accountButton === false);
 		} catch {}
 		// The side columns open at their kept widths from the first paint, before the docks are built (docks.js), so the source does
 		// not jump aside as the editor loads. A column kept empty starts closed. A layout nobody arranged ("auto") opens as the default:
@@ -105,22 +106,22 @@
 			}
 		} catch {}
 	</script>
-<link rel="stylesheet" href="assets/styles-34bc61e808.css">
-<link rel="modulepreload" href="assets/main-4NDASG4O.js">
-<link rel="modulepreload" href="assets/chunks/app-KVWR5MEX.js">
-<link rel="modulepreload" href="assets/chunks/chunk-2H6YJ27S.js">
-<link rel="modulepreload" href="assets/chunks/chunk-AV3NFJ62.js">
-<link rel="modulepreload" href="assets/chunks/chunk-CRS5NZ2Y.js">
-<link rel="modulepreload" href="assets/chunks/chunk-DZOPYHAL.js">
-<link rel="modulepreload" href="assets/chunks/chunk-EZIHQ2LU.js">
-<link rel="modulepreload" href="assets/chunks/chunk-LV7LV3EA.js">
-<link rel="modulepreload" href="assets/chunks/chunk-OIFIVWNM.js">
-<link rel="modulepreload" href="assets/chunks/chunk-SGJHA557.js">
-<link rel="modulepreload" href="assets/chunks/chunk-W7H4EFOR.js">
-<link rel="modulepreload" href="assets/chunks/chunk-X57LIFZE.js">
-<link rel="modulepreload" href="assets/chunks/chunk-YXBY4TTB.js">
-<link rel="modulepreload" href="assets/chunks/chunk-Z2E36IKL.js">
-<script>(()=>{let l=null;try{l=localStorage.getItem("pmd-editor-locale")}catch{}if(!l)for(const v of navigator.languages||[navigator.language]){const c=String(v||"").toLowerCase();if(c.startsWith("fr")||c.startsWith("en")){l=c;break}}if(String(l||"").toLowerCase().startsWith("fr")){const k=document.createElement("link");k.rel="modulepreload";k.href="assets/chunks/fr-YXCDFI6I.js";document.head.append(k)}})()</script>
+<link rel="stylesheet" href="assets/styles-d39eba379a.css">
+<link rel="modulepreload" href="assets/main-BXFO5QXZ.js">
+<link rel="modulepreload" href="assets/chunks/app-MQMMOP74.js">
+<link rel="modulepreload" href="assets/chunks/chunk-3LXK7JY6.js">
+<link rel="modulepreload" href="assets/chunks/chunk-5C7CWNST.js">
+<link rel="modulepreload" href="assets/chunks/chunk-5EKWAA6P.js">
+<link rel="modulepreload" href="assets/chunks/chunk-CQEYB66B.js">
+<link rel="modulepreload" href="assets/chunks/chunk-EA7NNJH6.js">
+<link rel="modulepreload" href="assets/chunks/chunk-JTH5NKOX.js">
+<link rel="modulepreload" href="assets/chunks/chunk-LWX6FQ52.js">
+<link rel="modulepreload" href="assets/chunks/chunk-UA3K6WUM.js">
+<link rel="modulepreload" href="assets/chunks/chunk-USXHIZI3.js">
+<link rel="modulepreload" href="assets/chunks/chunk-VJIGCA5D.js">
+<link rel="modulepreload" href="assets/chunks/chunk-XUCQLK3L.js">
+<link rel="modulepreload" href="assets/chunks/chunk-YOY6UZBB.js">
+<script>(()=>{let l=null;try{l=localStorage.getItem("pmd-editor-locale")}catch{}if(!l)for(const v of navigator.languages||[navigator.language]){const c=String(v||"").toLowerCase();if(c.startsWith("fr")||c.startsWith("en")){l=c;break}}if(String(l||"").toLowerCase().startsWith("fr")){const k=document.createElement("link");k.rel="modulepreload";k.href="assets/chunks/fr-M32QV6RI.js";document.head.append(k)}})()</script>
 </head>
 <body>
 <a class="skip-link" href="#editor-workspace">Skip to editor</a>
@@ -185,6 +186,7 @@
 <a id="workspace-site-link" class="workspace-place" target="_blank" rel="noopener noreferrer" hidden><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.500 5 12.500 0 18M12 3c-5 5.500-5 12.500 0 18"/></svg></a>
 <button type="button" id="workspace-folder-button" class="workspace-place" data-action="locate-project-folder" hidden><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7V4h7l2 3h9v13H3V7Zm0 3h18"/></svg></button>
 </div>
+<div class="titlebar-end">
 <div class="mode-tabs workspace-switcher" role="group" aria-label="Workspace views">
 <span class="toolbar-group-label view-switcher-icon" aria-hidden="true"><svg class="chrome-icon" viewBox="0 0 24 24" focusable="false" style="scale: 0.98; translate: -3% -3%; --glyph-k: 0.98" data-optical><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
 <div class="mode-tab-group" role="group" aria-label="Workspace views">
@@ -192,6 +194,15 @@
 <button type="button" class="active" data-mode="compare">Split</button>
 <button type="button" data-mode="live" title="The page as readers see it, edited in place (beta)"><span>Live</span> <span class="mode-beta">beta</span></button>
 <button type="button" data-action="preview-pmd" title="Preview this bundle in the real pmd shell">Preview</button>
+</div>
+</div>
+<div class="command-menu account-menu">
+<button type="button" id="account-button" class="toolbar-icon-button" data-menu="account" popovertarget="account-panel" aria-label="portable.md Cloud" title="portable.md Cloud"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="scale: 0.93; translate: -2.9% -3.2%; --glyph-k: 0.96" data-optical><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6 18.7a6.7 6.7 0 0 1 12 0"/></svg></button>
+<section id="account-panel" class="command-popover account-popover" data-holds-no-draft data-menu-panel="account" popover="auto" aria-labelledby="account-title">
+<strong id="account-title"><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 19a4.5 4.5 0 0 1-.5-8.97 6 6 0 0 1 11.6 1.27A3.9 3.9 0 0 1 17.5 19Z"/></svg><span>portable.md Cloud is coming</span></strong>
+<p>Your projects on every device, shared with the people you choose, and online in one click. The editor stays free, without an account.</p>
+<a href="https://portable.md/cloud/" target="_blank" rel="noopener noreferrer"><span>More info</span><svg class="chrome-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+</section>
 </div>
 </div>
 </header>
@@ -508,7 +519,7 @@
 </div>
 </div>
 <script>
-				// The menus in the order they were put in, from the first paint (shell/toolbar_preferences.js).
+				// The menus in the order they were put in, from the first paint (shell/toolbar/toolbar_preferences.js).
 				try {
 					const { currentScript: end } = document;
 					const chosen = JSON.parse(localStorage.getItem("pmd-editor-toolbar-menu-order")) ?? [];
@@ -896,7 +907,7 @@
 <div class="col-gutter" data-gutter="right" title="Drag to resize"></div>
 <aside class="dock-col" data-col="right" aria-label="Right panels"></aside>
 <script>
-					// The last view from the first paint (after every column: the browser may paint what stands before a script; shell/editor_settings.js startMode).
+					// The last view from the first paint (after every column: the browser may paint what stands before a script; shell/settings/editor_settings.js startMode).
 					try {
 						const { splitView, liveView } = JSON.parse(localStorage.getItem("pmd-editor-source-settings")) || {};
 						const pane = splitView !== false && !document.documentElement.hasAttribute("data-phone") ? "compare" : "raw", view = pane === "raw" && liveView === true ? "live" : pane;
@@ -1686,6 +1697,10 @@ Updated from the project's code blocks.
 <span><strong>Hide the top bar</strong><small>It shows at the top edge, or when scrolling up</small></span>
 <input id="editor-setting-autohide-top" data-interface-setting="autoHideTopBar" type="checkbox">
 </label>
+<label class="checkbox-row" data-desktop-only>
+<span><strong>Account button</strong><small>At the end of the top bar: the news of portable.md Cloud</small></span>
+<input id="editor-setting-account-button" data-interface-setting="accountButton" type="checkbox" checked>
+</label>
 <label class="checkbox-row" data-phone-only>
 <span><strong>Hide the bottom bar</strong><small>It shows when scrolling up</small></span>
 <input id="editor-setting-autohide-bottom" data-interface-setting="autoHideBottomBar" type="checkbox">
@@ -1784,14 +1799,14 @@ Updated from the project's code blocks.
 </dialog>
 <script>
 		// With nothing to go back to, what the window offers is known before the editor is there. (A one-file editor calls
-		// this once its styles are: tools/portable-boot.mjs.)
+		// this once its styles are: tools/build/lib/portable-boot.mjs.)
 		globalThis.pmdShowFirstWindow = (hasProject = false) => {
 			const root = document.getElementById("modal-root");
 			const kept = key => { try { return localStorage.getItem(key); } catch { return null; } };
 			const isAsked = /[?&](?:source|workspace|agent|view)=/.test(location.search) || location.hash.length > 1;
 			if (hasProject || isAsked || kept("pmd-editor-used") || kept("pmd-editor-snapshots-v1")) return root.replaceChildren();
 
-			// What this browser can do with a folder, then the language (folderHelp in shell/open_dialog.js, core/i18n.js).
+			// What this browser can do with a folder, then the language (folderHelp in shell/dialogs/open_dialog.js, core/i18n.js).
 			const folder = root.querySelector('[data-choice="open-project"]'), help = folder.querySelector("span").dataset;
 			const reach = "showDirectoryPicker" in window ? "" : "webkitdirectory" in document.createElement("input") ? "read" : "none";
 			folder.disabled = reach === "none";
@@ -1878,6 +1893,6 @@ Updated from the project's code blocks.
 </dialog>
 <input id="fallback-file-input" type="file" accept=".md,.markdown,.html,.htm,.txt,.zip,text/markdown,text/html,text/plain,application/zip" hidden>
 <input id="fallback-directory-input" type="file" webkitdirectory hidden>
-<script type="module" src="assets/main-4NDASG4O.js"></script>
+<script type="module" src="assets/main-BXFO5QXZ.js"></script>
 </body>
 </html>

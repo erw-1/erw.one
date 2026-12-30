@@ -1,0 +1,6 @@
+# portable.md Editor, https://editor.portable.md/
+# The shared launch links (?source=, ?workspace=) all declare the root page as canonical.
+User-agent: *
+Allow: /
+
+Sitemap: https://editor.portable.md/sitemap.xml

@@ -1,10 +1,10 @@
 {
-	"entry": "assets/main-4NDASG4O.js",
-	"stylesheet": "assets/styles-34bc61e808.css",
+	"entry": "assets/main-BXFO5QXZ.js",
+	"stylesheet": "assets/styles-d39eba379a.css",
 	"startupModules": 14,
-	"startupBytes": 1796730,
+	"startupBytes": 1797914,
 	"chunks": 26,
-	"scriptBytes": 2251243,
+	"scriptBytes": 2253579,
 	"vendor": {
 		"markdown": {
 			"path": "vendor/markdown-ec6a39bdd2.js",
@@ -27,8 +27,8 @@
 			"bytes": 2544781
 		},
 		"excalidraw": {
-			"path": "vendor/excalidraw-e989263128.js",
-			"bytes": 4696501
+			"path": "vendor/excalidraw-b327c57c2e.js",
+			"bytes": 4695964
 		},
 		"model": {
 			"path": "vendor/model-dcd5310fd6.js",
@@ -43,8 +43,8 @@
 			"bytes": 450462
 		},
 		"codeMirror": {
-			"path": "vendor/code-mirror-611c416cca.mjs",
-			"bytes": 326586
+			"path": "vendor/code-mirror-c47f821fac.mjs",
+			"bytes": 326558
 		},
 		"mediabunny": {
 			"path": "vendor/mediabunny-0bdd9edf2e.mjs",
@@ -53,51 +53,51 @@
 	},
 	"onDemand": [
 		{
-			"path": "assets/chunks/fr-YXCDFI6I.js",
-			"bytes": 304701
+			"path": "assets/chunks/fr-M32QV6RI.js",
+			"bytes": 305927
 		},
 		{
-			"path": "assets/chunks/source_codemirror_live-ECBKUBHG.js",
-			"bytes": 92501
+			"path": "assets/chunks/source_codemirror_live-2677T3W2.js",
+			"bytes": 92496
 		},
 		{
-			"path": "assets/chunks/obsidian-LBSELIYV.js",
-			"bytes": 29242
+			"path": "assets/chunks/obsidian-GDS6EPHY.js",
+			"bytes": 29244
 		},
 		{
-			"path": "assets/chunks/share_link_dialog-6VSZ2GHP.js",
-			"bytes": 12699
+			"path": "assets/chunks/share_link_dialog-S7GXAVXN.js",
+			"bytes": 12643
 		},
 		{
-			"path": "assets/chunks/template_manager-ITU33NBT.js",
-			"bytes": 6088
+			"path": "assets/chunks/template_manager-HF7ZD25P.js",
+			"bytes": 6075
 		},
 		{
-			"path": "assets/chunks/chunk-3M56EUVF.js",
+			"path": "assets/chunks/chunk-O64DGWCR.js",
 			"bytes": 2649
 		},
 		{
-			"path": "assets/chunks/template_picker-SVS453SY.js",
-			"bytes": 2242
+			"path": "assets/chunks/template_picker-D3WPD4VX.js",
+			"bytes": 2240
 		},
 		{
-			"path": "assets/chunks/chunk-URF2RNEF.js",
+			"path": "assets/chunks/chunk-GHUUX3BI.js",
 			"bytes": 1626
 		},
 		{
-			"path": "assets/chunks/chunk-IVKOPT3P.js",
+			"path": "assets/chunks/chunk-7275GPK6.js",
 			"bytes": 1314
 		},
 		{
-			"path": "assets/chunks/editor_modules-2EO4OQ43.js",
+			"path": "assets/chunks/editor_modules-KB2YWWI2.js",
 			"bytes": 587
 		},
 		{
-			"path": "assets/chunks/obsidian_paths-BGVRDX22.js",
+			"path": "assets/chunks/obsidian_paths-HYUVYD5Z.js",
 			"bytes": 531
 		},
 		{
-			"path": "assets/chunks/obsidian_report-HDKIUH2N.js",
+			"path": "assets/chunks/obsidian_report-RPVCCLEB.js",
 			"bytes": 333
 		}
 	]

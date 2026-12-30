@@ -1,0 +1,324 @@
+{
+	"base": "https://editor.portable.md/generated/packed/",
+	"shared": {
+		"pmd-inline-vendor-markdown": {
+			"size": 20973,
+			"bytes": 51863,
+			"sha256": "ec6a39bdd223b18b87915bdb0edce301161af4019fbd4c28258472b0c34a36de",
+			"file": "vendor/markdown-ec6a39bdd2.gz",
+			"raw": "markdown-ec6a39bdd2.js"
+		},
+		"pmd-inline-vendor-emoji": {
+			"size": 41069,
+			"bytes": 196981,
+			"sha256": "2e68aef1c91bc84311607006840cc94a7d157905f0ddf54f18c743a646e80e93",
+			"file": "vendor/emoji-2e68aef1c9.gz",
+			"raw": "emoji-2e68aef1c9.json"
+		},
+		"pmd-inline-vendor-graph": {
+			"size": 47825,
+			"bytes": 125576,
+			"sha256": "eee9e5a28b596ca2464afa38d353b6bde99d2baf15f6ffb92d174da520250f2f",
+			"file": "graph-eee9e5a28b.gz"
+		},
+		"pmd-inline-vendor-graph-worker": {
+			"size": 38484,
+			"bytes": 28863,
+			"sha256": "26466a2b233ae40c0b444fd74d171d1d1a7aa9add9fa67c0ad1fb3aa6ea9b9f7",
+			"file": "graph-worker-26466a2b23.gz",
+			"encoding": "base64"
+		},
+		"pmd-editor-inline-codemirror": {
+			"size": 134305,
+			"bytes": 326558,
+			"sha256": "c47f821fac3021df43d836ba6140cdf40151067a49a3d7c768479b7ff47912cd",
+			"file": "vendor/code-mirror-c47f821fac.gz",
+			"raw": "code-mirror-c47f821fac.mjs"
+		}
+	},
+	"modules": {
+		"diagrams": {
+			"size": 2051537,
+			"payloads": {
+				"pmd-inline-mermaid": {
+					"size": 2051537,
+					"bytes": 5575485,
+					"sha256": "28fca7ae6ebc7ed7bb63bde63136a74bfef14f296a57e403657eeb8b32836073",
+					"file": "vendor/mermaid-28fca7ae6e.gz",
+					"raw": "mermaid-28fca7ae6e.js"
+				}
+			}
+		},
+		"sequence": {
+			"size": 901473,
+			"payloads": {
+				"pmd-inline-vendor-zenuml": {
+					"size": 901473,
+					"bytes": 2544781,
+					"sha256": "da6cc2328bacb25cec28d6a0e3d7758e47e20035cffccde3882b941f5c2d5c83",
+					"file": "vendor/zenuml-da6cc2328b.gz",
+					"raw": "zenuml-da6cc2328b.js"
+				}
+			}
+		},
+		"drawings": {
+			"size": 2155077,
+			"payloads": {
+				"pmd-inline-vendor-excalidraw": {
+					"size": 2155077,
+					"bytes": 4695964,
+					"sha256": "b327c57c2e72b78e4174263b959302c2558dd1dbe77e1cf8455763fe07398518",
+					"file": "vendor/excalidraw-b327c57c2e.gz",
+					"raw": "excalidraw-b327c57c2e.js"
+				}
+			}
+		},
+		"math": {
+			"size": 448309,
+			"payloads": {
+				"pmd-inline-vendor-katex": {
+					"size": 448309,
+					"bytes": 632963,
+					"sha256": "95a4a1e16df067b476389c854d26b7129bb16eedb5f01cec8c8d27f59603e854",
+					"file": "vendor/katex-95a4a1e16d.gz",
+					"raw": "katex-95a4a1e16d.js"
+				}
+			}
+		},
+		"charts": {
+			"size": 180945,
+			"payloads": {
+				"pmd-inline-vendor-chart": {
+					"size": 180945,
+					"bytes": 429911,
+					"sha256": "0c04bc032101018fa0617b314228f17c1c30575771125493f1ba12dbc39dbb4f",
+					"file": "chart-0c04bc0321.gz"
+				}
+			}
+		},
+		"cells": {
+			"size": 341601,
+			"payloads": {
+				"pmd-inline-vendor-cells": {
+					"size": 341601,
+					"bytes": 890006,
+					"sha256": "0f5f8668286d4d025e5758815e206e635ab52fd0db01c82a0f3897383bf48e94",
+					"file": "vendor/cells-0f5f866828.gz",
+					"raw": "cells-0f5f866828.js"
+				}
+			}
+		},
+		"maps": {
+			"size": 591494,
+			"payloads": {
+				"pmd-inline-vendor-map": {
+					"size": 399149,
+					"bytes": 1129971,
+					"sha256": "fab294b46e54009f7596fb47dc965caea6b7e90e94114c288b4b02f8a4ab5b4e",
+					"file": "map-fab294b46e.gz"
+				},
+				"pmd-inline-vendor-map-worker": {
+					"size": 192345,
+					"bytes": 524620,
+					"sha256": "14531afed0d916ee11ae33d6be255a0ed815e705f4215cf7bf742c871290f850",
+					"file": "map-worker-14531afed0.gz"
+				}
+			}
+		},
+		"world": {
+			"size": 266685,
+			"payloads": {
+				"pmd-inline-vendor-world": {
+					"size": 266685,
+					"bytes": 329427,
+					"sha256": "f84853464f901605a9af3bebaf41fbe47cd6d9c73ef9d4ab8c9b83344968f2bb",
+					"file": "world-f84853464f.gz"
+				}
+			}
+		},
+		"models": {
+			"size": 825466,
+			"payloads": {
+				"pmd-inline-vendor-model": {
+					"size": 375153,
+					"bytes": 1030805,
+					"sha256": "dcd5310fd6ff494a802eb63452a004f8e7b44945e2c15a9445fd4b02fe48b50b",
+					"file": "vendor/model-dcd5310fd6.gz",
+					"raw": "model-dcd5310fd6.js"
+				},
+				"pmd-inline-vendor-model-decoders": {
+					"size": 450313,
+					"bytes": 450462,
+					"sha256": "9006db1054e45abd2bac25848d2eb27dca31994a1a9ff2751bbdff248e5b2fdb",
+					"file": "vendor/model-decoders-9006db1054.gz",
+					"raw": "model-decoders-9006db1054.json"
+				}
+			}
+		},
+		"pdf": {
+			"size": 708801,
+			"payloads": {
+				"pmd-inline-vendor-pdf": {
+					"size": 708801,
+					"bytes": 1779913,
+					"sha256": "85bc80a988530e492dcf45cc433d563d0cef3d8a32ba863fdbec56c7b69708a0",
+					"file": "pdf-85bc80a988.gz"
+				}
+			}
+		},
+		"code": {
+			"size": 393237,
+			"payloads": {
+				"pmd-inline-vendor-highlight": {
+					"size": 393237,
+					"bytes": 1090792,
+					"sha256": "9817f6691f5706e3e24696a3fdeebd4ab069220b0288292cc2faa9cad0dd987d",
+					"file": "highlight-9817f6691f.gz"
+				}
+			}
+		},
+		"python": {
+			"size": 8260045,
+			"payloads": {
+				"pmd-inline-python": {
+					"size": 8260045,
+					"bytes": 8308511,
+					"sha256": "bfc881884084ebf6b14498ae05bfe66e4c1dea5866503339343bb1d54c828785",
+					"file": "python-bfc8818840.gz"
+				}
+			}
+		},
+		"science": {
+			"size": 22996693,
+			"payloads": {
+				"pmd-inline-python-science": {
+					"size": 22996693,
+					"bytes": 23260252,
+					"sha256": "7b1abd6be89286d76346363e648cf727deba096d19385422546a16796fffb1dc",
+					"wheels": [
+						[
+							"contourpy-1.3.3-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"0ac15ebf9f820d2d1c3526388aa2818b631cb6c4aae1682efd6b4cc12c1f302c"
+						],
+						[
+							"cycler-0.12.1-py3-none-any.whl",
+							"8ee450085f15b47f78b034d60059af6a3649e98fa5dde073363437742cc0b4ea"
+						],
+						[
+							"fonttools-4.62.1-py3-none-any.whl",
+							"0d1516e073fd0a8d8e6d9af46417b6a26209a42518024a18f7085e72d2599605"
+						],
+						[
+							"kiwisolver-1.5.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"47781998156721147c128a3c74547d5703e0e3cc454d8203e629339368308a93"
+						],
+						[
+							"matplotlib-3.10.8-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"722857932f8f62eac64f8439af15c94d427f9fb945f9590cd242805c983d2d54"
+						],
+						[
+							"numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"a292c1f5d7d8a2208cd5e94fc467604c131cabcd2fc14fed6eefde121e7fabdf"
+						],
+						[
+							"packaging-26.1-py3-none-any.whl",
+							"565acbbea54da30348b6d68b6a54373e6f777987db9f1db6966b4b3a5060d303"
+						],
+						[
+							"pandas-3.0.2-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"45ff57772cc2f366a8582c7d3097cc4e6676342ecd5a3c08184a43462d5a02ae"
+						],
+						[
+							"pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+							"e29838b7a756e4ee0f27a9cfa9a387ee0dfa2e9dd44be2dd595130b9f9d93ac3"
+						],
+						[
+							"pyparsing-3.3.2-py3-none-any.whl",
+							"f0dd8225b5f8e945980b400bd465b4b90cb0498a2eede0d9dbea98372f6110c5"
+						],
+						[
+							"python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+							"9b13365edf9c188f570baf9c540bbb3029ada2a2dacb9694b3659941693ee9e5"
+						],
+						[
+							"pytz-2026.1.post1-py2.py3-none-any.whl",
+							"b8249d6450146e0b61e6d710dc02ebb35a904796c4c2f97fe87d4ac5872db36a"
+						],
+						[
+							"six-1.17.0-py2.py3-none-any.whl",
+							"228c50f73aa7addf2c2ccf2979c256802a59ab69cad8152b31b9443cc8140f42"
+						]
+					]
+				}
+			}
+		},
+		"print": {
+			"size": 130281,
+			"payloads": {
+				"pmd-inline-vendor-pagination": {
+					"size": 130281,
+					"bytes": 507836,
+					"sha256": "13e61f7e206c0f27b6e40052940ff7ea9b2dbbf5721a788e23308c5901128a8b",
+					"file": "pagination-13e61f7e20.gz"
+				}
+			}
+		},
+		"emoji": {
+			"size": 1424313,
+			"payloads": {
+				"pmd-inline-twemoji": {
+					"size": 1424313,
+					"bytes": 3739198,
+					"sha256": "a7fb239cc196ea2e648fc5a90676521ec3db58972a197f25c865e82944da6d0f",
+					"file": "emoji-art-a7fb239cc1.gz",
+					"empty": "gzip:H4sIAAAAAAACCqtWysxNTE8tVrKqrtVRKi5NKk4tUbIqKSpNrQUACn979RsAAAA="
+				}
+			}
+		},
+		"video": {
+			"size": 186313,
+			"payloads": {
+				"pmd-editor-inline-video": {
+					"size": 186313,
+					"bytes": 568450,
+					"sha256": "0bdd9edf2ed847721afc31c79270c0f02c35cd43405f5766c8a2dbd054079cc5",
+					"file": "vendor/mediabunny-0bdd9edf2e.gz",
+					"raw": "mediabunny-0bdd9edf2e.mjs"
+				}
+			}
+		},
+		"website": {
+			"size": 362669,
+			"payloads": {
+				"pmd-editor-inline-online": {
+					"size": 362669,
+					"bytes": 844002,
+					"sha256": "debe7aca7d65290786eae61d78a69d407b0330323a89fc03cd56b180e7979553",
+					"file": "online-reader-debe7aca7d.gz"
+				}
+			}
+		},
+		"agents": {
+			"size": 150109,
+			"payloads": {
+				"pmd-editor-inline-skills": {
+					"size": 150109,
+					"bytes": 344693,
+					"sha256": "aea610a5f11d58617109ffdbb3c50d26acb183bb65e74364f590787c83dd6131",
+					"file": "skills-aea610a5f1.gz"
+				}
+			}
+		},
+		"manual": {
+			"size": 680961,
+			"payloads": {
+				"pmd-editor-inline-manual": {
+					"size": 680961,
+					"bytes": 997454,
+					"sha256": "8217b7fc4ae7a59c08811e589b82abd55945327025c0f5a48051957a3879d7ec",
+					"file": "manual-8217b7fc4a.gz"
+				}
+			}
+		}
+	}
+}
