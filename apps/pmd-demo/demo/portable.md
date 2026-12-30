@@ -2934,7 +2934,7 @@ This project's accent is `#e8833a`. The reader mixes it into the canvas to make 
 <span style="background:var(--color-accent-25percent)">25%</span>
 <span style="background:var(--color-accent-50percent)">50%</span>
 <span style="background:var(--color-accent-75percent)">75%</span>
-<span style="background:var(--color-accent);color:var(--color-main)">100%</span>
+<span style="background:var(--color-accent);color:#1e1e1e">100%</span>
 </div>
 
 ![The same ramp, drawn as an SVG image](assets/palette.svg)
@@ -2993,7 +2993,8 @@ This project's accent is `#e8833a`. The reader mixes it into the canvas to make 
 | --- | --- |
 | `--color-main-dark`, `--color-main-light` | The dark and light canvas |
 | `--color-text` | Text and, mixed in, every neutral surface and edge |
-| `--color-accent` | Links, tints, the page graph and highlights |
+| `--color-accent` | Tints, lines, the page graph and highlights |
+| `--color-accent-text` | Links and other words in the accent. The reader makes it from the accent, only as dark or as light as each theme needs |
 | `--color-note`, `--color-important`, `--color-success`, `--color-warning`, `--color-danger` | The callout colors |
 | `--font-ui`, `--font-code` | Interface and code typefaces |
 | `--r-sm`, `--r-md` | Corner radii |
@@ -5780,7 +5781,7 @@ This project's accent is `#e8833a`. The reader mixes it into the canvas to make 
 <span style="background:var(--color-accent-25percent)">25%</span>
 <span style="background:var(--color-accent-50percent)">50%</span>
 <span style="background:var(--color-accent-75percent)">75%</span>
-<span style="background:var(--color-accent);color:var(--color-main)">100%</span>
+<span style="background:var(--color-accent);color:#1e1e1e">100%</span>
 </div>
 
 ![The same ramp, drawn as an SVG image](assets/palette.svg)
@@ -5839,7 +5840,8 @@ This project's accent is `#e8833a`. The reader mixes it into the canvas to make 
 | --- | --- |
 | `--color-main-dark`, `--color-main-light` | The dark and light canvas |
 | `--color-text` | Text and, mixed in, every neutral surface and edge |
-| `--color-accent` | Links, tints, the page graph and highlights |
+| `--color-accent` | Tints, lines, the page graph and highlights |
+| `--color-accent-text` | Links and other words in the accent. The reader makes it from the accent, only as dark or as light as each theme needs |
 | `--color-note`, `--color-important`, `--color-success`, `--color-warning`, `--color-danger` | The callout colors |
 | `--font-ui`, `--font-code` | Interface and code typefaces |
 | `--r-sm`, `--r-md` | Corner radii |

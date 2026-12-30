@@ -8,12 +8,12 @@ html[data-theme="dark"] .demo-ramp span:nth-child(3){color:#000}
 /* The reader mixes its steps on the page: a block that changes the colors mixes them again. */
 .demo-skin{--color-main-12percent-contrast:color-mix(in srgb,var(--color-text) 12%,var(--color-main));--color-accent-25percent:color-mix(in srgb,var(--color-accent) 25%,var(--color-main));padding:1rem;border:1px solid var(--color-main-12percent-contrast);border-radius:var(--r-md);background:var(--color-main);color:var(--color-text)}
 .demo-skin p{margin:.5rem 0}
-.demo-skin .demo-link{color:var(--color-accent);text-decoration:underline}
+.demo-skin .demo-link{color:var(--color-accent-text);text-decoration:underline}
 .demo-skin code{padding:.1rem .3rem;border-radius:var(--r-sm);background:var(--color-main-12percent-contrast)}
 .demo-chip{display:inline-block;padding:0 .3rem;border-radius:var(--r-sm);background:var(--color-accent-25percent);font-size:.85em}
-.demo-skin.midnight{--color-main:#101826;--color-text:#d8e2f0;--color-accent:#6aa9ff}
-.demo-skin.paper{--color-main:#f5f6f7;--color-text:#22262b;--color-accent:#2c6e9b}
-.demo-skin.terminal{--color-main:#0b1410;--color-text:#bff0c9;--color-accent:#4be37a;font-family:var(--font-code)}
+.demo-skin.midnight{--color-main:#101826;--color-text:#d8e2f0;--color-accent:#6aa9ff;--color-accent-text:#6aa9ff}
+.demo-skin.paper{--color-main:#f5f6f7;--color-text:#22262b;--color-accent:#2c6e9b;--color-accent-text:#2c6e9b}
+.demo-skin.terminal{--color-main:#0b1410;--color-text:#bff0c9;--color-accent:#4be37a;--color-accent-text:#4be37a;font-family:var(--font-code)}
 .demo-power{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
 .demo-power button{padding:.4rem .8rem;border:1px solid var(--color-main-12percent-contrast);border-radius:var(--r-sm);background:var(--color-main-3percent-contrast);font-family:var(--font-code);cursor:pointer}
 .demo-power-status{min-height:1.5em;color:var(--color-main-75percent-contrast)}
