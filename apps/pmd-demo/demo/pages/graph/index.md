@@ -30,7 +30,7 @@ Use the graph in the utility panel, or press <kbd>G</kbd> for the fullscreen gra
 Under **Graph display** in the fullscreen view:
 
 - **Expand all** opens every folded branch.
-- **Fern** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map.
+- **2D** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map. The small graph follows.
 - **GPU / CPU** chooses where the layout is computed.
 - The slider beside **Page names** enlarges the names from 100% to 200%.
 - The checkboxes show or hide tag links, Markdown page links and journey links.

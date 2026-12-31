@@ -8,6 +8,7 @@
     "journalRecent": 8,
     "tocTitle": "outline",
     "searchButton": true,
+    "graphView": "2d",
     "titleTags": true,
     "density": "compact",
     "numberColor": "main-50",

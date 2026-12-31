@@ -3033,6 +3033,7 @@ Text direction follows the language. A whole project sets it with `site.dir`; a 
 | `journalCalendar` | Whether the journal page shows its activity calendar: a year of days shaded by the words written. |
 | `phone` | What differs on a phone: a true or false for any of the options above that can be shown or hidden, such as `toc` or `graph`; the rest follow the computer |
 | `tocTitle` | What the table of contents is called: contents, on this page, in this article or outline |
+| `graphView` | Whether the page graph starts in space (`3d`) or as a flat tree (`2d`) |
 | `font`, `density`, `readingWidth` | Typeface, spacing and the column width a visitor starts with |
 | `inlineTags`, `linkPreviews`, `glossaryHighlights`, `imageZoom`, `codeCopy`, `headingLinks`, `externalIcon`, `externalNewTab`, `baseMaps` | The small behaviors of the page text, each on or off |
 | `pageNumbers`, `headingNumbers` | A number before each page title and heading, written as an example of the numbers you want (for example `I.1.1 {title}` and `{page}.1.1 {title}`) |
@@ -3218,7 +3219,7 @@ Use the graph in the utility panel, or press <kbd>G</kbd> for the fullscreen gra
 Under **Graph display** in the fullscreen view:
 
 - **Expand all** opens every folded branch.
-- **Fern** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map.
+- **2D** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map. The small graph follows.
 - **GPU / CPU** chooses where the layout is computed.
 - The slider beside **Page names** enlarges the names from 100% to 200%.
 - The checkboxes show or hide tag links, Markdown page links and journey links.
@@ -5882,6 +5883,7 @@ Text direction follows the language. A whole project sets it with `site.dir`; a 
 | `journalCalendar` | Whether the journal page shows its activity calendar: a year of days shaded by the words written. |
 | `phone` | What differs on a phone: a true or false for any of the options above that can be shown or hidden, such as `toc` or `graph`; the rest follow the computer |
 | `tocTitle` | What the table of contents is called: contents, on this page, in this article or outline |
+| `graphView` | Whether the page graph starts in space (`3d`) or as a flat tree (`2d`) |
 | `font`, `density`, `readingWidth` | Typeface, spacing and the column width a visitor starts with |
 | `inlineTags`, `linkPreviews`, `glossaryHighlights`, `imageZoom`, `codeCopy`, `headingLinks`, `externalIcon`, `externalNewTab`, `baseMaps` | The small behaviors of the page text, each on or off |
 | `pageNumbers`, `headingNumbers` | A number before each page title and heading, written as an example of the numbers you want (for example `I.1.1 {title}` and `{page}.1.1 {title}`) |
@@ -5987,7 +5989,7 @@ Use the graph in the utility panel, or press <kbd>G</kbd> for the fullscreen gra
 Under **Graph display** in the fullscreen view:
 
 - **Expand all** opens every folded branch.
-- **Fern** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map.
+- **2D** arranges the whole graph as a fern, so the size of every branch is visible at a glance. It is flat: drag to pan it like a map. The small graph follows.
 - **GPU / CPU** chooses where the layout is computed.
 - The slider beside **Page names** enlarges the names from 100% to 200%.
 - The checkboxes show or hide tag links, Markdown page links and journey links.

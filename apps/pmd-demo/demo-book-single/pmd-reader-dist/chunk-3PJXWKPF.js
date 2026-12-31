@@ -1,1 +1,0 @@
-import{e as l,x as e}from"./chunk-D4NZBBBZ.js";var i=l(async()=>{let o=await e(),t=o?.plot?o:o?.default;if(typeof t?.plot!="function")throw new Error("The chart library did not start.");return{...t,plot(a){let r=t.plot(a);for(let n of r.querySelectorAll("g[aria-label]"))n.setAttribute("role","group");return r}}});export{i as a};

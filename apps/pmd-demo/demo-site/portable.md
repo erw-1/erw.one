@@ -328,6 +328,10 @@ The graph of pages has no given shape. Each page pushes the others away, each li
 
 It weighs three kilobytes: the smallest library here moves the most.
 
+## On the graphics card
+
+Where the browser has WebGPU, [d3-force-3d-webgpu](https://github.com/erw-1/d3-force-3d-webgpu) takes over. It is the same library, by the author of portable.md, with its forces computed on the graphics card: thousands of pages settle without holding up the one being read. In the graph's full screen, a switch goes from one to the other.
+
 <!--pmd
 id: "paged"
 title: "Paged.js"

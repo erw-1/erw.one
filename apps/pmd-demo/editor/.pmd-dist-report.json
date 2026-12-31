@@ -1,10 +1,10 @@
 {
-	"entry": "assets/main-SFKBCWHW.js",
-	"stylesheet": "assets/styles-41dcd4a9c9.css",
+	"entry": "assets/main-6VW3K263.js",
+	"stylesheet": "assets/styles-0d0fc6bf48.css",
 	"startupModules": 14,
-	"startupBytes": 1797930,
+	"startupBytes": 1812493,
 	"chunks": 26,
-	"scriptBytes": 2253601,
+	"scriptBytes": 2271571,
 	"vendor": {
 		"markdown": {
 			"path": "vendor/markdown-ec6a39bdd2.js",
@@ -27,8 +27,8 @@
 			"bytes": 2544781
 		},
 		"excalidraw": {
-			"path": "vendor/excalidraw-b327c57c2e.js",
-			"bytes": 4695964
+			"path": "vendor/excalidraw-f69ef698d8.js",
+			"bytes": 4696539
 		},
 		"model": {
 			"path": "vendor/model-dcd5310fd6.js",
@@ -53,51 +53,51 @@
 	},
 	"onDemand": [
 		{
-			"path": "assets/chunks/fr-GECVMRFT.js",
-			"bytes": 305933
+			"path": "assets/chunks/fr-MFHPU25R.js",
+			"bytes": 308332
 		},
 		{
-			"path": "assets/chunks/source_codemirror_live-PTMDXQAO.js",
-			"bytes": 92496
+			"path": "assets/chunks/source_codemirror_live-FU4FPH47.js",
+			"bytes": 93504
 		},
 		{
-			"path": "assets/chunks/obsidian-JV7MDIJN.js",
+			"path": "assets/chunks/obsidian-S6AHF4PS.js",
 			"bytes": 29244
 		},
 		{
-			"path": "assets/chunks/share_link_dialog-YP7VHBOI.js",
+			"path": "assets/chunks/share_link_dialog-KCUPJKTM.js",
 			"bytes": 12643
 		},
 		{
-			"path": "assets/chunks/template_manager-T3A7VTEG.js",
+			"path": "assets/chunks/template_manager-PVYPCZAT.js",
 			"bytes": 6075
 		},
 		{
-			"path": "assets/chunks/chunk-HKKP5RBA.js",
+			"path": "assets/chunks/chunk-5PYNKDU7.js",
 			"bytes": 2649
 		},
 		{
-			"path": "assets/chunks/template_picker-A42Q2JU4.js",
+			"path": "assets/chunks/template_picker-6VHGV2HW.js",
 			"bytes": 2240
 		},
 		{
-			"path": "assets/chunks/chunk-NQQIGLJ2.js",
+			"path": "assets/chunks/chunk-FGPRY23B.js",
 			"bytes": 1626
 		},
 		{
-			"path": "assets/chunks/chunk-7GPW3HLB.js",
+			"path": "assets/chunks/chunk-V3GTIZNR.js",
 			"bytes": 1314
 		},
 		{
-			"path": "assets/chunks/editor_modules-7BVJJWNJ.js",
+			"path": "assets/chunks/editor_modules-IFDLTUQM.js",
 			"bytes": 587
 		},
 		{
-			"path": "assets/chunks/obsidian_paths-CD4DZEGK.js",
+			"path": "assets/chunks/obsidian_paths-656SI4SI.js",
 			"bytes": 531
 		},
 		{
-			"path": "assets/chunks/obsidian_report-XZPU24E5.js",
+			"path": "assets/chunks/obsidian_report-S6JJL5YN.js",
 			"bytes": 333
 		}
 	]

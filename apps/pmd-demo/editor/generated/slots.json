@@ -62,14 +62,14 @@
 			}
 		},
 		"drawings": {
-			"size": 2155077,
+			"size": 2156045,
 			"payloads": {
 				"pmd-inline-vendor-excalidraw": {
-					"size": 2155077,
-					"bytes": 4695964,
-					"sha256": "b327c57c2e72b78e4174263b959302c2558dd1dbe77e1cf8455763fe07398518",
-					"file": "vendor/excalidraw-b327c57c2e.gz",
-					"raw": "excalidraw-b327c57c2e.js"
+					"size": 2156045,
+					"bytes": 4696539,
+					"sha256": "f69ef698d825ea1863b8c9f572345d2d6f8b2bc3f22225bf3e43af32d95906f9",
+					"file": "vendor/excalidraw-f69ef698d8.gz",
+					"raw": "excalidraw-f69ef698d8.js"
 				}
 			}
 		},
@@ -253,13 +253,13 @@
 			}
 		},
 		"print": {
-			"size": 130281,
+			"size": 130273,
 			"payloads": {
 				"pmd-inline-vendor-pagination": {
-					"size": 130281,
-					"bytes": 507836,
-					"sha256": "13e61f7e206c0f27b6e40052940ff7ea9b2dbbf5721a788e23308c5901128a8b",
-					"file": "pagination-13e61f7e20.gz"
+					"size": 130273,
+					"bytes": 507834,
+					"sha256": "5b83963ae7a6bee348e2f6b7bc7badbaceb9469176f9eec8a99638a5518e2d3f",
+					"file": "pagination-5b83963ae7.gz"
 				}
 			}
 		},
@@ -288,35 +288,35 @@
 			}
 		},
 		"website": {
-			"size": 362669,
+			"size": 365269,
 			"payloads": {
 				"pmd-editor-inline-online": {
-					"size": 362669,
-					"bytes": 844002,
-					"sha256": "debe7aca7d65290786eae61d78a69d407b0330323a89fc03cd56b180e7979553",
-					"file": "online-reader-debe7aca7d.gz"
+					"size": 365269,
+					"bytes": 850392,
+					"sha256": "ed210417fbcd90d633d1a76fd0afc878daa1dc290c6b83fcff51510f7733e2f8",
+					"file": "online-reader-ed210417fb.gz"
 				}
 			}
 		},
 		"agents": {
-			"size": 150109,
+			"size": 150241,
 			"payloads": {
 				"pmd-editor-inline-skills": {
-					"size": 150109,
-					"bytes": 344693,
-					"sha256": "aea610a5f11d58617109ffdbb3c50d26acb183bb65e74364f590787c83dd6131",
-					"file": "skills-aea610a5f1.gz"
+					"size": 150241,
+					"bytes": 344932,
+					"sha256": "758a9fa90b4963d97137238a22ad4f2ac17647b9723d6686f8033fcc7c683b9b",
+					"file": "skills-758a9fa90b.gz"
 				}
 			}
 		},
 		"manual": {
-			"size": 736385,
+			"size": 736425,
 			"payloads": {
 				"pmd-editor-inline-manual": {
-					"size": 736385,
-					"bytes": 1059579,
-					"sha256": "d00e85d490860575ebde0edccb3f808fcab9cd70ab40c376a6dcb85008c6ac69",
-					"file": "manual-d00e85d490.gz"
+					"size": 736425,
+					"bytes": 1060292,
+					"sha256": "62e5b2470f44958734ec4566135b55715d50febde8f2efc55cac80371958cabd",
+					"file": "manual-62e5b2470f.gz"
 				}
 			}
 		}
