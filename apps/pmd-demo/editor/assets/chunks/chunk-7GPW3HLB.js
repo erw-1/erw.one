@@ -1,4 +1,4 @@
-import{oh as e}from"./chunk-USXHIZI3.js";var c=4,p=80,t=o=>`## ${e(o)}`,s=(o,a="")=>`**${e(o)}:** ${a}`,i=(...o)=>["# {{page.title}}",...o].join(`
+import{oh as e}from"./chunk-JJN5THCI.js";var c=4,p=80,t=o=>`## ${e(o)}`,s=(o,a="")=>`**${e(o)}:** ${a}`,i=(...o)=>["# {{page.title}}",...o].join(`
 
 `),m=()=>[{name:e("Daily note"),title:"{{today}}",tags:e("daily"),presentation:"",body:i(t("Plan"),"- ",t("Notes"),t("Done"),"- [ ] ")},{name:e("Meeting notes"),title:`${e("Meeting")} {{today}}`,tags:e("meetings"),presentation:"",body:i(`${s("Date","{{today}}")}  
 ${s("People")}`,t("Agenda"),"1. ",t("Decisions"),t("Actions"),"- [ ] ")},{name:e("Decision record"),title:e("Decision"),tags:e("decisions"),presentation:"",body:i(s("Status",`${e("proposed")}, {{today}}`),t("Context"),t("Decision"),t("Consequences"))},{name:e("Person"),title:e("New person"),tags:e("people"),presentation:"",body:i(`${s("Role")}

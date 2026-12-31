@@ -1,10 +1,10 @@
 {
-	"entry": "assets/main-UALEKOIE.js",
+	"entry": "assets/main-SFKBCWHW.js",
 	"stylesheet": "assets/styles-41dcd4a9c9.css",
 	"startupModules": 14,
-	"startupBytes": 1797928,
+	"startupBytes": 1797930,
 	"chunks": 26,
-	"scriptBytes": 2253593,
+	"scriptBytes": 2253601,
 	"vendor": {
 		"markdown": {
 			"path": "vendor/markdown-ec6a39bdd2.js",
@@ -53,51 +53,51 @@
 	},
 	"onDemand": [
 		{
-			"path": "assets/chunks/fr-M32QV6RI.js",
-			"bytes": 305927
+			"path": "assets/chunks/fr-GECVMRFT.js",
+			"bytes": 305933
 		},
 		{
-			"path": "assets/chunks/source_codemirror_live-2677T3W2.js",
+			"path": "assets/chunks/source_codemirror_live-PTMDXQAO.js",
 			"bytes": 92496
 		},
 		{
-			"path": "assets/chunks/obsidian-GDS6EPHY.js",
+			"path": "assets/chunks/obsidian-JV7MDIJN.js",
 			"bytes": 29244
 		},
 		{
-			"path": "assets/chunks/share_link_dialog-S7GXAVXN.js",
+			"path": "assets/chunks/share_link_dialog-YP7VHBOI.js",
 			"bytes": 12643
 		},
 		{
-			"path": "assets/chunks/template_manager-HF7ZD25P.js",
+			"path": "assets/chunks/template_manager-T3A7VTEG.js",
 			"bytes": 6075
 		},
 		{
-			"path": "assets/chunks/chunk-O64DGWCR.js",
+			"path": "assets/chunks/chunk-HKKP5RBA.js",
 			"bytes": 2649
 		},
 		{
-			"path": "assets/chunks/template_picker-D3WPD4VX.js",
+			"path": "assets/chunks/template_picker-A42Q2JU4.js",
 			"bytes": 2240
 		},
 		{
-			"path": "assets/chunks/chunk-GHUUX3BI.js",
+			"path": "assets/chunks/chunk-NQQIGLJ2.js",
 			"bytes": 1626
 		},
 		{
-			"path": "assets/chunks/chunk-7275GPK6.js",
+			"path": "assets/chunks/chunk-7GPW3HLB.js",
 			"bytes": 1314
 		},
 		{
-			"path": "assets/chunks/editor_modules-KB2YWWI2.js",
+			"path": "assets/chunks/editor_modules-7BVJJWNJ.js",
 			"bytes": 587
 		},
 		{
-			"path": "assets/chunks/obsidian_paths-HYUVYD5Z.js",
+			"path": "assets/chunks/obsidian_paths-CD4DZEGK.js",
 			"bytes": 531
 		},
 		{
-			"path": "assets/chunks/obsidian_report-RPVCCLEB.js",
+			"path": "assets/chunks/obsidian_report-XZPU24E5.js",
 			"bytes": 333
 		}
 	]
